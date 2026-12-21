@@ -1,0 +1,17 @@
+diff --git a/harness_v2/landlock.py b/harness_v2/landlock.py
+index c9f2938..43bf542 100644
+--- a/harness_v2/landlock.py
++++ b/harness_v2/landlock.py
+@@ -303,10 +303,8 @@ def restrict_read_deny(forbidden, deny_globs=(), keep=()):
+     def walk(d):
+         try:
+             names = os.listdir(d)
+-        except OSError:
+-            unlistable.append(d)
+-            pre = d.rstrip("/") + "/"
+-            names = sorted({x[len(pre):].split("/", 1)[0] for x in (ancestors | forb_set) if x.startswith(pre)})
++        except OSError as e:
++            raise LandlockError(e.errno, f"cannot list {d}") from e
+         for name in names:
+             p = os.path.join(d, name)
+             if denied(p):

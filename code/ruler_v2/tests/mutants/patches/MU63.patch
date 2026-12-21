@@ -1,0 +1,15 @@
+diff --git a/harness_v2/leaderboard.py b/harness_v2/leaderboard.py
+index fefc699..7c91103 100644
+--- a/harness_v2/leaderboard.py
++++ b/harness_v2/leaderboard.py
+@@ -165,7 +165,9 @@ def pool_robust(offs):
+ 
+ 
+ def speed_key(r):
+-    return (-r["n_valid"], r["gen_ratio"] if r["gen_ratio"] is not None else math.inf, r["method"])
++    gf = r.get("gen_ratio_fresh")
++    return (-r["n_valid"], r["gen_ratio"] if r["gen_ratio"] is not None else math.inf,
++            gf if gf is not None else math.inf, r["method"])
+ 
+ 
+ def robust_key(r):

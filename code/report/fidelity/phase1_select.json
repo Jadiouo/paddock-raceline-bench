@@ -1,0 +1,144 @@
+{
+ "rows": {
+  "K0": {
+   "theta": [
+    1,
+    1,
+    1
+   ],
+   "per_track": {
+    "austin": {
+     "T": 133.42942973002496,
+     "resid_pp": 8.753731383570482,
+     "converged": true
+    },
+    "brandshatch": {
+     "T": 90.08150547868598,
+     "resid_pp": 9.746505581155303,
+     "converged": true
+    },
+    "catalunya": {
+     "T": 113.72378848434961,
+     "resid_pp": 9.617394716353369,
+     "converged": true
+    },
+    "sakhir": {
+     "T": 124.22101015156696,
+     "resid_pp": 2.0823830566782373,
+     "converged": true
+    },
+    "saopaulo": {
+     "T": 98.928280828092,
+     "resid_pp": 5.803928153636399,
+     "converged": true
+    },
+    "spielberg": {
+     "T": 94.02083116488447,
+     "resid_pp": 6.992519390977231,
+     "converged": true
+    },
+    "silverstone": {
+     "T": 126.60609860264101,
+     "resid_pp": 8.259730840814205,
+     "converged": true
+    }
+   },
+   "median_abs_cal": 7.8731253872738565,
+   "silverstone_abs": 8.259730840814205
+  },
+  "K1": {
+   "theta": [
+    1.105,
+    1.045,
+    0.9708391608391608
+   ],
+   "per_track": {
+    "austin": {
+     "T": 128.25038948682467,
+     "resid_pp": 4.79491129972979,
+     "converged": true
+    },
+    "brandshatch": {
+     "T": 86.44293848001533,
+     "resid_pp": 5.623470438267267,
+     "converged": true
+    },
+    "catalunya": {
+     "T": 109.12956398819202,
+     "resid_pp": 5.493718356634617,
+     "converged": true
+    },
+    "sakhir": {
+     "T": 119.69125436893704,
+     "resid_pp": -1.6322941508696973,
+     "converged": true
+    },
+    "saopaulo": {
+     "T": 95.08678889271951,
+     "resid_pp": 1.8434171855977337,
+     "converged": true
+    },
+    "spielberg": {
+     "T": 90.87989286229643,
+     "resid_pp": 3.594760413431735,
+     "converged": true
+    },
+    "silverstone": {
+     "T": 121.49526276617438,
+     "resid_pp": 4.1391900083234585,
+     "converged": true
+    }
+   },
+   "median_abs_cal": 4.194835856580763,
+   "silverstone_abs": 4.1391900083234585
+  },
+  "K2": {
+   "theta": [
+    1.12,
+    1.0,
+    1.0
+   ],
+   "per_track": {
+    "austin": {
+     "T": 128.97277045783986,
+     "resid_pp": 5.356589237534333,
+     "converged": true
+    },
+    "brandshatch": {
+     "T": 86.9645339977598,
+     "resid_pp": 6.225055921704455,
+     "converged": true
+    },
+    "catalunya": {
+     "T": 109.56167623862191,
+     "resid_pp": 5.88889908022626,
+     "converged": true
+    },
+    "sakhir": {
+     "T": 120.55989914186463,
+     "resid_pp": -0.9091770749780459,
+     "converged": true
+    },
+    "saopaulo": {
+     "T": 95.6333016060267,
+     "resid_pp": 2.416523257150688,
+     "converged": true
+    },
+    "spielberg": {
+     "T": 92.42166134302336,
+     "resid_pp": 5.277020934664798,
+     "converged": true
+    },
+    "silverstone": {
+     "T": 122.20187922105507,
+     "resid_pp": 4.719105250184725,
+     "converged": true
+    }
+   },
+   "median_abs_cal": 5.316805086099565,
+   "silverstone_abs": 4.719105250184725
+  }
+ },
+ "selected": "K1",
+ "rule": "min calibration median|r|; if <0.3pp apart pick smaller Silverstone |r|"
+}

@@ -1,0 +1,10 @@
+diff --git a/ruler_v3/track.py b/ruler_v3/track.py
+index 4445688..ae229e8 100644
+--- a/ruler_v3/track.py
++++ b/ruler_v3/track.py
+@@ -543,4 +543,4 @@ def load_track(name, data_dir=None):
+ 
+ def time_limit_s(track):
+     """SDD_v2 s4.1.5: T_lim = max(THR-TLIM-MIN = 400 s, L / 10 m/s)."""
+-    return max(TLIM_MIN_S, float(track.length) / 10.0)
++    return TLIM_MIN_S

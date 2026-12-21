@@ -1,0 +1,13 @@
+diff --git a/harness_v3/landlock.py b/harness_v3/landlock.py
+index c9f2938..8715dd7 100644
+--- a/harness_v3/landlock.py
++++ b/harness_v3/landlock.py
+@@ -348,7 +348,7 @@ def gpu_device_files(dev_dir="/dev"):
+             continue
+         if _stat.S_ISCHR(st.st_mode) or (dev_dir != "/dev" and _stat.S_ISREG(st.st_mode)):
+             out.append(p)
+-    return out
++    return []
+ 
+ 
+ def restrict_training(repo, repo_forbidden, read_dirs, write_dirs, write_files=("/dev/null",), read_files_dirs=()):

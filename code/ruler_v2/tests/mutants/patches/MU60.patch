@@ -1,0 +1,33 @@
+diff --git a/harness_v2/evallog.py b/harness_v2/evallog.py
+index ffd208c..716dac1 100644
+--- a/harness_v2/evallog.py
++++ b/harness_v2/evallog.py
+@@ -128,15 +128,16 @@ def replay(chain, cap=None):
+             avail[m] = avail.get(m, 0) + 1
+             ann.append({"waiver": True})
+         else:
+-            n[m] = n.get(m, 0) + 1
++            key = (m, rec.get("method_files_sha256"))
++            n[key] = n.get(key, 0) + 1
+             flagged = waived = False
+-            if n[m] > cap:
++            if n[key] > cap:
+                 if avail.get(m, 0) > 0:
+                     avail[m] -= 1
+                     waived = True
+                 else:
+                     flagged = True
+-            ann.append({"n": n[m], "flagged": flagged, "waived": waived})
++            ann.append({"n": n[key], "flagged": flagged, "waived": waived})
+     return ann
+ 
+ 
+@@ -152,7 +153,7 @@ def summary(chain=None, log=None, cap=None):
+         if rec["kind"] == "waiver":
+             d["waivers"] += 1
+         else:
+-            d["n"] += 1
++            d["n"] = a["n"]
+             d["hashes"].add(rec.get("method_files_sha256"))
+             d["flagged"] = a["flagged"]
+             d["waived"] += 1 if a["waived"] else 0

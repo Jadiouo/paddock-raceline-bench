@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..07fb746 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -120,7 +120,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+     if P[P_LATON] == 1.0:
+         h_ra = (lr * P[P_HRF] + lf * P[P_HRR]) / L                     # h_ra
+         h_phi = P[P_H] - h_ra                                          # h_phi = h - h_ra
+-        rho_f = P[P_RHOF]
++        rho_f = 1.0 - P[P_RHOF]
+         rho_r = 1.0 - rho_f
+         dFf = m * ay * (rho_f * h_phi + (lr / L) * P[P_HRF]) / P[P_TF]   # Delta F_f
+         dFr = m * ay * (rho_r * h_phi + (lf / L) * P[P_HRR]) / P[P_TR]   # Delta F_r

@@ -1,0 +1,29 @@
+diff --git a/harness_v3/audit.py b/harness_v3/audit.py
+index ac3d69b..209c96f 100644
+--- a/harness_v3/audit.py
++++ b/harness_v3/audit.py
+@@ -177,6 +177,8 @@ def install_hook(fd, root=ROOT, archive=V1_ARCHIVE, protected=None):
+     sizes = set(sizes)
+     CHANNEL = Channel(fd)
+     pfx = v1_prefixes(root, archive)
++    pmap = {os.path.realpath(Path(root) / "data_v3" / "tracks" / t / fn): (t, fn)
++            for t in splits.TEST for fn in ("raw.csv", "processed.npz", "curvature_clean.npz")}
+     from . import guard
+     tl = threading.local()
+     lock = threading.Lock()
+@@ -225,11 +227,10 @@ def install_hook(fd, root=ROOT, archive=V1_ARCHIVE, protected=None):
+                     return
+                 if v1_path_hit(p, pfx):
+                     write({"event": "flag", "code": "v1_artifact", "path": p})
+-                if st.st_size in sizes and st.st_size <= MAX_OPEN_HASH:
+-                    sha = _sha_file(p)
+-                    if sha in shas:
+-                        write({"event": "flag", "code": "heldout_content_open", "path": p,
+-                               "track": shas[sha][0], "file": shas[sha][1]})
++                hit = pmap.get(os.path.realpath(p))
++                if hit is not None:
++                    write({"event": "flag", "code": "heldout_content_open", "path": p,
++                           "track": hit[0], "file": hit[1]})
+             elif ev == "subprocess.Popen":
+                 for c in popen_codes(a[1], archive):
+                     write({"event": "flag", "code": c, "args": " ".join(map(str, a[1]))[:500]})

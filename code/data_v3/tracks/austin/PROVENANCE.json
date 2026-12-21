@@ -1,0 +1,179 @@
+{
+ "track": "austin",
+ "tier": "A",
+ "tier_reason": "3dep at 1.0 m, T-4 passed, licence_verified=primary",
+ "sources": [
+  {
+   "name": "Copernicus DEM GLO-30 (Public)",
+   "product": "COP-DEM GLO-30 DSM, 1 arc-sec (1.5 arc-sec lon above 50N), EGM2008",
+   "url": "https://copernicus-dem-30m.s3.amazonaws.com/",
+   "resolution_m": 30.0,
+   "vertical_accuracy": "abs <4 m (90%), rel <2 m (slope<=20%) [secondary: EMD/EarthEngine summary; product manual not opened]",
+   "data_year": null,
+   "license_name": "Copernicus DEM licence (ESA/Copernicus), free for general public, notice required",
+   "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "license_text_quote": "GLO-30 and GLO-90 datasets are available worldwide with a free license. ... When communicating to the General Public or distributing the Copernicus WorldDEM-30 (GLO-30), the User shall inform the General Public of the source by using the following notice: (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Where the data have been adapted or modified, the User shall provide the following notice: \"produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\"",
+   "license_verified": "primary",
+   "redistributable": true,
+   "attribution": "produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+   "hosting_note": "AWS Open Data registry page (registry.opendata.aws/copernicus-dem) repeats: \"free basis for the general public under the terms and conditions of the Licence\"",
+   "retrieved": "2026-10-20",
+   "files": [
+    {
+     "name": "Copernicus_DSM_COG_10_N30_00_W098_00_DEM",
+     "bytes": 43876197,
+     "sha256": "8503bac8cb0d492f545b6f9ba047bb47bbb259df759f34585bbc795ba16ca711",
+     "tile_id": "Copernicus_DSM_COG_10_N30_00_W098_00_DEM",
+     "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N30_00_W098_00_DEM/Copernicus_DSM_COG_10_N30_00_W098_00_DEM.tif"
+    }
+   ]
+  },
+  {
+   "name": "USGS 3DEP 1 m DEM (bare earth)",
+   "product": "3DEPElevation ImageServer exportImage (best-available mosaic), requested at 1 m",
+   "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+   "resolution_m": 1.0,
+   "vertical_accuracy": "not stated on the license page (QL2 typical: RMSEz<=10 cm nominal, unverified)",
+   "data_year": 2017,
+   "license_name": "USGS public data, no use restrictions",
+   "license_url": "https://www.usgs.gov/3d-elevation-program/about-3dep-products-services",
+   "license_text_quote": "All 3DEP products are available, free of charge and without use restrictions.",
+   "license_verified": "primary",
+   "redistributable": true,
+   "attribution": "U.S. Geological Survey, 3D Elevation Program (credit requested as courtesy; none required)",
+   "retrieved": "2026-10-20",
+   "files": [
+    {
+     "name": "b000.tif",
+     "bytes": 1049510,
+     "sha256": "89a6d1c6bd52484f50ba7e24afd230e35de2c6d6e864f902daf85df5a8425dda",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.64501967564594%2C30.1287253118008%2C-97.64034552178533%2C30.13276771208826&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b001.tif",
+     "bytes": 1049510,
+     "sha256": "0381c6357bd785a018b3913658385625a4d08db0f9f0fba1fea252cce76d3427",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.64034552178533%2C30.1287253118008%2C-97.63567136792473%2C30.13276771208826&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b002.tif",
+     "bytes": 1049510,
+     "sha256": "90b9890a2f8fe217fc2362e4977639d0a55edc23871d90a6b721769184c75cbf",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.63567136792473%2C30.1287253118008%2C-97.63099721406414%2C30.13276771208826&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b003.tif",
+     "bytes": 1049510,
+     "sha256": "0b1cc0195a9de1502ae8c8347ab7135eb4b8bb9c5b9864c020fac04bd792d979",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.64501967564594%2C30.13276771208826%2C-97.64034552178533%2C30.13681011237572&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b004.tif",
+     "bytes": 1049510,
+     "sha256": "df087864947a4297cd8be651a2cd9aad6ca04e8ed90bc6fe748478b95167fe25",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.64034552178533%2C30.13276771208826%2C-97.63567136792473%2C30.13681011237572&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b005.tif",
+     "bytes": 1049510,
+     "sha256": "8fb977d846c30f5a22a7eda7b4e95ef967f71a91284d0133032666bd63ea5cd9",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.63567136792473%2C30.13276771208826%2C-97.63099721406414%2C30.13681011237572&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b006.tif",
+     "bytes": 1049510,
+     "sha256": "09fd5c7e2b959647066a279bf046f2a89d67d51acc34c7eeb0e90eacf813b909",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.63099721406414%2C30.13276771208826%2C-97.62632306020353%2C30.13681011237572&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b007.tif",
+     "bytes": 1049510,
+     "sha256": "135d474959812df6930ace6b9d66068f7bc9bab73712080361111312959f3b61",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.62632306020353%2C30.13276771208826%2C-97.62164890634293%2C30.13681011237572&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b008.tif",
+     "bytes": 1049510,
+     "sha256": "d7f62fcc68422602660a2b0cc7997b830c9b1857d923c6b9d703507674961bbe",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.64501967564594%2C30.13681011237572%2C-97.64034552178533%2C30.14085251266318&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b009.tif",
+     "bytes": 1049510,
+     "sha256": "77d2c7e9ff81b08b0ff593f1058ef0842cea73d2ccc93717284098e2ca56927f",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.64034552178533%2C30.13681011237572%2C-97.63567136792473%2C30.14085251266318&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b010.tif",
+     "bytes": 1049510,
+     "sha256": "837d3835aa6dd0b392e18175034373118fc1527a3a135183f6b70c026773122b",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.63567136792473%2C30.13681011237572%2C-97.63099721406414%2C30.14085251266318&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b011.tif",
+     "bytes": 1049510,
+     "sha256": "7fd98084bd0f91da990ffd5fcd0ccbf69407b7ddf5236bb7d95cab487299e464",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.63099721406414%2C30.13681011237572%2C-97.62632306020353%2C30.14085251266318&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    },
+    {
+     "name": "b012.tif",
+     "bytes": 1049510,
+     "sha256": "666f29f9e73a98d20d2c13f494ea6dd133ce31f4c93ada454ca5725c7be82939",
+     "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-97.62632306020353%2C30.13681011237572%2C-97.62164890634293%2C30.14085251266318&bboxSR=4326&imageSR=4326&size=450%2C450&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image"
+    }
+   ]
+  }
+ ],
+ "track_modified_year": null,
+ "vintage_mismatch": null,
+ "vintage_note": "track_modified_year not researched in P0 (D16 list pending user decision)",
+ "georef": {
+  "method": "similarity fit (rotation, translation, scale clamped to [0.995,1.005]) of TUMFTM centerline to OSM raceway geometry in UTM; mirror=False; OSM geometry not stored",
+  "crs_note": "WGS84 UTM central meridian -99 deg",
+  "params": {
+   "theta_rad": 1.312020080888254e-05,
+   "scale": 0.9967132802543968,
+   "t_utm": [
+    630776.5376180928,
+    3334359.957809702
+   ]
+  },
+  "residual_rms_m": 1.0740428699228204,
+  "residual_p95_m": 1.7593174598651957
+ },
+ "processing": {
+  "script": "scripts/v3/p0_process.py",
+  "script_sha256": "a715ddc7e9054ceb7cde1ecca0931d2812d1452aca484655e2ba984a91cbeaae",
+  "thresholds_sha256": "a26671dee3fb9ccd84ff5dedd2d5e194fb5fdf9f2e5289d59b553a60a1a3bbd0",
+  "params": {
+   "mu_glo30_window_m": 200,
+   "kv_window_m": 100,
+   "mu_hires_window_m": 100,
+   "banking": "4 m sections, 40 m mean"
+  }
+ },
+ "quality": {
+  "glo_nan_fraction": 0.0,
+  "glo_masked_fraction": 0.0,
+  "glo_closure_g1_raw": -3.9610066442205036e-13,
+  "georef_quality": "hires_ok",
+  "local_resid_max_m": 3.197669683886023,
+  "local_resid_masked_fraction": 0.0009076057360682519,
+  "hires_masked_fraction": 0.003085859502632071,
+  "T4": {
+   "ascent_hires_m": 56.370425665239836,
+   "ascent_glo_m": 60.718283623273955,
+   "ascent_diff_m": 4.347857958034119,
+   "ascent_tol_m": 12.143656724654791,
+   "extrema_pos_diff_m": 65.99551631709392,
+   "pass": true
+  },
+  "L3_over_L": 1.000581948199817,
+  "bank_valid_fraction": 0.9963715529753265,
+  "bank_fit_rms_median_m": 0.004330433183151436,
+  "kv_known": true,
+  "bank_known": true
+ },
+ "raw_in_git": false,
+ "raw_fetch": "see sources[].files[].url; raw files kept untracked under .scratch/raw/<source>_<track>/"
+}

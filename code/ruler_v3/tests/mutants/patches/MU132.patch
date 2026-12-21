@@ -1,0 +1,13 @@
+diff --git a/harness_v3/landlock.py b/harness_v3/landlock.py
+index c9f2938..a5c72cf 100644
+--- a/harness_v3/landlock.py
++++ b/harness_v3/landlock.py
+@@ -332,7 +332,7 @@ def gpu_device_files(dev_dir="/dev"):
+     only (regular files when `dev_dir` is not `/dev`: test stand-ins).  Returns the sorted paths that exist; [] on a
+     host without them."""
+     import re
+-    rx = re.compile(r"^(nvidia[0-9]+|nvidiactl|nvidia-uvm)$")
++    rx = re.compile(r"^(nvidia[0-9]+|nvidiactl|nvidia-uvm|nvidia-uvm-tools|nvidia-modeset)$")
+     out = []
+     try:
+         names = sorted(os.listdir(dev_dir))

@@ -1,0 +1,13 @@
+diff --git a/harness_v3/evallog.py b/harness_v3/evallog.py
+index e79eb44..c3f7dae 100644
+--- a/harness_v3/evallog.py
++++ b/harness_v3/evallog.py
+@@ -97,7 +97,7 @@ def _check_anchors(chain, rows):
+         if seq > len(chain) or chain[seq - 1][1] != sha:
+             raise ChainError(f"anchor mismatch at line {seq}")
+         last = max(last, seq)
+-    if len(chain) != last:
++    if len(chain) < last:
+         raise ChainError(f"unanchored tail: the chain has {len(chain)} line(s) but the last anchor row is for line {last}")
+ 
+ 

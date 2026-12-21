@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..0b9714c 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -227,7 +227,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+         vxw = vx - yi * r
+         vyw = vy + xi * r
+         # SDD §4.2.4 slip angle alpha_i = delta_i - atan2(vy + x_i r, max(vx - y_i r, 1)) / T.1.4, T.1.6 (A11)
+-        den = vxw if vxw > V_SLIP_MIN else V_SLIP_MIN
++        den = vx if vx > V_SLIP_MIN else V_SLIP_MIN
+         alpha = di - math.atan2(vyw, den)
+         # SDD §4.2.4 longitudinal saturation Fx_w <- clip(Fx_w, -lim, +lim) / T.1.4
+         fxw = out[O_FDRV + i]

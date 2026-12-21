@@ -1,0 +1,18 @@
+{
+ "track": "ims",
+ "zone_lon0": -87,
+ "n_osm_ways": 46,
+ "n_osm_pts": 5188,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": -3.139339708635555,
+ "scale": 0.9989301346363528,
+ "t_utm": [
+  565885.6984744287,
+  4405503.839798961
+ ],
+ "resid_rms_m": 2.9572008486153427,
+ "resid_p95_m": 7.125564751391888,
+ "resid_max_m": 8.15557845838207,
+ "rms_other_hypothesis": null
+}

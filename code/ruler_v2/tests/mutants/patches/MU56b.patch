@@ -1,0 +1,13 @@
+diff --git a/harness_v2/evallog.py b/harness_v2/evallog.py
+index ffd208c..c891c21 100644
+--- a/harness_v2/evallog.py
++++ b/harness_v2/evallog.py
+@@ -67,7 +67,7 @@ def read_chain(path=None):
+             rec = json.loads(line)
+         except Exception as e:
+             raise ChainError(f"line {i} is not JSON: {e}")
+-        if rec.get("seq") != i or rec.get("prev") != prev:
++        if rec.get("seq") != i:
+             raise ChainError(f"chain broken at line {i}")
+         if _canon(rec) != line:
+             raise ChainError(f"line {i} is not in canonical form")

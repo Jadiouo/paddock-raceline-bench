@@ -1,0 +1,30 @@
+{
+ "mode": "generalist",
+ "train_tracks": [
+  "austin",
+  "brandshatch",
+  "catalunya",
+  "hockenheim",
+  "melbourne",
+  "mexicocity",
+  "montreal",
+  "nuerburgring",
+  "oschersleben",
+  "sakhir",
+  "saopaulo",
+  "sepang",
+  "shanghai",
+  "sochi",
+  "spielberg",
+  "yasmarina",
+  "zandvoort"
+ ],
+ "selection_tracks": [
+  "ims",
+  "norisring",
+  "silverstone",
+  "moscowraceway"
+ ],
+ "uses_offmodel_ranges": false,
+ "note": "V-w8 seed0 alone checkpoint (studies/rg2_eval/run/v_w8/policy_alone.npz, sha256 e9d32889...); trained with 234 auxiliary tracks (data_aux/teacher/train_set.json, none in the test group). Student alone, no shield (no shield_config.json)."
+}

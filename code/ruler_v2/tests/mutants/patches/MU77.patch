@@ -1,0 +1,13 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index 19182de..29b8ae4 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -450,7 +450,7 @@ def main(argv=None):
+     # r7 blue2 (HIGH-1 a): nothing of the training tree may outlive the training: kill the process group and every
+     # descendant (daemons that double-forked and called setsid come to us through the subreaper), THEN drain the
+     # channel (descendants hold its fd) and only then scan the artifacts.
+-    n_killed, survivors = kill_tree(proc.pid)
++    n_killed, survivors = 0, set()
+     th.join(timeout=10)
+     pump_alive = th.is_alive()
+     out_f.close()

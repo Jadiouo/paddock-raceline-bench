@@ -1,0 +1,13 @@
+diff --git a/harness_v3/guard.py b/harness_v3/guard.py
+index fc89167..7d1503e 100644
+--- a/harness_v3/guard.py
++++ b/harness_v3/guard.py
+@@ -150,7 +150,7 @@ def ncc_max(a, b):
+     if na < 1e-12 or nb < 1e-12:
+         return 0.0
+     c = np.fft.irfft(np.fft.rfft(a) * np.conj(np.fft.rfft(b)), n=len(a))
+-    return float(c.max() / (na * nb))
++    return float(c[0] / (na * nb))
+ 
+ 
+ def signature_ncc(sig_a, sig_b):

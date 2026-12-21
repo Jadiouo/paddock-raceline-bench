@@ -1,0 +1,49 @@
+diff --git a/harness_v3/guard.py b/harness_v3/guard.py
+index 7cd7e1a..eb788e5 100644
+--- a/harness_v3/guard.py
++++ b/harness_v3/guard.py
+@@ -78,8 +78,12 @@ def seal(phase, sink=None):
+         _PHASE, _SINK, _SEALED = phase, sink, True
+ 
+ 
++def _cur_phase():
++    return os.environ.get("RACELINE_PHASE", "unset")
++
++
+ def phase():
+-    return _PHASE
++    return _cur_phase()
+ 
+ 
+ def install_hash_only(prot, oracle):
+@@ -291,7 +295,7 @@ def _signature_reason(x, y, call, track):
+ 
+ def check_load(name, directory=None, call="load_track"):
+     """Called by track.load_track / build_track with the requested name and the resolved directory."""
+-    if _PHASE != "train":
++    if _cur_phase() != "train":
+         return
+     hit = _name_hit(name, directory)
+     if hit:
+@@ -323,7 +327,7 @@ def _directory_reason(name, d, call):
+ 
+ def check_polyline(name, x, y, call="Simulator"):
+     """Called by Simulator(...) (and load_track after reading processed.npz) with the loaded centre line."""
+-    if _PHASE != "train":
++    if _cur_phase() != "train":
+         return
+     hit = _name_hit(name, None)
+     if hit:
+diff --git a/harness_v3/train_audited.py b/harness_v3/train_audited.py
+index 19182de..5070249 100644
+--- a/harness_v3/train_audited.py
++++ b/harness_v3/train_audited.py
+@@ -121,7 +121,7 @@ def child_main(method, tracks, base, iso="detect-only", payload="{}"):
+     the parent as an argument (SHA-256 only), this process never reads a test-track file, and the curvature signatures
+     stay in the parent (L1 asks it through the audit channel, L3 runs there after the child exits)."""
+     fd = int(os.environ.pop("RACELINE_AUDIT_FD"))
+-    phase = os.environ.pop("RACELINE_PHASE")
++    phase = os.environ["RACELINE_PHASE"]
+     from . import audit, guard
+     pl = json.loads(payload)
+     shas = {k: tuple(v) for k, v in pl["shas"].items()}

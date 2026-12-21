@@ -1,0 +1,20 @@
+diff --git a/harness_v2/leaderboard.py b/harness_v2/leaderboard.py
+index 5f113a9..c2fe3c6 100644
+--- a/harness_v2/leaderboard.py
++++ b/harness_v2/leaderboard.py
+@@ -298,7 +298,14 @@ def latest_audit(results, method, base=None):
+     `audit_index: "legacy"`."""
+     from . import audit
+     d = results / "audit" / method
+-    items, mode = audit.verified_audits(d)
++    items = []
++    for p in sorted(d.glob("*.json")) if d.is_dir() else []:
++        try:
++            items.append(json.loads(p.read_text()))
++        except Exception:
++            continue
++    items.sort(key=lambda j: j.get("created_utc", ""))
++    mode = "legacy"
+     if not items:
+         return None
+     best = dict(items[-1])

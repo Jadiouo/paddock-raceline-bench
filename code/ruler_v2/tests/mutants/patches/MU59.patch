@@ -1,0 +1,22 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..415e35e 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -74,7 +74,7 @@ def diff_split(F_r, dv, l_RL, l_RR, P):
+     if lam > 0.5 * F_r:
+         lam = 0.5 * F_r
+     delta = lam * math.tanh(abs(dv) / P[P_VEPS])             # Delta = lambda tanh(|dv|/v_eps)
+-    if dv >= 0.0:                                            # slow wheel s = RL if dv >= 0
++    if dv < 0.0:                                             # slow wheel s = RL if dv >= 0
+         l_s = l_RL
+         l_f = l_RR
+     else:
+@@ -84,7 +84,7 @@ def diff_split(F_r, dv, l_RL, l_RR, P):
+     Fs = min(Fs, l_s)                                        # step 1
+     Ff = min(F_r - Fs, l_f, Fs + 2.0 * lam)                  # step 2
+     Fs = min(F_r - Ff, l_s, Ff + 2.0 * lam)                  # step 3
+-    if dv >= 0.0:
++    if dv < 0.0:
+         return Fs, Ff
+     return Ff, Fs
+ 

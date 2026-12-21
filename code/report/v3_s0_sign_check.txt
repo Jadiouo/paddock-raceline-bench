@@ -1,0 +1,9 @@
+Omega_z_p - Omega_z(spec)          = 0
+Omega_y_p + kappa_n(spec)          = 0
+Omega_x_p + Omega_x(spec)          = 0
+kn^2+Oz^2-(kv^2+kg^2)              = 0
+helix numeric  Omega_z=0.019713380 (hand cos^2/a=0.019713380)
+helix numeric  Omega_x=-0.002377026 (hand -sin*cos/a=-0.002377026)
+helix numeric  kappa_n=1.445e-14 (hand 0)
+spec formula   Omega_x=-0.002377026
+ALL OK

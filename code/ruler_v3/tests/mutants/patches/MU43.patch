@@ -1,0 +1,15 @@
+diff --git a/ruler_v3/track.py b/ruler_v3/track.py
+index 4445688..5283970 100644
+--- a/ruler_v3/track.py
++++ b/ruler_v3/track.py
+@@ -391,8 +391,8 @@ def project_window_scalar(px, py, s_prev, tx, ty, tth, tk, twl, twr, ds, N):
+     """Windowed projection of (px, py).  s_prev is the UNWRAPPED progress of the previous step.
+     Returns (s_unw, n, theta_foot, wL, wR, edge); edge = -1/+1 when the best sample is the first/last
+     window sample (progress left the window), else 0.  n is left-positive."""
+-    kb = int(WINDOW_BACK_M / ds)
+-    kf = int(_math.ceil(WINDOW_FWD_M / ds))
++    kb = N // 2
++    kf = N // 2
+     base = int(_math.floor(s_prev / ds + 0.5))
+     best = 1e300
+     kbest = 0

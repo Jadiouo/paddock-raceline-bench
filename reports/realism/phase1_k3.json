@@ -1,0 +1,284 @@
+{
+ "note": "holdout (hockenheim, sepang) already viewed; numbers below are NOT a blind test. Nothing frozen.",
+ "pooled_transfer_validation_silverstone": {
+  "K1": {
+   "actual_T": 121.49526276617438,
+   "pooled_pred_T": 121.819,
+   "err_pp": 0.266
+  },
+  "K2": {
+   "actual_T": 122.20187922105507,
+   "pooled_pred_T": 122.494,
+   "err_pp": 0.239
+  }
+ },
+ "candidates": {
+  "K1": {
+   "theta": [
+    1.105,
+    1.045,
+    0.970839
+   ],
+   "cal_resid_pp": {
+    "austin": 4.855,
+    "brandshatch": 5.67,
+    "catalunya": 5.545,
+    "sakhir": -1.576,
+    "saopaulo": 1.938,
+    "spielberg": 3.439
+   },
+   "cal_median_abs": 4.147,
+   "silverstone_pp": {
+    "silverstone": 4.139
+   },
+   "holdout_pred_pp": {
+    "hockenheim": 5.373,
+    "sepang": 0.618
+   },
+   "loo_median_abs": 4.25,
+   "loo_max_abs": 6.112
+  },
+  "K2": {
+   "theta": [
+    1.12,
+    1.0,
+    1.0
+   ],
+   "cal_resid_pp": {
+    "austin": 5.352,
+    "brandshatch": 6.226,
+    "catalunya": 5.885,
+    "sakhir": -0.923,
+    "saopaulo": 2.413,
+    "spielberg": 4.233
+   },
+   "cal_median_abs": 4.792,
+   "silverstone_pp": {
+    "silverstone": 4.692
+   },
+   "holdout_pred_pp": {
+    "hockenheim": 5.925,
+    "sepang": 1.171
+   },
+   "loo_median_abs": 4.832,
+   "loo_max_abs": 6.565
+  },
+  "K3@1388.3": {
+   "mass_kg": 1388.3,
+   "mass_scale": 0.970839,
+   "s_mu": 1.105,
+   "s_P": 1.045,
+   "s_mu_at_bound": false,
+   "s_P_at_bound": false,
+   "J": 31.096,
+   "cal_resid_pp": {
+    "austin": 4.855,
+    "brandshatch": 5.67,
+    "catalunya": 5.545,
+    "sakhir": -1.576,
+    "saopaulo": 1.938,
+    "spielberg": 3.439
+   },
+   "cal_median_abs": 4.147,
+   "cal_max_abs": 5.67,
+   "loo": {
+    "austin": {
+     "theta": [
+      1.087,
+      1.05
+     ],
+     "resid_pp": 5.281
+    },
+    "brandshatch": {
+     "theta": [
+      1.087,
+      1.05
+     ],
+     "resid_pp": 6.112
+    },
+    "catalunya": {
+     "theta": [
+      1.087,
+      1.05
+     ],
+     "resid_pp": 6.026
+    },
+    "sakhir": {
+     "theta": [
+      1.117,
+      1.039
+     ],
+     "resid_pp": -1.795
+    },
+    "saopaulo": {
+     "theta": [
+      1.117,
+      1.039
+     ],
+     "resid_pp": 1.669
+    },
+    "spielberg": {
+     "theta": [
+      1.117,
+      1.039
+     ],
+     "resid_pp": 3.219
+    }
+   },
+   "loo_median_abs": 4.25,
+   "loo_max_abs": 6.112,
+   "silverstone_pp": {
+    "silverstone": 4.139
+   },
+   "holdout_pred_pp": {
+    "hockenheim": 5.373,
+    "sepang": 0.618
+   }
+  },
+  "K3@1408.3": {
+   "mass_kg": 1408.3,
+   "mass_scale": 0.984825,
+   "s_mu": 1.107,
+   "s_P": 1.046,
+   "s_mu_at_bound": false,
+   "s_P_at_bound": false,
+   "J": 32.56,
+   "cal_resid_pp": {
+    "austin": 5.014,
+    "brandshatch": 5.852,
+    "catalunya": 5.678,
+    "sakhir": -1.413,
+    "saopaulo": 2.084,
+    "spielberg": 3.619
+   },
+   "cal_median_abs": 4.317,
+   "cal_max_abs": 5.852,
+   "loo": {
+    "austin": {
+     "theta": [
+      1.092,
+      1.051
+     ],
+     "resid_pp": 5.371
+    },
+    "brandshatch": {
+     "theta": [
+      1.092,
+      1.051
+     ],
+     "resid_pp": 6.222
+    },
+    "catalunya": {
+     "theta": [
+      1.092,
+      1.051
+     ],
+     "resid_pp": 6.084
+    },
+    "sakhir": {
+     "theta": [
+      1.12,
+      1.04
+     ],
+     "resid_pp": -1.631
+    },
+    "saopaulo": {
+     "theta": [
+      1.12,
+      1.04
+     ],
+     "resid_pp": 1.815
+    },
+    "spielberg": {
+     "theta": [
+      1.12,
+      1.04
+     ],
+     "resid_pp": 3.399
+    }
+   },
+   "loo_median_abs": 4.385,
+   "loo_max_abs": 6.222,
+   "silverstone_pp": {
+    "silverstone": 4.3
+   },
+   "holdout_pred_pp": {
+    "hockenheim": 5.533,
+    "sepang": 0.779
+   }
+  },
+  "K3@1430.0": {
+   "mass_kg": 1430.0,
+   "mass_scale": 1.0,
+   "s_mu": 1.112,
+   "s_P": 1.047,
+   "s_mu_at_bound": false,
+   "s_P_at_bound": false,
+   "J": 34.695,
+   "cal_resid_pp": {
+    "austin": 5.127,
+    "brandshatch": 5.985,
+    "catalunya": 5.756,
+    "sakhir": -1.291,
+    "saopaulo": 2.182,
+    "spielberg": 3.769
+   },
+   "cal_median_abs": 4.448,
+   "cal_max_abs": 5.985,
+   "loo": {
+    "austin": {
+     "theta": [
+      1.097,
+      1.052
+     ],
+     "resid_pp": 5.481
+    },
+    "brandshatch": {
+     "theta": [
+      1.097,
+      1.052
+     ],
+     "resid_pp": 6.353
+    },
+    "catalunya": {
+     "theta": [
+      1.097,
+      1.052
+     ],
+     "resid_pp": 6.158
+    },
+    "sakhir": {
+     "theta": [
+      1.125,
+      1.041
+     ],
+     "resid_pp": -1.507
+    },
+    "saopaulo": {
+     "theta": [
+      1.125,
+      1.041
+     ],
+     "resid_pp": 1.917
+    },
+    "spielberg": {
+     "theta": [
+      1.125,
+      1.041
+     ],
+     "resid_pp": 3.546
+    }
+   },
+   "loo_median_abs": 4.513,
+   "loo_max_abs": 6.353,
+   "silverstone_pp": {
+    "silverstone": 4.415
+   },
+   "holdout_pred_pp": {
+    "hockenheim": 5.649,
+    "sepang": 0.894
+   }
+  },
+  "K3@1388.3_equals_K1": true
+ }
+}

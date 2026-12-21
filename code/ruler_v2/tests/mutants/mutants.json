@@ -1,0 +1,1137 @@
+{
+ "_comment": "V2-G5 / V2-X1. Generated from SDD_v2 §T.8.1 (MU01..MU91). 'killers' = test-ID bodies (V2- prefix dropped; the (x) suffix names the sub-assertion). 'patch' = path relative to ruler_v2/tests/mutants/ (to be written by the mutation-testing task; V2-G5 requires it to exist).",
+ "mutants": [
+  {
+   "id": "MU01",
+   "description": "側向載重轉移方向寫反（內外輪對調）",
+   "killers": [
+    "V2-P2(c)",
+    "V2-P11",
+    "V2-T2b(a)"
+   ],
+   "patch": "patches/MU01.patch"
+  },
+  {
+   "id": "MU02",
+   "description": "抗滾分配寫反（`ρ_f ↔ 1 − ρ_f`）",
+   "killers": [
+    "V2-T2b(a)(b)",
+    "V2-P2(a)",
+    "V2-P11"
+   ],
+   "patch": "patches/MU02.patch"
+  },
+  {
+   "id": "MU03",
+   "description": "前後輪距互換（`t_f ↔ t_r`）",
+   "killers": [
+    "V2-P2(a)(d)",
+    "V2-P11"
+   ],
+   "patch": "patches/MU03.patch"
+  },
+  {
+   "id": "MU04",
+   "description": "`ΔF` 以 `h` 取代 `h_φ`（力矩不平衡）",
+   "killers": [
+    "V2-P2(b)",
+    "V2-P11"
+   ],
+   "patch": "patches/MU04.patch"
+  },
+  {
+   "id": "MU05",
+   "description": "`ΔF` 漏掉幾何項（`h_rf, h_rr`）",
+   "killers": [
+    "V2-P2(a)(b)"
+   ],
+   "patch": "patches/MU05.patch"
+  },
+  {
+   "id": "MU06",
+   "description": "側向載重轉移關閉（`ΔF ≡ 0`）",
+   "killers": [
+    "V2-P2(a)",
+    "V2-T2b",
+    "V2-T3",
+    "V2-D4(a)"
+   ],
+   "patch": "patches/MU06.patch"
+  },
+  {
+   "id": "MU07",
+   "description": "`a_y` 取成 `a_x`，或漏掉 `vx·r` 項",
+   "killers": [
+    "V2-P2(f)",
+    "V2-T2b"
+   ],
+   "patch": "patches/MU07.patch"
+  },
+  {
+   "id": "MU08",
+   "description": "抬輪時不重分配（夾限後總和不守恆）",
+   "killers": [
+    "V2-P1"
+   ],
+   "patch": "patches/MU08.patch"
+  },
+  {
+   "id": "MU09",
+   "description": "縱向載重轉移符號反（`a_x` 項反號）",
+   "killers": [
+    "V2-P5",
+    "V2-P6",
+    "V2-D1"
+   ],
+   "patch": "patches/MU09.patch"
+  },
+  {
+   "id": "MU10",
+   "description": "下壓力前後比例互換（`b_aero ↔ 1 − b_aero`）",
+   "killers": [
+    "V2-P1",
+    "V2-P11"
+   ],
+   "patch": "patches/MU10.patch"
+  },
+  {
+   "id": "MU11",
+   "description": "下壓力不計入軸載重",
+   "killers": [
+    "V2-P1",
+    "V2-P11"
+   ],
+   "patch": "patches/MU11.patch"
+  },
+  {
+   "id": "MU12",
+   "description": "`Fz0_w` 用 `Fz0`（沒有折半）",
+   "killers": [
+    "V2-P10(a)(d)",
+    "V2-D1"
+   ],
+   "patch": "patches/MU12.patch"
+  },
+  {
+   "id": "MU13",
+   "description": "逐輪 μ 用軸載重而非輪載重",
+   "killers": [
+    "V2-P10(a)",
+    "V2-T3"
+   ],
+   "patch": "patches/MU13.patch"
+  },
+  {
+   "id": "MU14",
+   "description": "摩擦橢圓在輪級被省略（或改成軸級）",
+   "killers": [
+    "V2-P10(b)",
+    "V2-T3"
+   ],
+   "patch": "patches/MU14.patch"
+  },
+  {
+   "id": "MU15",
+   "description": "滑移角漏掉 `−y_i·r` 輪速項",
+   "killers": [
+    "V2-P10(e)",
+    "V2-P11"
+   ],
+   "patch": "patches/MU15.patch"
+  },
+  {
+   "id": "MU16",
+   "description": "滑移角 `−y_i·r` 符號反",
+   "killers": [
+    "V2-P10(e)",
+    "V2-P11"
+   ],
+   "patch": "patches/MU16.patch"
+  },
+  {
+   "id": "MU17",
+   "description": "前輪轉向力投影少 `cosδ`／`sinδ`",
+   "killers": [
+    "V2-P11",
+    "V2-D1"
+   ],
+   "patch": "patches/MU17.patch"
+  },
+  {
+   "id": "MU18",
+   "description": "四輪力矩少一項：橫擺力矩漏掉 `−y_i·Fxb_i`",
+   "killers": [
+    "V2-P11",
+    "V2-P12(c)",
+    "V2-P7(d)"
+   ],
+   "patch": "patches/MU18.patch"
+  },
+  {
+   "id": "MU19",
+   "description": "四輪力矩少一項：漏掉某輪（RR）的 `x_i·Fyb_i`",
+   "killers": [
+    "V2-P11",
+    "V2-P12(c)"
+   ],
+   "patch": "patches/MU19.patch"
+  },
+  {
+   "id": "MU20",
+   "description": "後輪被加上轉向角",
+   "killers": [
+    "V2-P11",
+    "V2-P10(e)"
+   ],
+   "patch": "patches/MU20.patch"
+  },
+  {
+   "id": "MU21",
+   "description": "換檔不中斷扭力",
+   "killers": [
+    "V2-P4",
+    "V2-P5"
+   ],
+   "patch": "patches/MU21.patch"
+  },
+  {
+   "id": "MU22",
+   "description": "換檔中斷長度差一個積分步",
+   "killers": [
+    "V2-P4"
+   ],
+   "patch": "patches/MU22.patch"
+  },
+  {
+   "id": "MU23",
+   "description": "換檔完成後檔位沒更新（或提早更新）",
+   "killers": [
+    "V2-P4",
+    "V2-P5"
+   ],
+   "patch": "patches/MU23.patch"
+  },
+  {
+   "id": "MU24",
+   "description": "齒比反用，或漏掉主減速比／效率 η",
+   "killers": [
+    "V2-P9",
+    "V2-T1",
+    "V2-P5"
+   ],
+   "patch": "patches/MU24.patch"
+  },
+  {
+   "id": "MU25",
+   "description": "沒有轉速上限（斷油缺漏）",
+   "killers": [
+    "V2-T1b",
+    "V2-P9"
+   ],
+   "patch": "patches/MU25.patch"
+  },
+  {
+   "id": "MU26",
+   "description": "起步轉速下限 `ω_idle` 缺漏",
+   "killers": [
+    "V2-P9(iii)",
+    "V2-P5"
+   ],
+   "patch": "patches/MU26.patch"
+  },
+  {
+   "id": "MU27",
+   "description": "扭力曲線用最近鄰而非線性內插",
+   "killers": [
+    "V2-P9",
+    "V2-P5"
+   ],
+   "patch": "patches/MU27.patch"
+  },
+  {
+   "id": "MU28",
+   "description": "差速器方向錯（快輪多拿驅動力）",
+   "killers": [
+    "V2-P7(b)(g)",
+    "V2-P11"
+   ],
+   "patch": "patches/MU28.patch"
+  },
+  {
+   "id": "MU29",
+   "description": "差速器預載被忽略",
+   "killers": [
+    "V2-P7(b)"
+   ],
+   "patch": "patches/MU29.patch"
+  },
+  {
+   "id": "MU30",
+   "description": "差速器在煞車時也作用",
+   "killers": [
+    "V2-P7(e)"
+   ],
+   "patch": "patches/MU30.patch"
+  },
+  {
+   "id": "MU31",
+   "description": "差速器偏壓沒有上限（`λ > F_r/2`）",
+   "killers": [
+    "V2-P7(c)"
+   ],
+   "patch": "patches/MU31.patch"
+  },
+  {
+   "id": "MU32",
+   "description": "差速器 `Δv` 用前輪距",
+   "killers": [
+    "V2-P7(b)(d)"
+   ],
+   "patch": "patches/MU32.patch"
+  },
+  {
+   "id": "MU33",
+   "description": "開放差速依載重比分配而非平分",
+   "killers": [
+    "V2-P7(a)"
+   ],
+   "patch": "patches/MU33.patch"
+  },
+  {
+   "id": "MU34",
+   "description": "煞車比例互換（`β ↔ 1 − β`）",
+   "killers": [
+    "V2-P6",
+    "V2-D1"
+   ],
+   "patch": "patches/MU34.patch"
+  },
+  {
+   "id": "MU35",
+   "description": "煞車力不按輪平分（每輪拿整軸力）",
+   "killers": [
+    "V2-P6",
+    "V2-D1"
+   ],
+   "patch": "patches/MU35.patch"
+  },
+  {
+   "id": "MU36",
+   "description": "檔位指令：越級被允許",
+   "killers": [
+    "V2-P8",
+    "V2-T5"
+   ],
+   "patch": "patches/MU36.patch"
+  },
+  {
+   "id": "MU37",
+   "description": "檔位指令：換檔中可再換檔（或重啟計時）",
+   "killers": [
+    "V2-P8",
+    "V2-T5"
+   ],
+   "patch": "patches/MU37.patch"
+  },
+  {
+   "id": "MU38",
+   "description": "檔位指令：降檔不檢查過轉速（或以舊檔齒比檢查）",
+   "killers": [
+    "V2-P8",
+    "V2-T5"
+   ],
+   "patch": "patches/MU38.patch"
+  },
+  {
+   "id": "MU39",
+   "description": "檔位超出範圍被 clip 到 [1, N] 而非 reject",
+   "killers": [
+    "V2-P8",
+    "V2-T5"
+   ],
+   "patch": "patches/MU39.patch"
+  },
+  {
+   "id": "MU40",
+   "description": "斷油被當成 reject（物理飽和誤判為違規；`inputs.check` 版，r10 限定）",
+   "killers": [
+    "V2-T1b",
+    "V2-T5"
+   ],
+   "patch": "patches/MU40.patch"
+  },
+  {
+   "id": "MU41",
+   "description": "RK4 改為 RK2／Euler，或 `h` 改為 2 ms",
+   "killers": [
+    "V2-D1",
+    "V2-P5",
+    "V2-P4"
+   ],
+   "patch": "patches/MU41.patch"
+  },
+  {
+   "id": "MU42",
+   "description": "`a_x` 步末不取 RK4 加權平均（取最後階段值）",
+   "killers": [
+    "V2-D1"
+   ],
+   "patch": "patches/MU42.patch"
+  },
+  {
+   "id": "MU43",
+   "description": "窗口投影改成全域最近點",
+   "killers": [
+    "V2-T4a",
+    "V2-M5"
+   ],
+   "patch": "patches/MU43.patch"
+  },
+  {
+   "id": "MU44",
+   "description": "時間上限寫死 400 s",
+   "killers": [
+    "V2-M7"
+   ],
+   "patch": "patches/MU44.patch"
+  },
+  {
+   "id": "MU45",
+   "description": "`HeldoutTrackError` 守衛放行測試組",
+   "killers": [
+    "V2-R1",
+    "V2-R2"
+   ],
+   "patch": "patches/MU45.patch"
+  },
+  {
+   "id": "MU46",
+   "description": "產物掃描不檢查 float32 或不檢查 `.npy`",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU46.patch"
+  },
+  {
+   "id": "MU47",
+   "description": "超出擾動套件 O3 的前後軸 μ 用同一個因子",
+   "killers": [
+    "V2-R7(e)"
+   ],
+   "patch": "patches/MU47.patch"
+  },
+  {
+   "id": "MU48",
+   "description": "種子在 import 時產生（跨評分重複）",
+   "killers": [
+    "V2-R8(b)",
+    "V2-S1(d)",
+    "V2-R8"
+   ],
+   "patch": "patches/MU48.patch"
+  },
+  {
+   "id": "MU49",
+   "description": "擾動套件抽樣順序與定義不同",
+   "killers": [
+    "V2-R7(d)"
+   ],
+   "patch": "patches/MU49.patch"
+  },
+  {
+   "id": "MU50",
+   "description": "Wilson 下界用常態近似（Wald 區間）",
+   "killers": [
+    "V2-R9"
+   ],
+   "patch": "patches/MU50.patch"
+  },
+  {
+   "id": "MU51",
+   "description": "差速器夾限的驅動力直接損失（不重分配）",
+   "killers": [
+    "V2-P7(f)"
+   ],
+   "patch": "patches/MU51.patch"
+  },
+  {
+   "id": "MU52",
+   "description": "開放差速不受弱輪限制（各輪獨立夾限）",
+   "killers": [
+    "V2-P7(a)(f)"
+   ],
+   "patch": "patches/MU52.patch"
+  },
+  {
+   "id": "MU53",
+   "description": "曲率簽章比對只比正向（不比反向／循環移位）",
+   "killers": [
+    "V2-R1(c)",
+    "V2-R2"
+   ],
+   "patch": "patches/MU53.patch"
+  },
+  {
+   "id": "MU54",
+   "description": "守衛每次呼叫才讀環境變數（階段未封存）",
+   "killers": [
+    "V2-R1(f)"
+   ],
+   "patch": "patches/MU54.patch"
+  },
+  {
+   "id": "MU55",
+   "description": "開檔不算內容雜湊（只比路徑）",
+   "killers": [
+    "V2-R1(d)"
+   ],
+   "patch": "patches/MU55.patch"
+  },
+  {
+   "id": "MU56",
+   "description": "評測計數檔無雜湊鏈（可改寫）",
+   "killers": [
+    "V2-R10(d)"
+   ],
+   "patch": "patches/MU56.patch"
+  },
+  {
+   "id": "MU57",
+   "description": "低速 `F_roll` 改回常數（`vx = 0` 時仍作用）",
+   "killers": [
+    "V2-P14(a)",
+    "V2-P5"
+   ],
+   "patch": "patches/MU57.patch"
+  },
+  {
+   "id": "MU58",
+   "description": "尖峰偵測把真實髮夾（Shanghai s ≈ 4802 m 的 12 m 髮夾，或 R = 7 m 合成髮夾）當尖峰削掉",
+   "killers": [
+    "V2-M11"
+   ],
+   "patch": "patches/MU58.patch"
+  },
+  {
+   "id": "MU59",
+   "description": "差速器偏壓的慢輪判斷反（以 `Δv` 符號反選慢輪）",
+   "killers": [
+    "V2-P7(b)",
+    "V2-P7(f)"
+   ],
+   "patch": "patches/MU59.patch"
+  },
+  {
+   "id": "MU60",
+   "description": "評測計數以程式碼雜湊累計（改一個字元即歸零）",
+   "killers": [
+    "V2-R10(b)(c)"
+   ],
+   "patch": "patches/MU60.patch"
+  },
+  {
+   "id": "MU61",
+   "description": "評測鏈頭錨點檢查被省略（可整串重寫 `eval_log.jsonl`）",
+   "killers": [
+    "V2-R10(h)"
+   ],
+   "patch": "patches/MU61.patch"
+  },
+  {
+   "id": "MU62",
+   "description": "方法雜湊只含 `policy.py`（不含整個方法目錄與評測期載入的範圍外檔案）",
+   "killers": [
+    "V2-R10(g)"
+   ],
+   "patch": "patches/MU62.patch"
+  },
+  {
+   "id": "MU63",
+   "description": "`gen_ratio_fresh` 參與排序",
+   "killers": [
+    "V2-R11(c)"
+   ],
+   "patch": "patches/MU63.patch"
+  },
+  {
+   "id": "MU64",
+   "description": "耐打合併以各賽道 `R_lo` 平均取代合併 Wilson",
+   "killers": [
+    "V2-R13(c)"
+   ],
+   "patch": "patches/MU64.patch"
+  },
+  {
+   "id": "MU65",
+   "description": "practice 的 CPU／牆鐘上限未隨 `(N+2)/2` 放大（或固定不放大）",
+   "killers": [
+    "V2-R12(a)"
+   ],
+   "patch": "patches/MU65.patch"
+  },
+  {
+   "id": "MU66",
+   "description": "耐打總 CPU 預算未被執行（超過仍繼續跑完）",
+   "killers": [
+    "V2-R12(c)"
+   ],
+   "patch": "patches/MU66.patch"
+  },
+  {
+   "id": "MU67",
+   "description": "leaderboard 讀 `predicted.json` 並影響輸出",
+   "killers": [
+    "V2-R15(a)",
+    "V2-R15"
+   ],
+   "patch": "patches/MU67.patch"
+  },
+  {
+   "id": "MU68",
+   "description": "榜輸出出現合成欄位（欄位白名單被繞過）或殘留入選門檻常數／入選名單",
+   "killers": [
+    "V2-R14(a)(b)"
+   ],
+   "patch": "patches/MU68.patch"
+  },
+  {
+   "id": "MU69",
+   "description": "驗證組賽道載入未被記錄（`val_used` 與載入次數缺漏）",
+   "killers": [
+    "V2-R16(a)(c)"
+   ],
+   "patch": "patches/MU69.patch"
+  },
+  {
+   "id": "MU70",
+   "description": "**後輪 `Fy` 在高側滑時衰減 5%**（紅方變異；V2-T3、T3c、T3d 皆放過；基準實作對閉式差 −0.09%…−0.25%，變異 −3.9%…−4.4%）（r7）",
+   "killers": [
+    "V2-T3e"
+   ],
+   "patch": "patches/MU70.patch"
+  },
+  {
+   "id": "MU71",
+   "description": "seccomp 過濾器未套用（評分期：`sandbox_launch` 略過 `seccomp.apply()`，標籤照舊 `landlock`）（r9）",
+   "killers": [
+    "V2-S4"
+   ],
+   "patch": "patches/MU71.patch"
+  },
+  {
+   "id": "MU72",
+   "description": "seccomp 過濾器未套用（訓練期：`train_audited.child_main` 略過 `seccomp.apply()`，摘要照舊 `landlock`）（r9）",
+   "killers": [
+    "V2-R1"
+   ],
+   "patch": "patches/MU72.patch"
+  },
+  {
+   "id": "MU73",
+   "description": "seccomp 拒絕表漏掉 `socketpair`（`socket` 仍擋）（r9）",
+   "killers": [
+    "V2-S4",
+    "V2-R1"
+   ],
+   "patch": "patches/MU73.patch"
+  },
+  {
+   "id": "MU74",
+   "description": "seccomp 拒絕表漏掉 `io_uring_setup`（r9）",
+   "killers": [
+    "V2-S4",
+    "V2-R1"
+   ],
+   "patch": "patches/MU74.patch"
+  },
+  {
+   "id": "MU75",
+   "description": "seccomp 的 `arch` 檢查與 x32 檢查移除（非 x86_64 或 x32 編號不被 `KILL_PROCESS`）（r9）",
+   "killers": [
+    "V2-S4"
+   ],
+   "patch": "patches/MU75.patch"
+  },
+  {
+   "id": "MU76",
+   "description": "`isolation()` 不要求 seccomp 可用（seccomp 不可用時仍標 `landlock`，fail-closed 失效）（r9）",
+   "killers": [
+    "V2-S4",
+    "V2-R1"
+   ],
+   "patch": "patches/MU76.patch"
+  },
+  {
+   "id": "MU77",
+   "description": "`kill_tree` 跳過（訓練結束後不清行程樹，雙 fork＋`setsid` 的守護行程存活並於稽核後寫 `late.bin`）（r9）",
+   "killers": [
+    "V2-R1"
+   ],
+   "patch": "patches/MU77.patch"
+  },
+  {
+   "id": "MU78",
+   "description": "`kill_tree` 清不掉時不回報倖存者（`descendant_survived` 永不出現）（r9）",
+   "killers": [
+    "V2-R1"
+   ],
+   "patch": "patches/MU78.patch"
+  },
+  {
+   "id": "MU79",
+   "description": "`residue` 檢查恆回空（有殘留的方法行程仍評分）（r9）",
+   "killers": [
+    "V2-S4"
+   ],
+   "patch": "patches/MU79.patch"
+  },
+  {
+   "id": "MU80",
+   "description": "稽核記錄 schema 驗證移除（`validate_record` 恆回合格，偽造記錄進入父行程）（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU80.patch"
+  },
+  {
+   "id": "MU81",
+   "description": "摘要階段的例外被吞掉而不寫 `flagged:audit_error`（或不寫索引完成項）（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU81.patch"
+  },
+  {
+   "id": "MU82",
+   "description": "`latest_audit` 對只有 `start`、沒有完成項的 run 退回較舊的 `clean`（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU82.patch"
+  },
+  {
+   "id": "MU83",
+   "description": "`latest_audit` 忽略索引（不在索引的偽造摘要被採信，或以 `created_utc` 取代索引順序）（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU83.patch"
+  },
+  {
+   "id": "MU84",
+   "description": "`method_sha256` 不比對（稽核後改檔仍 `clean`）（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU84.patch"
+  },
+  {
+   "id": "MU85",
+   "description": "方法雜湊不含新增檔案（只比對摘要中列出的檔案；稽核後加檔仍 `clean`）（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU85.patch"
+  },
+  {
+   "id": "MU86",
+   "description": "oracle 查詢上限移除（`THR-ORACLE-MAX` 之後不旗標）（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU86.patch"
+  },
+  {
+   "id": "MU87",
+   "description": "超過 oracle 上限後仍回真實的命中答案（不再一律回未命中）（r9）",
+   "killers": [
+    "V2-R2"
+   ],
+   "patch": "patches/MU87.patch"
+  },
+  {
+   "id": "MU88",
+   "description": "訓練期寫入限制未套用（訓練子行程可寫 `results_v2/`，含偽造摘要與索引追加）（r9）",
+   "killers": [
+    "V2-R1"
+   ],
+   "patch": "patches/MU88.patch"
+  },
+  {
+   "id": "MU89",
+   "description": "訓練期寫入限制放行 `data_v2/` 的 `rename`／刪除（只擋建檔與寫入）（r9）",
+   "killers": [
+    "V2-R1"
+   ],
+   "patch": "patches/MU89.patch"
+  },
+  {
+   "id": "MU90",
+   "description": "guard 在子行程快取簽章（`guard._PROT` 保有 `sig`／`len`，`gc` 掃得到賽道陣列）（r9）",
+   "killers": [
+    "V2-R1"
+   ],
+   "patch": "patches/MU90.patch"
+  },
+  {
+   "id": "MU91",
+   "description": "子行程自行讀取受保護賽道算簽章（`child_main` 呼叫 `guard.protected()`）（r9）",
+   "killers": [
+    "V2-R1"
+   ],
+   "patch": "patches/MU91.patch"
+  },
+  {
+   "id": "MU92",
+   "description": "斷油被當成 reject（Simulator 層）： `Simulator.step` 在 `check_inputs` 之後、`ω_e > ω_max` 且 `Fx > 0` 時 `_invalid(\"input_fx_range\")`（r10；原記錄用變體 MU40b，升為必殺）",
+   "killers": [
+    "V2-T1b"
+   ],
+   "patch": "patches/MU92.patch"
+  },
+  {
+   "id": "MU93",
+   "description": "`SNAPSHOT_IGNORE` 又被填回開發清單（官方清單非空，`--official` 一律被拒）（v2.1 項 1）",
+   "killers": [
+    "V2-N1"
+   ],
+   "patch": "patches/MU93.patch"
+  },
+  {
+   "id": "MU94",
+   "description": "官方評分也使用開發主機清單（`snapshot_ignore_for(True)` 回傳 `SNAPSHOT_IGNORE_DEV`）（v2.1 項 1）",
+   "killers": [
+    "V2-N1"
+   ],
+   "patch": "patches/MU94.patch"
+  },
+  {
+   "id": "MU95",
+   "description": "評分鎖檔一律以 `O_CREAT` 開啟（`fs.protected_regular` 下他人檔案 EACCES）（v2.1 項 3）",
+   "killers": [
+    "V2-N2"
+   ],
+   "patch": "patches/MU95.patch"
+  },
+  {
+   "id": "MU96",
+   "description": "新建的評分鎖檔不 `fchmod 0666`（受 umask 限縮，他人帳號開不了）（v2.1 項 3）",
+   "killers": [
+    "V2-N2"
+   ],
+   "patch": "patches/MU96.patch"
+  },
+  {
+   "id": "MU97",
+   "description": "取得 flock 後不再核對 inode（鎖檔被刪除或替換後兩個評分各鎖一個 inode）（v2.1 項 3）",
+   "killers": [
+    "V2-N2"
+   ],
+   "patch": "patches/MU97.patch"
+  },
+  {
+   "id": "MU98",
+   "description": "鎖檔唯讀回退被拿掉（無法讀寫開啟時直接丟 PermissionError）（v2.1 項 3）",
+   "killers": [
+    "V2-N2"
+   ],
+   "patch": "patches/MU98.patch"
+  },
+  {
+   "id": "MU99",
+   "description": "`ruler_v2/README.md` 被刪除（v2.1 項 4）",
+   "killers": [
+    "V2-N3"
+   ],
+   "patch": "patches/MU99.patch"
+  },
+  {
+   "id": "MU100",
+   "description": "訓練行程不再登記 `audit_end`（`atexit` 那行拿掉）（v2.1 項 5）",
+   "killers": [
+    "V2-N4"
+   ],
+   "patch": "patches/MU100.patch"
+  },
+  {
+   "id": "MU101",
+   "description": "父行程不檢查序號缺口（`seq_gap` 不記錄違規）（v2.1 項 5）",
+   "killers": [
+    "V2-N4"
+   ],
+   "patch": "patches/MU101.patch"
+  },
+  {
+   "id": "MU102",
+   "description": "父行程接受 `seq ≠ n` 的 `audit_end`（結束記錄的一致性檢查拿掉）（v2.1 項 5）",
+   "killers": [
+    "V2-N4"
+   ],
+   "patch": "patches/MU102.patch"
+  },
+  {
+   "id": "MU103",
+   "description": "父行程不要求 `audit_end`（`audit_end_missing` 不記錄違規）（v2.1 項 5）",
+   "killers": [
+    "V2-N4"
+   ],
+   "patch": "patches/MU103.patch"
+  },
+  {
+   "id": "MU104",
+   "description": "評分啟動器不套用讀取禁令（不呼叫 `restrict_read_deny`）（v2.1 項 6、7）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU104.patch"
+  },
+  {
+   "id": "MU105",
+   "description": "讀取禁令漏掉 `results_v2`（先前評分輸出可讀）（v2.1 項 6、7）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU105.patch"
+  },
+  {
+   "id": "MU106",
+   "description": "讀取禁令漏掉 `paddock-logs-*`（stderr 日誌是 run 之間的狀態通道）（v2.1 項 7）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU106.patch"
+  },
+  {
+   "id": "MU107",
+   "description": "讀取禁令漏掉其他測試賽道的資料（只剩目錄與 v1）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU107.patch"
+  },
+  {
+   "id": "MU108",
+   "description": "讀取禁令也禁了正在評分的賽道（不看 `--track`，四條測試賽道全禁）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU108.patch"
+  },
+  {
+   "id": "MU109",
+   "description": "讀取禁令漏掉 `.git`（物件庫含歷次提交的測試賽道）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU109.patch"
+  },
+  {
+   "id": "MU110",
+   "description": "讀取禁令漏掉 v1 封存資料夾（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU110.patch"
+  },
+  {
+   "id": "MU111",
+   "description": "conftest 不再拒絕外部外掛（`plugin_injection` 恆回傳空）（v2.1 項 8）",
+   "killers": [
+    "V2-N6"
+   ],
+   "patch": "patches/MU111.patch"
+  },
+  {
+   "id": "MU112",
+   "description": "conftest 只看 `PYTEST_PLUGINS`，不看 `PYTEST_ADDOPTS`（v2.1 項 8）",
+   "killers": [
+    "V2-N6"
+   ],
+   "patch": "patches/MU112.patch"
+  },
+  {
+   "id": "MU113",
+   "description": "`evallog.verify` 不要求鏈尾有錨點（回到 v2 行為）（v2.1 項 9）",
+   "killers": [
+    "V2-N7"
+   ],
+   "patch": "patches/MU113.patch"
+  },
+  {
+   "id": "MU114",
+   "description": "錨點列在釋放 log 鎖之後才寫（`_append` 的競態）（v2.1 項 9）",
+   "killers": [
+    "V2-N7"
+   ],
+   "patch": "patches/MU114.patch"
+  },
+  {
+   "id": "MU115",
+   "description": "F4 容器層拿掉 zlib 串流解壓（v2.1 項 11）",
+   "killers": [
+    "V2-N8"
+   ],
+   "patch": "patches/MU115.patch"
+  },
+  {
+   "id": "MU116",
+   "description": "`gpu_device_files` 回傳空（GPU 裝置節點沒進訓練期允許清單，CUDA 在稽核內開不了裝置）（v2.1 項 16）",
+   "killers": [
+    "V2-N10"
+   ],
+   "patch": "patches/MU116.patch"
+  },
+  {
+   "id": "MU117",
+   "description": "`gpu_device_files` 的正規式放寬成 `.*`（`/dev` 下任何節點都開放）（v2.1 項 16）",
+   "killers": [
+    "V2-N10"
+   ],
+   "patch": "patches/MU117.patch"
+  },
+  {
+   "id": "MU118",
+   "description": "訓練子行程失敗（exit_code ≠ 0）仍可得 `clean`（不記 `training_failed`）（v2.1 項 15）",
+   "killers": [
+    "V2-N9"
+   ],
+   "patch": "patches/MU118.patch"
+  },
+  {
+   "id": "MU119",
+   "description": "`train_audited --methods-dir` 相對路徑不轉絕對（子行程 cwd 下重複拼接 → ENOENT）（v2.1 項 15 附）",
+   "killers": [
+    "V2-N9"
+   ],
+   "patch": "patches/MU119.patch"
+  },
+  {
+   "id": "MU120",
+   "description": "`apply_training_landlock` 不把 GPU 裝置節點交給 `restrict_training`（只在函式層通過、接線漏掉）（v2.1 項 16）",
+   "killers": [
+    "V2-N10"
+   ],
+   "patch": "patches/MU120.patch"
+  },
+  {
+   "id": "MU121",
+   "description": "讀取禁令漏掉 `studies/`（他人研究目錄，含 B 的測試賽道計畫）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU121.patch"
+  },
+  {
+   "id": "MU122",
+   "description": "讀取禁令不給控制器自己的方法／研究目錄例外（連自己的權重／計畫都讀不到）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU122.patch"
+  },
+  {
+   "id": "MU123",
+   "description": "讀取禁令漏掉 repo 內 `.claude/worktrees/`（其他 worktree 的整份 repo）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU123.patch"
+  },
+  {
+   "id": "MU124",
+   "description": "讀取禁令漏掉 `paddock-sbx-*`（`--workers>1` 時同伴的私有 cwd）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU124.patch"
+  },
+  {
+   "id": "MU125",
+   "description": "讀取禁令漏掉 `methods_v2/*`（他人的方法目錄）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU125.patch"
+  },
+  {
+   "id": "MU126",
+   "description": "`restrict_read_deny` 遇到只有 x 的目錄就丟例外（整個評分起不來，退出碼 98）（v2.1 項 6）",
+   "killers": [
+    "V2-N5"
+   ],
+   "patch": "patches/MU126.patch"
+  },
+  {
+   "id": "MU127",
+   "description": "at-fork 報到沒登記（fork 出的子行程的第一筆記錄不是 `proc_start`）（v2.1 項 5）",
+   "killers": [
+    "V2-N4"
+   ],
+   "patch": "patches/MU127.patch"
+  },
+  {
+   "id": "MU128",
+   "description": "父行程不檢查未註冊的 pid（有 `seq` 的記錄來自沒報到的 pid）（v2.1 項 5）",
+   "killers": [
+    "V2-N4"
+   ],
+   "patch": "patches/MU128.patch"
+  },
+  {
+   "id": "MU129",
+   "description": "錨點檔與 git 已提交版本的前綴比對被拿掉（v2.1 項 9）",
+   "killers": [
+    "V2-N7"
+   ],
+   "patch": "patches/MU129.patch"
+  },
+  {
+   "id": "MU130",
+   "description": "`reanchor` 不核對未錨定行數（人給的 N 不必等於實際尾端行數）（v2.1 項 9）",
+   "killers": [
+    "V2-N7"
+   ],
+   "patch": "patches/MU130.patch"
+  },
+  {
+   "id": "MU131",
+   "description": "`apply_training_landlock` 預設（`gpu_devices=None`）改成空清單（v2.1 項 16）",
+   "killers": [
+    "V2-N10"
+   ],
+   "patch": "patches/MU131.patch"
+  },
+  {
+   "id": "MU132",
+   "description": "GPU 允許清單放寬到 `nvidia-uvm-tools`、`nvidia-modeset`（v2.1 項 16）",
+   "killers": [
+    "V2-N10"
+   ],
+   "patch": "patches/MU132.patch"
+  },
+  {
+   "id": "MU133",
+   "description": "稽核記錄與摘要不記 `gpu_devices`（v2.1 項 16）",
+   "killers": [
+    "V2-N10"
+   ],
+   "patch": "patches/MU133.patch"
+  },
+  {
+   "id": "MU134",
+   "description": "conftest 不再拒絕其他設定檔（`-c other.ini`）（v2.1 項 8）",
+   "killers": [
+    "V2-N6"
+   ],
+   "patch": "patches/MU134.patch"
+  },
+  {
+   "id": "MU135",
+   "description": "conftest 不再拒絕 `-o`／`--override-ini`（v2.1 項 8）",
+   "killers": [
+    "V2-N6"
+   ],
+   "patch": "patches/MU135.patch"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "melbourne_s0": {
+  "valid": false,
+  "reason": "off_track",
+  "s_end": 4188.952381275225,
+  "t_end": 106.229,
+  "steps": 5312,
+  "min_margin": -0.005273239327204138,
+  "track_length": 5299.516105431806
+ },
+ "melbourne_s1": {
+  "valid": false,
+  "reason": "off_track",
+  "s_end": 4188.335681889999,
+  "t_end": 106.185,
+  "steps": 5310,
+  "min_margin": -0.00032617927561773286,
+  "track_length": 5299.516105431806
+ },
+ "melbourne_s2": {
+  "valid": false,
+  "reason": "off_track",
+  "s_end": 4183.893533057859,
+  "t_end": 105.386,
+  "steps": 5270,
+  "min_margin": -0.0018304764433256793,
+  "track_length": 5299.516105431806
+ },
+ "sepang_s1": {
+  "valid": false,
+  "reason": "vx_below_5",
+  "s_end": 7186.975312534616,
+  "t_end": 185.719,
+  "steps": 9286,
+  "min_margin": 0.03377484479798287,
+  "track_length": 5538.1852701890475
+ }
+}

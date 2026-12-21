@@ -1,0 +1,21 @@
+diff --git a/harness_v3/evallog.py b/harness_v3/evallog.py
+index e79eb44..749ec8e 100644
+--- a/harness_v3/evallog.py
++++ b/harness_v3/evallog.py
+@@ -139,12 +139,12 @@ def _append(rec, log, anchor):
+         text = _canon(rec)
+         os.write(fd, (text + "\n").encode())
+         head = (rec["seq"], _h(text))
+-        with open(anchor, "a") as f:                # v2.1 item 9: the anchor row is written INSIDE the log lock
+-            f.write(f"EVAL_HEAD {head[0]} {head[1]}\n")
+-            f.flush()
+-            os.fsync(f.fileno())
+     finally:
+         os.close(fd)
++    with open(anchor, "a") as f:
++        f.write(f"EVAL_HEAD {head[0]} {head[1]}\n")
++        f.flush()
++        os.fsync(f.fileno())
+     print(f"EVAL_HEAD {head[0]} {head[1]}")
+     return head
+ 

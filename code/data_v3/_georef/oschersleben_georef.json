@@ -1,0 +1,18 @@
+{
+ "track": "oschersleben",
+ "zone_lon0": 9,
+ "n_osm_ways": 19,
+ "n_osm_pts": 2777,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": 2.1957468160855825e-06,
+ "scale": 0.995,
+ "t_utm": [
+  656374.9768920498,
+  5766526.046771753
+ ],
+ "resid_rms_m": 1.0549003069847034,
+ "resid_p95_m": 1.6756004623680145,
+ "resid_max_m": 2.916491565043101,
+ "rms_other_hypothesis": null
+}

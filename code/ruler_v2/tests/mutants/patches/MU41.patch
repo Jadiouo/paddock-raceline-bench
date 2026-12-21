@@ -1,0 +1,26 @@
+diff --git a/ruler_v2/params.py b/ruler_v2/params.py
+index 1f807ea..d9031a6 100644
+--- a/ruler_v2/params.py
++++ b/ruler_v2/params.py
+@@ -45,7 +45,7 @@ P_LEN = P_TCT + MAXT
+ 
+ V_ROLL = 0.5          # SDD_v2 s5.1 fixed constants (not parameters)
+ V_SLIP_MIN = 1.0
+-H_STEP = 1e-3
++H_STEP = 2e-3
+ DT_CTRL = 0.02
+ 
+ 
+diff --git a/ruler_v2/sim.py b/ruler_v2/sim.py
+index d26bb5d..57146cf 100644
+--- a/ruler_v2/sim.py
++++ b/ruler_v2/sim.py
+@@ -27,7 +27,7 @@ from . import inputs
+ from .params import H_STEP as H, DT_CTRL as DT
+ from .vehicle import step_core, wheel_core, N_OUT, O_FZ, O_FR, O_FENG, O_FX, O_FY, O_LIM
+ 
+-NSUB = 20
++NSUB = int(round(DT / H))
+ V_MIN = 5.0
+ TOL = inputs.TOL
+ 

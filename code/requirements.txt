@@ -1,0 +1,19 @@
+# Everything the code in this repository needs.  To run the simulator, the scorer and the failure replay you need only the first group
+# (the quick start in README.md installs exactly that).
+
+# Simulator, scorer, controllers, figures
+numpy==2.4.6
+scipy==1.17.1
+numba==0.68.0
+PyYAML==6.0.2
+matplotlib==3.10.9
+
+# Solving optimal-control plans (studies/B_study)
+casadi==3.8.1
+
+# Training the network (methods/G).  A CPU build is enough; driving a trained network does not need it.
+torch==2.12.0
+
+# Tests
+pytest==8.3.3
+coverage==7.16.2        # numba needs coverage 7 or newer

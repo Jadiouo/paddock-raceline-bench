@@ -1,0 +1,18 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..2e5464c 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -241,6 +241,13 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+                 fy0 = _mf(alpha, P[P_BF], P[P_CF], P[P_EF], lim)
+             else:
+                 fy0 = _mf(alpha, P[P_BR], P[P_CR], P[P_ER], lim)
++                a_r = abs(alpha)
++                a_f = 0.5 * (abs(out[O_ALPHA]) + abs(out[O_ALPHA + 1]))
++                if a_r > a_f and a_r > 0.07504915783575616:      # 4.3 deg
++                    tt = (a_r - 0.07504915783575616) / 0.017453292519943295   # smooth ramp over 1 deg
++                    if tt > 1.0:
++                        tt = 1.0
++                    fy0 = fy0 * (1.0 - 0.05 * tt * tt * (3.0 - 2.0 * tt))
+             q = fxw / lim
+             t = 1.0 - q * q
+             if t < 0.0:

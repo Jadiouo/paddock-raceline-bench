@@ -1,0 +1,18 @@
+{
+ "_note": "SDD v3 s6.6 pre-written thresholds, sealed at S0. Source of truth for tests/data pipeline. Changing any value = changing the ruler (T.0.6), and must happen before seeing any lap time.",
+ "T-1":  {"what":"GLO-30 grade recovery (V3-T1)","sigma_z_m":1.2,"grid_m":30,"window_m":200,"fit":"local_linear","grade_amp_max":0.08,"wavelength_min_m":400,"seeds":25,"rmse_max_grade":0.010,"p99_abs_err_max_grade":0.025},
+ "T-2":  {"what":"kappa_v recovery (V3-T2)","sigma_z_m":0.15,"point_spacing_m":1,"window_m":100,"fit":"local_quadratic","rmse_max_per_m":2e-4},
+ "T-3":  {"what":"banking recovery (V3-T3)","sigma_z_m":0.15,"road_width_m":10,"xsec_spacing_m":4,"along_avg_m":40,"rmse_max_deg":0.5,"max_err_deg":1.5},
+ "T-4":  {"what":"independent elevation check (s6.4.1)","climb_diff_rel":0.20,"climb_diff_abs_m":4.0,"extrema_pos_diff_m":200,"on_fail":"downgrade_to_C"},
+ "T-5":  {"what":"width override (P0d)","side_diff_min_m":0.5,"run_min_m":200,"cos_transition_m":50,"max_abs_dw_ds":0.04},
+ "T-6":  {"what":"V3-W1..W3","W1":"width_source=tumftm => D2 bytes identical","W2_tol_m":1e-12,"W3":"override obeys T-5 transition; outside override bytes identical to tumftm"},
+ "T-7":  {"what":"V3-G6 zero lateral force","abs_sumFyb_over_mg_max":1e-6,"integrate_s":5},
+ "T-8":  {"what":"V3-X1","ratio_dev_max_each":0.02,"ratio_dev_max_frac80":0.01,"frac_required":0.8,"dT_qss_rel_trigger":0.003,"delta_lap_sign_agree":true},
+ "T-9":  {"what":"P7 convergence","rule":"all_must_pass","tracks":["zandvoort","silverstone"],"note":"user revision 2026-10-24, synced at P9 2026-11-04; see docs/sdd_v3_draft.md T-9"},
+ "T-10": {"what":"P2 mutation","new_mutants_min":25,"kill_rate":1.0},
+ "T-11": {"what":"P6 plausible lap range","range_x_Tqss_v3":[0.85,1.6],"note":"if v2 defines range by QSS ratio, reuse v2 ratio (S0 check: see docs/sdd_v3_s0_interface.md s7)"},
+ "T-12": {"what":"R6/R7a analytic tolerances","G2":1e-9,"G3":1e-9,"G5":1e-9,"G4_unclamped":1e-12,"G6_vmax":1e-6,"G8_drift":1e-6,"G9_m":1e-9},
+ "T-13": {"what":"R7b tolerances","B1":1e-6,"B3":1e-12,"B4":1e-9,"B5_drift":1e-6,"B5_dissipation_min":-1e-12,"B6":1e-6,"B7":1e-4,"D5a":1e-6,"D5b":1e-6},
+ "T-14": {"what":"D13 internal gate","see":"SDD v3 s8.2 D13","homotopy_lambdas":[0,0.25,0.5,0.75,1],"iter_max_vs_v2":2.0,"cpu_min_max":70},
+ "T-15": {"what":"smoothing windows (D15)","kappa_v":"100 m local quadratic (LiDAR tracks only)","mu_glo30":"200 m local linear","banking":"xsec every 4 m, 40 m along-track mean (10 sections)"}
+}

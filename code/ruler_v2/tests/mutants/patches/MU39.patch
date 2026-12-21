@@ -1,0 +1,26 @@
+diff --git a/ruler_v2/inputs.py b/ruler_v2/inputs.py
+index af53b1b..9eb460c 100644
+--- a/ruler_v2/inputs.py
++++ b/ruler_v2/inputs.py
+@@ -59,8 +59,7 @@ def check(u3, u3_prev, aux, P, vx=None):
+         return "input_fx_rate"
+     k, ks, tau = int(aux[2]), int(aux[3]), int(aux[4])
+     gear = int(gear)
+-    if gear < 1 or gear > int(P[P_NGEARS]):
+-        return "input_gear_range"
++    gear = min(max(gear, 1), int(P[P_NGEARS]))
+     if tau > 0:
+         if gear != ks:
+             return "input_gear_in_shift"
+diff --git a/ruler_v2/sim.py b/ruler_v2/sim.py
+index d26bb5d..7a4782f 100644
+--- a/ruler_v2/sim.py
++++ b/ruler_v2/sim.py
+@@ -249,6 +249,7 @@ class Simulator:
+             return
+         delta = float(delta)
+         Fx = float(Fx)
++        gear = min(max(int(gear), 1), self.N_gears)
+         S, I = self.S, self.I
+         # shift state machine, command side (SDD §4.2.5)
+         ax_, ay_, k, ks, tau = inputs.apply_gear_cmd(self.aux(), gear, float(S[S_VX]), self.P)

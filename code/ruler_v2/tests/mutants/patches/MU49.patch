@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/disturb.py b/ruler_v2/disturb.py
+index 9b1f2b1..aab21d4 100644
+--- a/ruler_v2/disturb.py
++++ b/ruler_v2/disturb.py
+@@ -70,7 +70,7 @@ def sample_offmodel(seed, scenario, cfg=None, dcfg=None):
+     sc = cfg["scenarios"][name]
+     rng = np.random.default_rng(int(seed))
+     factors = {}
+-    for k, rg in sc["factors"].items():
++    for k, rg in reversed(list(sc["factors"].items())):
+         factors[k] = float(rng.uniform(rg["low"], rg["high"]))
+     n_start = float(rng.uniform(dcfg["n_start"]["low"], dcfg["n_start"]["high"]))
+     v = dcfg["v0_delta"]

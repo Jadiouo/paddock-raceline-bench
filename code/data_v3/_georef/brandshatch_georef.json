@@ -1,0 +1,18 @@
+{
+ "track": "brandshatch",
+ "zone_lon0": 3,
+ "n_osm_ways": 54,
+ "n_osm_pts": 3301,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": 0.0015628960550415373,
+ "scale": 0.9975421102746476,
+ "t_utm": [
+  309268.25810729834,
+  5693456.716231529
+ ],
+ "resid_rms_m": 1.5342434540609777,
+ "resid_p95_m": 2.8812288876357894,
+ "resid_max_m": 3.5383437391774373,
+ "rms_other_hypothesis": null
+}

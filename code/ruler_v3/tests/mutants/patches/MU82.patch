@@ -1,0 +1,12 @@
+diff --git a/harness_v3/audit.py b/harness_v3/audit.py
+index ac3d69b..85316d9 100644
+--- a/harness_v3/audit.py
++++ b/harness_v3/audit.py
+@@ -441,7 +441,6 @@ def verified_audits(adir):
+         out = [j for j in out if j.get("run_id") != rid]             # this run's earlier entry (start) is replaced
+         try:
+             if e.get("event") == "start":
+-                out.append(_placeholder(rid, "run_started_not_finished"))
+                 continue
+             if _sha_bytes_of(adir / f"{rid}.json") != e["json_sha256"] or \
+                     _sha_bytes_of(adir / f"{rid}.jsonl") != e["jsonl_sha256"] or e["json_sha256"] is None:

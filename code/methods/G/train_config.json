@@ -1,0 +1,1 @@
+{"workers": 5, "stages": "bc,dagger", "bc_episodes": 100, "bc_epochs": 40, "dagger_rounds": 8, "dagger_episodes": 50, "dagger_epochs": 20, "monitor_tracks": 3, "mirror_tracks": true, "select": "shield"}

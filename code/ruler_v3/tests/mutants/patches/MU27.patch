@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..a8a4825 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -43,7 +43,7 @@ def te_interp(w, P):
+             w0 = P[P_TCW + i - 1]
+             t0 = P[P_TCT + i - 1]
+             t1 = P[P_TCT + i]
+-            return t0 + (t1 - t0) * (w - w0) / (w1 - w0)
++            return t0 if (w - w0) < (w1 - w) else t1
+     return P[P_TCT + n - 1]
+ 
+ 

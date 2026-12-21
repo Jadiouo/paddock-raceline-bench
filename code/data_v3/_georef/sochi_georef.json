@@ -1,0 +1,20 @@
+{
+ "track": "sochi",
+ "zone_lon0": 39,
+ "n_osm_ways": 3102,
+ "n_osm_pts": 135898,
+ "osm_kind": "roads",
+ "ok": false,
+ "quality": "fail",
+ "mirror": true,
+ "theta_rad": -3.003544489175301,
+ "scale": 1.005,
+ "t_utm": [
+  576188.2873230107,
+  4807882.55501797
+ ],
+ "resid_rms_m": 18.525263612717293,
+ "resid_p95_m": 39.90408084871727,
+ "resid_max_m": 76.6756739491329,
+ "rms_other_hypothesis": 25.13886558179294
+}

@@ -1,0 +1,30 @@
+diff --git a/ruler_v3/score.py b/ruler_v3/score.py
+index 1e64817..c0c9801 100644
+--- a/ruler_v3/score.py
++++ b/ruler_v3/score.py
+@@ -66,6 +66,7 @@ RESULTS_DIR = ROOT / "results_v3"
+ SCHEMA = 2
+ NAME_RE = re.compile(r"^[A-Za-z0-9_-]+$")
+ MAX_WORKERS = 6
++_IMPORT_SEEDS = [secrets.randbits(63) for _ in range(4096)]   # drawn once, at import
+ REFERENCE_POLICY = ROOT / "ruler_v3" / "controllers" / "reference_policy.py"
+ INCOMPLETE_OFF = "incomplete:cpu_budget_offmodel"
+ 
+@@ -398,7 +399,7 @@ def _score_policy(policy_path, track_name, method, k=10, results_dir=None, seeds
+     run_resources = []
+     if k and k > 0 and practice is None:
+         if seeds is None:
+-            seeds = [secrets.randbits(63) for _ in range(k)]
++            seeds = _IMPORT_SEEDS[:k]
+         runs = []
+         for i, seed in enumerate(seeds):
+             d = sample_disturbance(seed, cfg)
+@@ -554,7 +555,7 @@ def _run_offmodel(ocfg, dcfg, spec, tmplogs, off_seeds, lap2_std, workers, budge
+         if given is not None and len(given) != kper:
+             raise ValueError(f"seeds for {sc}: expected {kper}")
+         for i in range(kper):
+-            seed = int(given[i]) if given is not None else secrets.randbits(63)
++            seed = int(given[i]) if given is not None else _IMPORT_SEEDS[len(plan) % len(_IMPORT_SEEDS)]
+             factors, disturb = sample_offmodel(seed, sc, ocfg, dcfg)
+             plan.append((sc, i, seed, factors, disturb))
+     specs = [spec(tmplogs / f"o{j:03d}.stderr.log", disturb=p[4], capped=True) for j, p in enumerate(plan)]

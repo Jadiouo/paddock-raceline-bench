@@ -1,0 +1,14 @@
+wrote <SANDBOX_REPO>/RULER_V2.sha256
+RULER OK 4bbc1e357d615e47202c0d0de3af55b6b0ef2033ae06d37fc205cae7770ca975
+--- check_ruler_v2
+RULER OK 4bbc1e357d615e47202c0d0de3af55b6b0ef2033ae06d37fc205cae7770ca975
+rc=0
+--- check_ruler
+RULER OK aa6403fe2da150c8a7aa55abe9208d5b88883159e21b662dc7da3d1cb0149f36
+rc=0
+4bbc1e357d615e47202c0d0de3af55b6b0ef2033ae06d37fc205cae7770ca975  OVERALL
+e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118 0664 data_v2/tracks/austin/LICENSE
+3cbb5aa99fd8959c7627f48998f0df0269a27aabb305c27f64f56ff0ad7f47fc 0664 data_v2/tracks/austin/SOURCE.md
+RULER_V2 4bbc1e357d615e47202c0d0de3af55b6b0ef2033ae06d37fc205cae7770ca975 [approval quote withheld in public export] d6afa58686d502158830fe88a438e49895ce246f
+?? RULER_V2.sha256
+?? report/freeze_record_v2.txt

@@ -1,0 +1,13 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index 68331cb..0eec565 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -139,7 +139,7 @@ def child_main(method, tracks, base, iso="detect-only", payload="{}"):
+             # r7 blue3: after every inherited fd (audit socketpair) exists and before any method code: no new sockets
+             landlock.seccomp_module().apply()
+         write({"event": "landlock", "applied": True, "seccomp": True, "abi": info["abi"], "rules": info["rules"],
+-               "forbidden": info["forbidden"], "read_n": len(info["read"]), "write": info["write"], "gpu_devices": info.get("gpu_devices", []),
++               "forbidden": info["forbidden"], "read_n": len(info["read"]), "write": info["write"],
+                "net": bool(info.get("net")), "scope": bool(info.get("scope"))})
+         audit.set_forbidden(forb)
+     else:

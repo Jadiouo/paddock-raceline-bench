@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/inputs.py b/ruler_v3/inputs.py
+index af53b1b..c66a9a6 100644
+--- a/ruler_v3/inputs.py
++++ b/ruler_v3/inputs.py
+@@ -71,7 +71,7 @@ def check(u3, u3_prev, aux, P, vx=None):
+         if vx is None:
+             raise TypeError("inputs.check: vx is required to evaluate input_gear_overrev (T.1.8 row 9)")
+         vp = vx if vx > 0.0 else 0.0
+-        if P[P_GEARS + gear - 1] * P[P_IF] * vp / P[P_RW] > P[P_WMAX]:
++        if P[P_GEARS + k - 1] * P[P_IF] * vp / P[P_RW] > P[P_WMAX]:
+             return "input_gear_overrev"
+     return None
+ 

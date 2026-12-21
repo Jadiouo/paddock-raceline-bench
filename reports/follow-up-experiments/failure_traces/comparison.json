@@ -1,0 +1,237 @@
+{
+ "all_match": true,
+ "melbourne": {
+  "student": {
+   "valid": false,
+   "reason": "off_track",
+   "s_end": 4188.952381275225,
+   "t_end": 106.229,
+   "steps": 5312,
+   "min_margin": -0.005273239327204138,
+   "track_length": 5299.516105431806
+  },
+  "teacher_own": {
+   "valid": true,
+   "reason": null,
+   "s_end": 10599.037540507521,
+   "t_end": 268.547,
+   "steps": 13428,
+   "min_margin": 1.8755953273599073,
+   "track_length": 5299.516105431806
+  }
+ },
+ "sepang": {
+  "student": {
+   "valid": false,
+   "reason": "vx_below_5",
+   "s_end": 7186.975312534616,
+   "t_end": 185.719,
+   "steps": 9286,
+   "min_margin": 0.03377484479798287,
+   "track_length": 5538.1852701890475
+  },
+  "teacher_own": {
+   "valid": true,
+   "reason": null,
+   "s_end": 11076.411968872513,
+   "t_end": 282.438,
+   "steps": 14122,
+   "min_margin": 1.8421082340718726,
+   "track_length": 5538.1852701890475
+  }
+ },
+ "brake_releases": {
+  "melbourne_s0": {
+   "finished": false,
+   "s_end": 4188.952381275225,
+   "braking_zones_reached": 8,
+   "zones_with_release": [
+    {
+     "zone_start_m": 1774.0,
+     "metres_before_end": 2415.0,
+     "peaks_kN": [
+      7.5
+     ]
+    },
+    {
+     "zone_start_m": 4018.0,
+     "metres_before_end": 171.0,
+     "peaks_kN": [
+      7.0,
+      -1.4,
+      2.9
+     ]
+    }
+   ]
+  },
+  "melbourne_s1": {
+   "finished": false,
+   "s_end": 4188.335681889999,
+   "braking_zones_reached": 8,
+   "zones_with_release": [
+    {
+     "zone_start_m": 4018.0,
+     "metres_before_end": 171.0,
+     "peaks_kN": [
+      7.6,
+      -0.7
+     ]
+    }
+   ]
+  },
+  "melbourne_s2": {
+   "finished": false,
+   "s_end": 4183.893533057859,
+   "braking_zones_reached": 8,
+   "zones_with_release": [
+    {
+     "zone_start_m": 1774.0,
+     "metres_before_end": 2410.0,
+     "peaks_kN": [
+      2.4
+     ]
+    },
+    {
+     "zone_start_m": 4018.0,
+     "metres_before_end": 166.0,
+     "peaks_kN": [
+      0.7,
+      6.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  "sepang_s0": {
+   "finished": true,
+   "s_end": 11076.416956616955,
+   "braking_zones_reached": 16,
+   "zones_with_release": [
+    {
+     "zone_start_m": 1435.0,
+     "metres_before_end": 9641.0,
+     "peaks_kN": [
+      6.0,
+      6.1,
+      1.2
+     ]
+    },
+    {
+     "zone_start_m": 2470.0,
+     "metres_before_end": 8606.0,
+     "peaks_kN": [
+      2.0,
+      -1.0
+     ]
+    },
+    {
+     "zone_start_m": 3436.0,
+     "metres_before_end": 7640.0,
+     "peaks_kN": [
+      -3.0
+     ]
+    },
+    {
+     "zone_start_m": 6990.0,
+     "metres_before_end": 4087.0,
+     "peaks_kN": [
+      2.5,
+      3.8,
+      -1.6,
+      -2.5
+     ]
+    },
+    {
+     "zone_start_m": 8016.0,
+     "metres_before_end": 3061.0,
+     "peaks_kN": [
+      7.9,
+      -0.1
+     ]
+    },
+    {
+     "zone_start_m": 8979.0,
+     "metres_before_end": 2098.0,
+     "peaks_kN": [
+      0.8,
+      1.0
+     ]
+    }
+   ]
+  },
+  "sepang_s1": {
+   "finished": false,
+   "s_end": 7186.975312534616,
+   "braking_zones_reached": 10,
+   "zones_with_release": [
+    {
+     "zone_start_m": 1435.0,
+     "metres_before_end": 5752.0,
+     "peaks_kN": [
+      1.1,
+      -2.8
+     ]
+    },
+    {
+     "zone_start_m": 2470.0,
+     "metres_before_end": 4717.0,
+     "peaks_kN": [
+      2.6
+     ]
+    },
+    {
+     "zone_start_m": 3026.0,
+     "metres_before_end": 4161.0,
+     "peaks_kN": [
+      1.3
+     ]
+    },
+    {
+     "zone_start_m": 6990.0,
+     "metres_before_end": 197.0,
+     "peaks_kN": [
+      -0.5,
+      0.2,
+      -2.1
+     ]
+    }
+   ]
+  },
+  "sepang_s2": {
+   "finished": false,
+   "s_end": 6411.950850037524,
+   "braking_zones_reached": 9,
+   "zones_with_release": [
+    {
+     "zone_start_m": 468.0,
+     "metres_before_end": 5944.0,
+     "peaks_kN": [
+      -4.8
+     ]
+    },
+    {
+     "zone_start_m": 1435.0,
+     "metres_before_end": 4977.0,
+     "peaks_kN": [
+      7.6,
+      0.9
+     ]
+    },
+    {
+     "zone_start_m": 2470.0,
+     "metres_before_end": 3942.0,
+     "peaks_kN": [
+      -2.2
+     ]
+    },
+    {
+     "zone_start_m": 3026.0,
+     "metres_before_end": 3386.0,
+     "peaks_kN": [
+      -3.1
+     ]
+    }
+   ]
+  }
+ }
+}

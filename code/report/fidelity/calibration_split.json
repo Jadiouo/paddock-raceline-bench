@@ -1,0 +1,26 @@
+{
+  "algorithm": "random.Random(seed).shuffle(sorted unverified-config pool); first 6 -> calibration, last 3 -> holdout; verified-config tracks fixed in calibration; excluded tracks removed after the shuffle (no re-shuffle)",
+  "calibration": [
+    "austin",
+    "brandshatch",
+    "catalunya",
+    "nuerburgring",
+    "sakhir",
+    "saopaulo",
+    "spielberg",
+    "yasmarina"
+  ],
+  "excluded_from_pool": {
+    "melbourne": "lap time 1:54.498 single-sourced (australiangt.com.au); no independent confirmation after recheck 2026-10-15; user ruling: \"\u518d\u67e5\u4e00\u6b21\uff0c\u67e5\u4e0d\u5230\u5c31\u6392\u9664\"",
+    "zandvoort": "official timing sheet: Conditions Wet"
+  },
+  "sealed_holdout": [
+    "hockenheim",
+    "sepang",
+    "shanghai"
+  ],
+  "seed": 20261015,
+  "validation_selection_only": [
+    "silverstone"
+  ]
+}

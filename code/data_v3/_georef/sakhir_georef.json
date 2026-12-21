@@ -1,0 +1,18 @@
+{
+ "track": "sakhir",
+ "zone_lon0": 51,
+ "n_osm_ways": 27,
+ "n_osm_pts": 3957,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": 0.000727115612695522,
+ "scale": 0.9964531420820055,
+ "t_utm": [
+  451014.83098251553,
+  2879128.326326407
+ ],
+ "resid_rms_m": 1.8203616034504495,
+ "resid_p95_m": 3.9310106759291465,
+ "resid_max_m": 7.465052702471175,
+ "rms_other_hypothesis": null
+}

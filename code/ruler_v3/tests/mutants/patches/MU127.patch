@@ -1,0 +1,13 @@
+diff --git a/harness_v3/audit.py b/harness_v3/audit.py
+index 080e452..b9861e4 100644
+--- a/harness_v3/audit.py
++++ b/harness_v3/audit.py
+@@ -225,7 +225,7 @@ def install_hook(fd, root=ROOT, archive=V1_ARCHIVE, protected=None):
+     def write(rec):
+         CHANNEL.emit(rec)
+ 
+-    os.register_at_fork(after_in_child=CHANNEL.hello)
++    pass
+     write({"event": "launcher_ready", "hook": True, "interp_sha256": _sha_file(sys.executable),
+            "interp": sys.executable})
+ 

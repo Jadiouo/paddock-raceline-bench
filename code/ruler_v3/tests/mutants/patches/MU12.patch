@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..032c575 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -163,7 +163,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+     ys3 = -tr2
+ 
+     # SDD §4.2.4 mu_w(Fz) = max(0, mu0_a (1 + k_mu (Fz - Fz0_w)/Fz0_w)), Fz0_w = Fz0/2 / T.1.4
+-    Fz0w = 0.5 * P[P_FZ0]
++    Fz0w = P[P_FZ0]
+     lim0 = 0.0
+     lim1 = 0.0
+     lim2 = 0.0

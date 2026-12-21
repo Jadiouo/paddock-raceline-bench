@@ -1,0 +1,14 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index 19182de..30797bf 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -182,7 +182,8 @@ def summarize(records, manifest, findings, violations=0, extra_codes=(), extra_l
+         elif ev == "track_load":
+             t = r.get("track")
+             if isinstance(t, str):
+-                loads[t] = loads.get(t, 0) + 1
++                if t not in splits.VAL:
++                    loads[t] = loads.get(t, 0) + 1
+             else:
+                 codes.add("audit_protocol_violation")
+     for t, n in (extra_loads or {}).items():

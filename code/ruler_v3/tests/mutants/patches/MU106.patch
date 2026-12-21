@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/sandbox_launch.py b/ruler_v3/sandbox_launch.py
+index de60b08..0889ecf 100644
+--- a/ruler_v3/sandbox_launch.py
++++ b/ruler_v3/sandbox_launch.py
+@@ -73,7 +73,7 @@ def scoring_forbidden_reads(root, cmd, tmpbases=(), keep=()):
+             paths.append(cp)
+     globs = []
+     for base in sorted({"/tmp", *tmpbases}):
+-        for pref in ("paddock-logs-", "paddock-sbx-", "paddock-train-", "paddock-numba-"):
++        for pref in ("paddock-sbx-", "paddock-train-", "paddock-numba-"):
+             globs.append(os.path.join(base, pref + "*"))
+     return {"paths": paths, "globs": globs, "keep": [os.path.realpath(k) for k in keep]}
+ 

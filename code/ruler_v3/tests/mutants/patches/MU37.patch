@@ -1,0 +1,22 @@
+diff --git a/ruler_v3/inputs.py b/ruler_v3/inputs.py
+index af53b1b..8aecefb 100644
+--- a/ruler_v3/inputs.py
++++ b/ruler_v3/inputs.py
+@@ -62,8 +62,6 @@ def check(u3, u3_prev, aux, P, vx=None):
+     if gear < 1 or gear > int(P[P_NGEARS]):
+         return "input_gear_range"
+     if tau > 0:
+-        if gear != ks:
+-            return "input_gear_in_shift"
+         return None
+     if abs(gear - k) >= 2:
+         return "input_gear_skip"
+@@ -82,7 +80,7 @@ def apply_gear_cmd(aux, gear_cmd, vx, P):
+     `vx` is accepted for interface symmetry (the over-rev rule is a reject in check())."""
+     ax, ay, k, ks, tau = aux
+     k, ks, tau = int(k), int(ks), int(tau)
+-    if tau == 0 and int(gear_cmd) != k:
++    if int(gear_cmd) != k:
+         ks = int(gear_cmd)
+         tau = int(round(P[P_TSHIFT] / H_STEP))
+     return (ax, ay, k, ks, tau)

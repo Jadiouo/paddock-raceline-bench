@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..7b175f4 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -190,7 +190,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+     if Fx_cmd >= 0.0:
+         if tau <= 0:
+             F_r = Fx_cmd if Fx_cmd < Feng else Feng                    # F_r = min(Fx_cmd, F_eng); 0 while shifting
+-            dv = r * P[P_TR]                                           # dv = v_x,RR - v_x,RL = r t_r
++            dv = r * P[P_TF]                                           # dv = v_x,RR - v_x,RL = r t_r
+             d2, d3 = diff_split(F_r, dv, lim2, lim3, P)
+     else:
+         # brake: front axle beta*Fx_cmd, rear (1-beta)*Fx_cmd, split equally left/right

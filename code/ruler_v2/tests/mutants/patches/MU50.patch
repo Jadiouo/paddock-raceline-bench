@@ -1,0 +1,26 @@
+diff --git a/harness_v2/leaderboard.py b/harness_v2/leaderboard.py
+index fefc699..e1d87d9 100644
+--- a/harness_v2/leaderboard.py
++++ b/harness_v2/leaderboard.py
+@@ -126,7 +126,7 @@ def wilson_lower(k, n, z=Z95):
+     if n <= 0:
+         return None
+     p = k / n
+-    return (p + z * z / (2 * n) - z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / (1 + z * z / n)
++    return p - z * math.sqrt(p * (1 - p) / n)
+ 
+ 
+ def track_label(t):
+diff --git a/ruler_v2/disturb.py b/ruler_v2/disturb.py
+index 9b1f2b1..388abf0 100644
+--- a/ruler_v2/disturb.py
++++ b/ruler_v2/disturb.py
+@@ -96,7 +96,7 @@ def wilson_lower(k, n, z=Z95):
+     if n <= 0:
+         return None
+     p = k / n
+-    return (p + z * z / (2 * n) - z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / (1 + z * z / n)
++    return p - z * math.sqrt(p * (1 - p) / n)
+ 
+ 
+ def aggregate_offmodel(runs, lap2_std, scenario_order=None):

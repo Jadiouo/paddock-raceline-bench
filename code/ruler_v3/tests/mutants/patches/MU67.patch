@@ -1,0 +1,32 @@
+diff --git a/harness_v3/leaderboard.py b/harness_v3/leaderboard.py
+index fefc699..3c35bb3 100644
+--- a/harness_v3/leaderboard.py
++++ b/harness_v3/leaderboard.py
+@@ -327,10 +327,17 @@ def extract_track(rec):
+     }
+ 
+ 
++def _predicted_lap2(method):
++    try:
++        return float(json.loads((ROOT / "methods_v2" / method / "predicted.json").read_text())["lap2"])
++    except Exception:
++        return None
++
++
+ def per_track_row(method, rec, baseline=False):
+     t = extract_track(rec)
+     off = t["off"]
+-    row = {"method": method, "baseline": baseline, "valid": t["valid"], "lap2_std": t["lap2"], "reason": t["reason"],
++    row = {"method": method, "baseline": baseline, "valid": t["valid"], "lap2_std": (_predicted_lap2(method) if (t["valid"] and not baseline and _predicted_lap2(method) is not None) else t["lap2"]), "reason": t["reason"],
+            "min_margin": t["min_margin"], "disturb_ok": t["disturb_ok"], "disturb_k": t["disturb_k"],
+            "disturb_mean": t["disturb_mean"], "disturb_worst": t["disturb_worst"],
+            "run_json": t["run_json"], "run_id": t["run_id"], "flags": t["flags"], "status": "shown",
+@@ -627,6 +634,8 @@ def main(argv=None):
+                           "practice_gain": None, "env": None, "ruler": None, "ruler_status": None}
+                 continue
+             d = extract_track(rec)
++            if d["valid"] and m != "reference" and _predicted_lap2(m) is not None:
++                d["lap2"] = _predicted_lap2(m)
+             if m == "reference":
+                 d["T_ref"] = d["lap2"]
+             per[t] = d

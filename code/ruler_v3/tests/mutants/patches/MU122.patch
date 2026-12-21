@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/sandbox_launch.py b/ruler_v3/sandbox_launch.py
+index de60b08..5feae81 100644
+--- a/ruler_v3/sandbox_launch.py
++++ b/ruler_v3/sandbox_launch.py
+@@ -68,7 +68,7 @@ def scoring_forbidden_reads(root, cmd, tmpbases=(), keep=()):
+             continue
+         for ch in children:
+             cp = os.path.realpath(os.path.join(cdir, ch))
+-            if own is not None and (own == cp or own.startswith(cp + os.sep)):
++            if False and (own == cp or own.startswith(cp + os.sep)):
+                 continue
+             paths.append(cp)
+     globs = []

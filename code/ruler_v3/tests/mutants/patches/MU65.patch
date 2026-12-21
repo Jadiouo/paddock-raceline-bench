@@ -1,0 +1,15 @@
+diff --git a/ruler_v3/score.py b/ruler_v3/score.py
+index 1e64817..67944c8 100644
+--- a/ruler_v3/score.py
++++ b/ruler_v3/score.py
+@@ -375,8 +375,8 @@ def _score_policy(policy_path, track_name, method, k=10, results_dir=None, seeds
+         capped = generalist if capped is None else capped
+         return {"cmd": cmd, "track": track_name, "disturb": disturb, "stderr": str(stderr), "record": record,
+                 "laps": laps, "generalist": generalist,
+-                "total_timeout": (twall * (laps / 2.0)) if capped else loop.TOTAL_TIMEOUT_S,
+-                "cpu_limit": (cpu_cap * (laps / 2.0)) if capped else None}
++                "total_timeout": twall if capped else loop.TOTAL_TIMEOUT_S,
++                "cpu_limit": cpu_cap if capped else None}
+ 
+     # ---- standard (or practice) run: in-process, recorded
+     std_spec = spec(tmplogs / "std.stderr.log", laps=n_laps, record=True)

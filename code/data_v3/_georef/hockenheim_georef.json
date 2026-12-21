@@ -1,0 +1,18 @@
+{
+ "track": "hockenheim",
+ "zone_lon0": 9,
+ "n_osm_ways": 33,
+ "n_osm_pts": 3245,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": -0.0011775803925632266,
+ "scale": 1.000898903469701,
+ "t_utm": [
+  468452.6862932672,
+  5463984.843251624
+ ],
+ "resid_rms_m": 2.4214226716553897,
+ "resid_p95_m": 6.417034500037241,
+ "resid_max_m": 8.011481203561324,
+ "rms_other_hypothesis": null
+}

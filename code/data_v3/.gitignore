@@ -1,0 +1,5 @@
+# test group (suzuka, monza, spa, budapest): never in git; only data_v3/PROTECTED.sha256 is tracked
+tracks/suzuka/
+tracks/monza/
+tracks/spa/
+tracks/budapest/

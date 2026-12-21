@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/tests/conftest.py b/ruler_v3/tests/conftest.py
+index 1e3cebf..dbaea6a 100644
+--- a/ruler_v3/tests/conftest.py
++++ b/ruler_v3/tests/conftest.py
+@@ -56,7 +56,7 @@ def pytest_assertion_pass(item, lineno, orig, expl):
+ # (environment variable PYTEST_PLUGINS, PYTEST_ADDOPTS, or `-p <plugin>` on the command line) can swallow assertion
+ # errors and let a broken ruler "pass" its tests; V2-G6 only counts passing asserts and cannot see it.  The session
+ # therefore refuses to start when such a plugin is requested.  `-p no:<plugin>` (disabling, as pytest.ini does) is fine.
+-PLUGIN_ENV = ("PYTEST_PLUGINS", "PYTEST_ADDOPTS")
++PLUGIN_ENV = ("PYTEST_PLUGINS",)
+ _EXPECTED_INI = Path(__file__).resolve().parent / "pytest.ini"
+ 
+ 

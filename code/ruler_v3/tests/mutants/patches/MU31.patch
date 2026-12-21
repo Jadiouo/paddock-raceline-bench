@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..810d969 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -71,8 +71,6 @@ def f_eng(vx, k, P):
+ def diff_split(F_r, dv, l_RL, l_RR, P):
+     """SDD §4.2.6 limited-slip differential (r2 version) / T.1.7, steps 1-3.  Returns (F_RL, F_RR)."""
+     lam = P[P_FPRE] + P[P_KPWR] * F_r                        # lambda = min(F_pre + k_pwr F_r, F_r/2)
+-    if lam > 0.5 * F_r:
+-        lam = 0.5 * F_r
+     delta = lam * math.tanh(abs(dv) / P[P_VEPS])             # Delta = lambda tanh(|dv|/v_eps)
+     if dv >= 0.0:                                            # slow wheel s = RL if dv >= 0
+         l_s = l_RL

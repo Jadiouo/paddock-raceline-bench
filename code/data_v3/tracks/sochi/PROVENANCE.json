@@ -1,0 +1,11 @@
+{
+ "track": "sochi",
+ "tier": "C",
+ "tier_reason": "georef failed (rms 18.5 m > 15 m): elevation not used in v3 (SDD s2.4a)",
+ "sources": [],
+ "elevation_used": false,
+ "georef": {
+  "residual_rms_m": 18.525263612717293
+ },
+ "raw_in_git": false
+}

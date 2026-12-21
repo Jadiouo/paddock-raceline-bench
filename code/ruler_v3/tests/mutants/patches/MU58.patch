@@ -1,0 +1,15 @@
+diff --git a/ruler_v3/track.py b/ruler_v3/track.py
+index 4445688..0e9a245 100644
+--- a/ruler_v3/track.py
++++ b/ruler_v3/track.py
+@@ -26,8 +26,8 @@ CLEAN_KEYS = ("s", "kappa_clean", "spike_mask")
+ RUN_GAP_SAMPLES = 2        # runs separated by <= 2 samples are one run
+ REGION_PEAK_DIST_M = 15.0  # runs whose peaks are <= 15 m apart form one region
+ ENV_WINDOW_M = 6.0         # raw points within peak +- 6 m define env
+-SPIKE_MAX_LEN_M = 6.0
+-SPIKE_RATIO = 1.2
++SPIKE_MAX_LEN_M = 25.0
++SPIKE_RATIO = 1.0
+ MASK_EXTEND_M = 3.0
+ CLAMP_FACTOR = 1.1
+ 

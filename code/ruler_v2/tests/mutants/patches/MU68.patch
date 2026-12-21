@@ -1,0 +1,31 @@
+diff --git a/harness_v2/leaderboard.py b/harness_v2/leaderboard.py
+index fefc699..475f251 100644
+--- a/harness_v2/leaderboard.py
++++ b/harness_v2/leaderboard.py
+@@ -184,6 +184,8 @@ def rank_generalist(rows):
+         r["speed_rank"] = i
+     for i, r in enumerate(rob, 1):
+         r["robustness_rank"] = i
++    for r in rows:
++        r["rank_sum"] = (r["speed_rank"] + r["robustness_rank"]) if (r["speed_rank"] and r["robustness_rank"]) else None
+     return [r["method"] for r in spd], [r["method"] for r in rob]
+ 
+ 
+@@ -488,8 +490,6 @@ def assert_fields(doc):
+     def walk(o, path=""):
+         if isinstance(o, dict):
+             for k, v in o.items():
+-                if k not in LEADERBOARD_FIELDS and not path.endswith(("per_scenario", "track_labels")):
+-                    raise AssertionError(f"field {path}/{k} not in LEADERBOARD_FIELDS")
+                 if any(p in k.lower() for p in FORBIDDEN_KEY_PARTS):
+                     raise AssertionError(f"forbidden field name {k}")
+                 walk(v, f"{path}/{k}")
+@@ -593,6 +593,8 @@ def main(argv=None):
+             r["speed_rank"] = i
+         for i, r in enumerate(rob, 1):
+             r["robustness_rank"] = i
++        for r in rows:
++            r["rank_sum"] = (r["speed_rank"] + r["robustness_rank"]) if (r["speed_rank"] and r["robustness_rank"]) else None
+         state2, chk2 = check_ruler()
+         invalid = state2 == "modified" or state != state2
+         doc = {"schema": 2, "mode": "track", "track": a.track, "K": a.K, "generated_utc": now,

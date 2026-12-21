@@ -1,0 +1,13 @@
+diff --git a/harness_v3/train_audited.py b/harness_v3/train_audited.py
+index 19182de..fafdfd3 100644
+--- a/harness_v3/train_audited.py
++++ b/harness_v3/train_audited.py
+@@ -283,7 +283,7 @@ def kill_tree(root, timeout=10.0):
+             except Exception:
+                 pass
+         time.sleep(0.01)
+-    return len(killed), alive
++    return len(killed), set()
+ 
+ 
+ def main(argv=None):

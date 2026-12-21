@@ -1,0 +1,13 @@
+diff --git a/harness_v2/seccomp.py b/harness_v2/seccomp.py
+index e1f7478..9f7f66c 100644
+--- a/harness_v2/seccomp.py
++++ b/harness_v2/seccomp.py
+@@ -40,7 +40,7 @@ PR_SET_NO_NEW_PRIVS, PR_SET_SECCOMP, PR_GET_SECCOMP, SECCOMP_MODE_FILTER = 38, 2
+ DENY = {
+     "socket": 41, "socketpair": 53, "ptrace": 101, "setns": 308, "unshare": 272, "process_vm_readv": 310,
+     "process_vm_writev": 311, "kcmp": 312, "bpf": 321, "userfaultfd": 323, "perf_event_open": 298,
+-    "io_uring_setup": 425, "io_uring_enter": 426, "io_uring_register": 427, "pidfd_getfd": 438,
++    "io_uring_enter": 426, "io_uring_register": 427, "pidfd_getfd": 438,
+ }
+ DENIED_ERRNO = errno.EACCES
+ 

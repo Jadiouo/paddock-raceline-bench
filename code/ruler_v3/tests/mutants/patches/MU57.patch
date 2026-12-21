@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..3b6a081 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -272,7 +272,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+     sc = vp / V_ROLL
+     if sc > 1.0:
+         sc = 1.0
+-    F_roll = P[P_FROLL] * sc
++    F_roll = P[P_FROLL]
+     # SDD §4.2.2 a_x := (sum Fxb - F_drag - F_roll,eff)/m ; a_y := (sum Fyb)/m / T.1.5
+     sumFx = sumFxb - F_drag - F_roll
+     out[O_FENG] = Feng

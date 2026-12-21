@@ -1,0 +1,13 @@
+diff --git a/harness_v3/audit.py b/harness_v3/audit.py
+index fa20ab3..840e77f 100644
+--- a/harness_v3/audit.py
++++ b/harness_v3/audit.py
+@@ -303,7 +303,7 @@ def scan_artifacts(paths, root=ROOT, exclude=()):
+ 
+     for f in files:
+         try:
+-            if f.is_symlink() or not f.is_file() or f.stat().st_size > THR_SIG_MAXMIB << 20:
++            if f.is_symlink() or not f.is_file() or f.stat().st_size > THR_SIG_MAXMIB << 20 or f.suffix == ".npy":
+                 continue
+             data = f.read_bytes()
+         except OSError:

@@ -1,0 +1,13 @@
+diff --git a/harness_v3/guard.py b/harness_v3/guard.py
+index fc89167..0eef4e0 100644
+--- a/harness_v3/guard.py
++++ b/harness_v3/guard.py
+@@ -155,7 +155,7 @@ def ncc_max(a, b):
+ 
+ def signature_ncc(sig_a, sig_b):
+     """Larger of forward and reversed match (reversed = reverse the sequence and negate it)."""
+-    return max(ncc_max(sig_a, sig_b), ncc_max(sig_a, -sig_b[::-1]))
++    return ncc_max(sig_a, sig_b)
+ 
+ 
+ # ------------------------------------------------------------------ protected set

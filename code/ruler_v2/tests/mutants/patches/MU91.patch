@@ -1,0 +1,12 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index 19182de..98131e0 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -123,6 +123,7 @@ def child_main(method, tracks, base, iso="detect-only", payload="{}"):
+     fd = int(os.environ.pop("RACELINE_AUDIT_FD"))
+     phase = os.environ.pop("RACELINE_PHASE")
+     from . import audit, guard
++    guard.protected()
+     pl = json.loads(payload)
+     shas = {k: tuple(v) for k, v in pl["shas"].items()}
+     write = audit.install_hook(fd, protected=(shas, pl["sizes"]))

@@ -1,0 +1,2 @@
+# The hash lists need the exact bytes: never convert line endings.
+* -text

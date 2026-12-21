@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/score.py b/ruler_v2/score.py
+index a65109f..25a6060 100644
+--- a/ruler_v2/score.py
++++ b/ruler_v2/score.py
+@@ -352,7 +352,7 @@ def _lock_is_current(fd, path):
+         a, b = os.stat(path), os.fstat(fd)
+     except OSError:
+         return False
+-    return (a.st_dev, a.st_ino) == (b.st_dev, b.st_ino)
++    return True
+ 
+ 
+ class _score_lock:

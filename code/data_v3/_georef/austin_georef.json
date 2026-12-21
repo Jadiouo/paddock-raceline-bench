@@ -1,0 +1,18 @@
+{
+ "track": "austin",
+ "zone_lon0": -99,
+ "n_osm_ways": 38,
+ "n_osm_pts": 4346,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": 1.312020080888254e-05,
+ "scale": 0.9967132802543968,
+ "t_utm": [
+  630776.5376180928,
+  3334359.957809702
+ ],
+ "resid_rms_m": 1.0740428699228204,
+ "resid_p95_m": 1.7593174598651957,
+ "resid_max_m": 3.284051204359071,
+ "rms_other_hypothesis": null
+}

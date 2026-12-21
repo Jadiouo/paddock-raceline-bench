@@ -1,0 +1,10 @@
+<SANDBOX_REPO>  d6afa58 [main]
+$ check_ruler.sh
+RULER OK aa6403fe2da150c8a7aa55abe9208d5b88883159e21b662dc7da3d1cb0149f36
+rc=0
+$ check_ruler_v2.sh
+RULER UNFROZEN (no RULER_V2.sha256)
+rc=2
+$ integrity --candidate
+RULER CANDIDATE 4bbc1e357d615e47202c0d0de3af55b6b0ef2033ae06d37fc205cae7770ca975
+rc=0

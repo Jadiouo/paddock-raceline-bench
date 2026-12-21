@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..3560284 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -259,7 +259,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+         sumFxb += fxb
+         sumFyb += fyb
+         # SDD §4.2.2 yaw moment Iz r_dot = sum (x_i Fyb_i - y_i Fxb_i) / T.1.5
+-        Mz += xi * fyb - yi * fxb
++        Mz += xi * fyb
+         out[O_FX + i] = fxw
+         out[O_FY + i] = fyw
+         out[O_FXB + i] = fxb

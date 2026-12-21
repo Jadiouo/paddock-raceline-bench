@@ -1,0 +1,12 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -198,7 +198,7 @@
+         pos_f = dFf >= 0.0
+         pos_r = dFr >= 0.0
+     else:
+-        pos_f = ay >= 0.0
++        pos_f = ay < 0.0
+         pos_r = pos_f
+     Fz0_ = inf_ if pos_f else outf
+     Fz1_ = outf if pos_f else inf_

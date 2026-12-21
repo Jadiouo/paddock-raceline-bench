@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..46c0163 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -52,7 +52,7 @@ def omega_e(vx, k, P):
+     """SDD §4.2.5 engine speed / T.1.6:  w_e = max(w_idle, g_k i_f v+ / R_w)."""
+     vp = vx if vx > 0.0 else 0.0
+     w = P[P_GEARS + k - 1] * P[P_IF] * vp / P[P_RW]
+-    return w if w > P[P_WIDLE] else P[P_WIDLE]
++    return w
+ 
+ 
+ @njit(cache=True)

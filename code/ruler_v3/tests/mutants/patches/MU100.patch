@@ -1,0 +1,13 @@
+diff --git a/harness_v3/train_audited.py b/harness_v3/train_audited.py
+index 8bd4fcb..201cfd1 100644
+--- a/harness_v3/train_audited.py
++++ b/harness_v3/train_audited.py
+@@ -127,7 +127,7 @@ def child_main(method, tracks, base, iso="detect-only", payload="{}"):
+     shas = {k: tuple(v) for k, v in pl["shas"].items()}
+     write = audit.install_hook(fd, protected=(shas, pl["sizes"]))
+     import atexit
+-    atexit.register(audit.CHANNEL.end)               # v2.1 item 5 (F1): last record; absent when the stream was silenced / killed
++    pass #              # v2.1 item 5 (F1): last record; absent when the stream was silenced / killed
+     guard.install_hash_only({"raw": pl["raw"], "files": pl["files"]}, audit.CHANNEL.query)
+     mdir = hm.method_dir(method, base)
+     if iso == "landlock":

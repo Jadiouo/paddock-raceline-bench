@@ -1,0 +1,38 @@
+# Off-model (robustness) suite, SDD_v2 T.7.3 / 4.6.3. Hash scope: params_v2/**. Ranges are PUBLIC.
+# Seven scenarios, THR-KOFF = 40 runs each (280 total). Ranges copied verbatim from the T.7.3 table.
+# Sampling (V2-R7(d)): rng = numpy.random.default_rng(seed); for the scenario, draw one
+# rng.uniform(low, high) per entry of `factors` IN THE ORDER WRITTEN HERE; then n_start and v0 as in
+# params_v2/disturbance.yaml (n_start uniform, v0 magnitude uniform(0,1), sign +1 if int(rng.integers(0,2))==1 else -1).
+# Factor names: *_scale multiply the nominal value; *_add are additive. Unlisted parameters stay nominal.
+# `tied` (O4 only): the single drawn factor is applied to every listed target (same factor on both axles).
+# Schema (key names, `tied`) is an implementation choice of P0; the numbers are fixed by the SDD.
+
+runs_per_scenario: 40        # THR-KOFF
+in_model_start: disturbance.yaml   # n_start and v0_delta ranges of every scenario = those of params_v2/disturbance.yaml
+
+scenarios:
+  O1_mu_front:               # only front axle mu0_f; mu0_r_scale == 1
+    factors:
+      mu0_f_scale: {low: 0.90, high: 1.10}
+  O2_mu_rear:                # only rear axle mu0_r; mu0_f_scale == 1
+    factors:
+      mu0_r_scale: {low: 0.90, high: 1.10}
+  O3_mu_split:               # mu0_f and mu0_r drawn independently (f first, then r)
+    factors:
+      mu0_f_scale: {low: 0.94, high: 1.06}
+      mu0_r_scale: {low: 0.94, high: 1.06}
+  O4_mu_common_wide:         # ONE factor, applied to both axles (mu0_f_scale == mu0_r_scale)
+    factors:
+      mu0_common_scale: {low: 0.90, high: 1.10}
+    tied:
+      mu0_common_scale: [mu0_f_scale, mu0_r_scale]
+  O5_aero_wide:              # CdA and ClA independent (CdA first, then ClA)
+    factors:
+      CdA_scale: {low: 0.90, high: 1.10}
+      ClA_scale: {low: 0.90, high: 1.10}
+  O6_aero_balance:           # additive on b_aero
+    factors:
+      b_aero_add: {low: -0.05, high: 0.05}
+  O7_roll_dist:              # additive on roll_dist_f (rho_f)
+    factors:
+      roll_dist_f_add: {low: -0.08, high: 0.08}

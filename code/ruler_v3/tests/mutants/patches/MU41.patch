@@ -1,0 +1,24 @@
+diff --git a/ruler_v3/params.py b/ruler_v3/params.py
+--- a/ruler_v3/params.py
++++ b/ruler_v3/params.py
+@@ -62,7 +62,7 @@
+ 
+ V_ROLL = 0.5          # SDD_v2 s5.1 fixed constants (not parameters)
+ V_SLIP_MIN = 1.0
+-H_STEP = 1e-3
++H_STEP = 2e-3
+ DT_CTRL = 0.02
+ 
+ 
+diff --git a/ruler_v3/sim.py b/ruler_v3/sim.py
+--- a/ruler_v3/sim.py
++++ b/ruler_v3/sim.py
+@@ -29,7 +29,7 @@
+ from .vehicle import (road_at, step_core, wheel_core, N_OUT, O_FZ, O_FR, O_FENG, O_FX, O_FY, O_LIM, N_T3, T_SMU, T_CMU, T_SPHI, T_CPHI,
+                       T_KN, T_OZ, T_KH, T_TH, T_N)
+ 
+-NSUB = 20
++NSUB = int(round(DT / H))
+ V_MIN = 5.0
+ TOL = inputs.TOL
+ 

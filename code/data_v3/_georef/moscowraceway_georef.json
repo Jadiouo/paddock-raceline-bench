@@ -1,0 +1,18 @@
+{
+ "track": "moscowraceway",
+ "zone_lon0": 39,
+ "n_osm_ways": 8,
+ "n_osm_pts": 1767,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": -0.005340792957163863,
+ "scale": 0.995,
+ "t_utm": [
+  329753.5754688872,
+  6208846.394924502
+ ],
+ "resid_rms_m": 4.769106009178731,
+ "resid_p95_m": 8.200776640228579,
+ "resid_max_m": 25.55148528140756,
+ "rms_other_hypothesis": null
+}

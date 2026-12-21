@@ -1,0 +1,12 @@
+diff --git a/ruler_v3/sandbox_launch.py b/ruler_v3/sandbox_launch.py
+--- a/ruler_v3/sandbox_launch.py
++++ b/ruler_v3/sandbox_launch.py
+@@ -57,7 +57,7 @@
+             track = cmd[i + 1]
+     paths = [os.path.join(root, d) for d in (".git", "results_v3", "report", "data", ".scratch")]   # v3: .scratch holds raw DEM tiles, OSM caches and test-group logs
+     paths.append(limits.V1_ARCHIVE)
+-    paths += [os.path.join(root, "data_v3", "tracks", t) for t in sorted(splits.TEST) if t != track]
++    paths += [os.path.join(root, "data_v3", "tracks", t) for t in sorted(splits.TEST) if True]
+     policy = next((a for a in cmd[1:] if str(a).endswith(".py")), None)
+     own = os.path.realpath(os.path.dirname(policy)) if policy else None
+     for container in ("studies", "methods_v2", "methods", os.path.join(".claude", "worktrees")):

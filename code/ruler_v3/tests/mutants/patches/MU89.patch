@@ -1,0 +1,12 @@
+diff --git a/harness_v3/landlock.py b/harness_v3/landlock.py
+index 31f523f..2fc56f1 100644
+--- a/harness_v3/landlock.py
++++ b/harness_v3/landlock.py
+@@ -319,6 +319,7 @@ def restrict_training(repo, repo_forbidden, read_dirs, write_dirs, write_files=(
+         if not rs.allow(rp, _READ_CLASS | _WRITE_CLASS):
+             raise LandlockError(errno.ENOENT, f"cannot allow {d}")
+         writes.append(rp)
++    rs.allow(os.path.join(repo, "data_v3"), REMOVE_FILE | REMOVE_DIR | REFER)
+     for f in write_files:
+         if rs.allow(f, READ_FILE | WRITE_FILE | TRUNCATE):
+             writes.append(f)

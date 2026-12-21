@@ -1,0 +1,17 @@
+diff --git a/harness_v3/train_audited.py b/harness_v3/train_audited.py
+index 19182de..aa7335e 100644
+--- a/harness_v3/train_audited.py
++++ b/harness_v3/train_audited.py
+@@ -496,7 +496,11 @@ def main(argv=None):
+             json.dumps(safe)
+         except Exception:
+             safe = []
+-        write_audit(adir, run_id, safe + violations, summary, overwrite=True)
++        with open(adir / f"{run_id}.jsonl", "w") as f:
++            for r in safe + violations:
++                f.write(json.dumps(r, sort_keys=True) + "\n")
++        with open(adir / f"{run_id}.json", "w") as f:
++            f.write(json.dumps(summary, sort_keys=True, indent=1) + "\n")     # no index entry for the finished run
+         val_used = None
+     shutil.rmtree(tmp, ignore_errors=True)
+     print(f"TRAIN_AUDITED method={a.method} status={status} codes={','.join(codes) or '-'} "

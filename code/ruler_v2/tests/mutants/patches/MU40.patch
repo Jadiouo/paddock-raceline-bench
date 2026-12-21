@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/inputs.py b/ruler_v2/inputs.py
+index af53b1b..e9f6269 100644
+--- a/ruler_v2/inputs.py
++++ b/ruler_v2/inputs.py
+@@ -53,6 +53,8 @@ def check(u3, u3_prev, aux, P, vx=None):
+         return "input_delta_range"
+     if f > P[P_FDMAX] + TOL or f < -P[P_FBMAX] - TOL:
+         return "input_fx_range"
++    if vx is not None and f > 0.0 and P[P_GEARS + int(aux[2]) - 1] * P[P_IF] * (vx if vx > 0.0 else 0.0) / P[P_RW] > P[P_WMAX]:
++        return "input_fx_range"      # fuel cut treated as a violation
+     if abs(d - u3_prev[0]) > P[P_DDMAX] * DT_CTRL + TOL:
+         return "input_delta_rate"
+     if abs(f - u3_prev[1]) > P[P_FXDMAX] * DT_CTRL + TOL:

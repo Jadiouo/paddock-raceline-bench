@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/disturb.py b/ruler_v2/disturb.py
+index 9b1f2b1..0239af2 100644
+--- a/ruler_v2/disturb.py
++++ b/ruler_v2/disturb.py
+@@ -84,6 +84,8 @@ def sample_offmodel(seed, scenario, cfg=None, dcfg=None):
+                 disturb[tgt] = val
+         else:
+             disturb[k] = val
++    if "mu0_f_scale" in factors and "mu0_r_scale" in factors:
++        disturb["mu0_r_scale"] = disturb["mu0_f_scale"]
+     disturb.setdefault("mu0_f_scale", 1.0)
+     disturb.setdefault("mu0_r_scale", 1.0)
+     disturb["n_start"] = n_start

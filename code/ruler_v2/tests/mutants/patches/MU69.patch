@@ -1,0 +1,14 @@
+diff --git a/harness_v2/guard.py b/harness_v2/guard.py
+index fc89167..a502777 100644
+--- a/harness_v2/guard.py
++++ b/harness_v2/guard.py
+@@ -264,7 +264,8 @@ def check_load(name, directory=None, call="load_track"):
+             reason = _directory_reason(name, Path(directory), call)
+         if reason:
+             _block(name, reason, call)
+-    emit({"event": "track_load", "track": normalize_name(name), "call": call})
++    if normalize_name(name) not in splits.VAL:
++        emit({"event": "track_load", "track": normalize_name(name), "call": call})
+ 
+ 
+ def _directory_reason(name, d, call):

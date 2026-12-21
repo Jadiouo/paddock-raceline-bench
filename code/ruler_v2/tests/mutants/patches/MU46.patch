@@ -1,0 +1,13 @@
+diff --git a/harness_v2/audit.py b/harness_v2/audit.py
+index fa20ab3..c6b01cb 100644
+--- a/harness_v2/audit.py
++++ b/harness_v2/audit.py
+@@ -254,7 +254,7 @@ def _fingerprint_hit(data, texts, tol=1e-4):
+         if t in hits:
+             continue
+         found = False
+-        for dt, al in (("<f8", 8), (">f8", 8), ("<f4", 4), (">f4", 4)):
++        for dt, al in (("<f8", 8), (">f8", 8)):
+             for off in range(al):
+                 n = (len(data) - off) // al
+                 if n < 8:

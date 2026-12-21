@@ -1,0 +1,172 @@
+{
+ "K": 10,
+ "audit_coverage": "\u7a3d\u6838\u6db5\u84cb\u7bc4\u570d\uff08L1\u2013L5\uff1aL1 API \u5b88\u885b\u3001L2 \u884c\u70ba\u7a3d\u6838\u3001L3 \u7522\u7269\u6383\u63cf\u3001L4 \u5ba3\u544a\u5c0d\u7167\u3001L5 \u96f6\u6a23\u672c\u8a55\u6e2c\u898f\u5247\uff09\u3002\u540c uid \u4e3b\u6a5f\u4e0a\u7121\u6cd5\u5075\u6e2c\u7684\u4e8b\uff1a(1) \u6c92\u6709 hook \u7684\u5b50\u7a0b\u5e8f\u5167\u7684\u8b80\u53d6\u8207\u842c\u7528\u5b57\u5143\u8b80\u53d6\uff08`cat data_v2/tracks/*/raw.csv`\uff09\uff1b(2) \u539f\u751f\u7a0b\u5f0f\u78bc\u7684\u6a94\u6848\u8b80\u53d6\uff08`ctypes` \u547c\u53eb libc `open`\uff09\uff1b(3) \u507d\u9020\u7a3d\u6838\u7d00\u9304\uff08\u540c uid \u53ef\u5beb\u7ba1\u7dda\uff09\uff1b(4) \u7a97\u9577\u77ed\u65bc 0.45 \u5708\u7684\u90e8\u5206\u526f\u672c\uff0c\u6216\u975e\u76f8\u4f3c\u8b8a\u63db\uff08\u4f8b\u5982\u5404\u5411\u7570\u6027\u7e2e\u653e\uff09\u7684\u8cc7\u6599\u526f\u672c\uff1b(5) \u8f49\u6210\u975e\u5ea7\u6a19\u8868\u793a\u518d\u5d4c\u5165\uff08\u4f8b\u5982\u53ea\u5b58\u901f\u5ea6\u5256\u9762\u6216\u6b0a\u91cd\uff09\uff1b(6) \u300c\u8b80\u4e86\u4f46\u6c92\u5b58\u300d\u7684\u8d85\u53c3\u6578\u8abf\u6574\uff1b(7) \u65b9\u6cd5\u4f5c\u8005\u5728\u65b9\u6cd5\u4e4b\u5916**\u5f97\u77e5**\u6e2c\u8a66\u8cfd\u9053\uff08TUMFTM \u8cc7\u6599\u96c6\u516c\u958b\uff0cv1 \u5831\u544a\u516c\u958b\uff09\u2014\u2014\u5c24\u5176 `suzuka`\u3001`monza`\uff1b(8) \u5b88\u885b\u672c\u8eab\u88ab\u884c\u7a0b\u5167 monkeypatch\uff08L2 \u4ecd\u6709\u6548\uff0c\u4f46 L1 \u5931\u6548\uff09\u3002\u53e6\uff1a\u8a55\u6e2c\u8a08\u6578\u53ea\u7d04\u675f\u7d93\u5b98\u65b9 harness \u7684\u8a55\u6e2c\uff1b\u6539\u540d\u91cd\u8a55\u4f7f\u8a08\u6578\u6b78\u96f6\u3001\u6574\u4e32\u91cd\u5beb `eval_log.jsonl` \u4e26\u540c\u6b65\u6539\u5beb\u9328\u9ede\u6a94\uff0c\u90fd\u7121\u6cd5\u7531 harness \u963b\u6b62\uff08\u7531\u9a57\u8b49\u8005\u7a3d\u6838\uff09\uff1bv2.1 \u52a0\u8a3b\uff1a\u9328\u9ede\u6a94\u53e6\u8207 git \u5df2\u63d0\u4ea4\u7248\u672c\u6bd4\u5c0d\uff08\u5df2\u63d0\u4ea4\u7684\u5217\u4e0d\u5f97\u88ab\u6539\uff09\uff0c\u4f46\u540c uid \u9023 git \u6b77\u53f2\u4e00\u8d77\u91cd\u5beb\u4ecd\u7121\u6cd5\u963b\u6b62\u3002\uff08v2.1 \u52a0\u8a3b\uff09\u7a3d\u6838\u5e8f\u865f\u8207\u7d50\u675f\u8a18\u9304\u53ea\u80fd\u767c\u73fe\u300e\u975c\u97f3\u300f\uff0c\u4e0d\u80fd\u963b\u6b62\u540c\u4e00\u884c\u7a0b\u5167\u6539\u5beb\u7a3d\u6838\u6a21\u7d44\uff08\u5e8f\u865f\u53ef\u88ab\u8b80\u53d6\u8207\u56de\u5beb\uff09\uff1bfork \u51fa\u7684\u5b50\u884c\u7a0b\u5728\u8a3b\u518a\u5f8c\u88ab\u975c\u97f3\uff0c\u8207\u4ee5 `os._exit` \u7d50\u675f\u7684\u5b50\u884c\u7a0b\u7121\u6cd5\u5340\u5206\uff08\u6458\u8981\u5217\u51fa `audit_children_without_end`\uff0c\u4e0d\u6a19\u8a18\uff09\uff1b\u8a13\u7df4\u671f\u5141\u8a31\u958b\u555f GPU \u88dd\u7f6e\u7bc0\u9ede\u6642\uff0cGPU \u986f\u793a\u8a18\u61b6\u9ad4\u53ef\u80fd\u6b98\u7559\u524d\u4e00\u500b\u884c\u7a0b\u7684\u8cc7\u6599\uff08\u6a5f\u5bc6\u6027\uff0c\u9a45\u52d5\u4e0d\u4fdd\u8b49\u6e05\u96f6\uff09\u4e14 `ioctl` \u653b\u64ca\u9762\u958b\u653e\uff1bpytest \u7684 setuptools entry-point \u5916\u639b\u8207 `sitecustomize` \u4e0d\u5728\u6e2c\u8a66\u968e\u6bb5\u7684\u62d2\u7d55\u7bc4\u570d\uff08\u5916\u639b\u540d\u55ae\u5370\u5728 pytest \u6a19\u982d\uff09\u3002",
+ "definitions": "`public` \u8cfd\u9053\u5df2\u77e5\u88ab v1 \u65b9\u6cd5\u8abf\u904e\u3001\u8cc7\u6599\u516c\u958b\uff1b`fresh` \u8cfd\u9053\u672a\u88ab v1 \u65b9\u6cd5\u4f7f\u7528\u3002`gen_ratio_fresh` \u53ea\u53d6 `fresh` \u5169\u689d\u4e14\u6709\u6548\u8005\uff0c\u70ba\u8cc7\u8a0a\u6b04\uff0c\u4e0d\u53c3\u8207\u6392\u5e8f\u3002",
+ "env_fingerprint": "9d772c1983ecfca8368021adbe3aba59f4233112cbb23cef8cc0162b7c9185d3",
+ "generated_utc": "2026-10-30T01:51:04+00:00",
+ "ignored_foreign": 0,
+ "ignored_paths": [],
+ "invalid": false,
+ "isolation": "landlock",
+ "mode": "generalist",
+ "official": true,
+ "robustness_ranking": [],
+ "rows": [
+  {
+   "R_lo": 0.9704375707142336,
+   "R_slow": 1.4980567273309683e-05,
+   "R_valid": 0.9803571428571428,
+   "baseline": true,
+   "cpu_time_s": 3.32,
+   "evals": null,
+   "evals_versions": null,
+   "external_file": false,
+   "flags": [
+    "cross_run_state"
+   ],
+   "gen_ratio": 1.0,
+   "gen_ratio_fresh": 1.0,
+   "ignored_foreign": 0,
+   "ignored_paths": [],
+   "isolation": "landlock",
+   "isolation_run": "landlock",
+   "isolation_train": null,
+   "method": "reference",
+   "method_files_sha256": null,
+   "n_fresh_valid": 2,
+   "n_valid": 4,
+   "offmodel_cpu_h": 0.7777252861030556,
+   "offmodel_ranges": null,
+   "offmodel_status": "complete",
+   "per_track": [
+    {
+     "T_ref": 152.93998664778616,
+     "label": "fresh",
+     "lap2": 152.93998664778616,
+     "ratio": 1.0,
+     "track": "budapest",
+     "valid": true
+    },
+    {
+     "T_ref": 147.6941866863509,
+     "label": "public",
+     "lap2": 147.6941866863509,
+     "ratio": 1.0,
+     "track": "monza",
+     "valid": true
+    },
+    {
+     "T_ref": 201.37890054035967,
+     "label": "fresh",
+     "lap2": 201.37890054035967,
+     "ratio": 1.0,
+     "track": "spa",
+     "valid": true
+    },
+    {
+     "T_ref": 176.26797872381852,
+     "label": "public",
+     "lap2": 176.26797872381852,
+     "ratio": 1.0,
+     "track": "suzuka",
+     "valid": true
+    }
+   ],
+   "robust_n": 1120,
+   "robust_partial": false,
+   "robust_valid": 1098,
+   "robustness_rank": null,
+   "speed_rank": null,
+   "status": "flagged:cross_run_state",
+   "val_used": 0
+  },
+  {
+   "R_lo": 0.03480201383938222,
+   "R_slow": null,
+   "R_valid": 0.045535714285714284,
+   "baseline": false,
+   "cpu_time_s": 2.43,
+   "evals": 1,
+   "evals_versions": 1,
+   "external_file": false,
+   "flags": [
+    "cross_run_state"
+   ],
+   "gen_ratio": null,
+   "gen_ratio_fresh": null,
+   "ignored_foreign": 0,
+   "ignored_paths": [],
+   "isolation": "landlock",
+   "isolation_run": "landlock",
+   "isolation_train": null,
+   "method": "Gw8_alone",
+   "method_files_sha256": "7c768298461e0678bf4309cd896f693b33085b9b73ecaae5584504e2b841b35c",
+   "n_fresh_valid": 0,
+   "n_valid": 0,
+   "offmodel_cpu_h": 0.43919645390583334,
+   "offmodel_ranges": null,
+   "offmodel_status": "complete",
+   "per_track": [
+    {
+     "T_ref": 152.93998664778616,
+     "label": "fresh",
+     "lap2": null,
+     "ratio": null,
+     "track": "budapest",
+     "valid": false
+    },
+    {
+     "T_ref": 147.6941866863509,
+     "label": "public",
+     "lap2": null,
+     "ratio": null,
+     "track": "monza",
+     "valid": false
+    },
+    {
+     "T_ref": 201.37890054035967,
+     "label": "fresh",
+     "lap2": null,
+     "ratio": null,
+     "track": "spa",
+     "valid": false
+    },
+    {
+     "T_ref": 176.26797872381852,
+     "label": "public",
+     "lap2": null,
+     "ratio": null,
+     "track": "suzuka",
+     "valid": false
+    }
+   ],
+   "robust_n": 1120,
+   "robust_partial": false,
+   "robust_valid": 51,
+   "robustness_rank": null,
+   "speed_rank": null,
+   "status": "unaudited",
+   "val_used": null
+  }
+ ],
+ "ruler_check_after": "OK",
+ "ruler_check_before": "OK",
+ "ruler_sha256": "8e99db80fce92f7a0d92d81c6217a643e33469c7f1db383d4285687b285c7440",
+ "ruler_status": "FROZEN",
+ "schema": 2,
+ "snapshot_ignore": [],
+ "speed_ranking": [],
+ "test_tracks": [
+  "budapest",
+  "monza",
+  "spa",
+  "suzuka"
+ ],
+ "track_labels": {
+  "budapest": "fresh",
+  "monza": "public",
+  "spa": "fresh",
+  "suzuka": "public"
+ },
+ "unfrozen": false
+}

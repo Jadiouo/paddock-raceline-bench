@@ -1,0 +1,12 @@
+diff --git a/harness_v2/leaderboard.py b/harness_v2/leaderboard.py
+index 5f113a9..c1afd7b 100644
+--- a/harness_v2/leaderboard.py
++++ b/harness_v2/leaderboard.py
+@@ -299,6 +299,7 @@ def latest_audit(results, method, base=None):
+     from . import audit
+     d = results / "audit" / method
+     items, mode = audit.verified_audits(d)
++    items.sort(key=lambda j: j.get("created_utc", ""))
+     if not items:
+         return None
+     best = dict(items[-1])

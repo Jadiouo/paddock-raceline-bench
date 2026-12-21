@@ -1,0 +1,1 @@
+{"enabled": true, "horizon_s": 5.0, "margin_min": 0.4, "hold_s": 1.5, "calm_vy": 1.0, "calm_r": 0.15, "calm_n": 0.6, "tick_steps": 10, "model_sub": 2, "backup_scales": [1.0, 0.8, 0.65], "speed_env": true, "env_k": 1.05, "env_lat_scale": 1.25, "fast_check": true}

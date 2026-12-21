@@ -1,0 +1,18 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -186,12 +186,12 @@
+     inf_ = 0.5 * Fzf - adf
+     if inf_ < 0.0:
+         inf_ = 0.0
+-    outf = Fzf - inf_
++    outf = 0.5 * Fzf + adf
+     adr = abs(dFr)
+     inr = 0.5 * Fzr - adr
+     if inr < 0.0:
+         inr = 0.0
+-    outr = Fzr - inr
++    outr = 0.5 * Fzr + adr
+     # a_y >= 0: FL = in, FR = out ; a_y < 0: FR = in, FL = out.  v3 with the body state: the side is decided by the SIGN OF THE TRANSFER itself
+     # (dF_f, dF_r), because M_el = k phi_b + c phi_b' can be opposite to a_y during a transient; in the v2 path dF has the sign of a_y.
+     if P[P_DYNBODY] != 0.0:

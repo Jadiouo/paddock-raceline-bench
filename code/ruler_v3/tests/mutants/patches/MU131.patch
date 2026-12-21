@@ -1,0 +1,13 @@
+diff --git a/harness_v3/train_audited.py b/harness_v3/train_audited.py
+index 68331cb..b8a8401 100644
+--- a/harness_v3/train_audited.py
++++ b/harness_v3/train_audited.py
+@@ -110,7 +110,7 @@ def apply_training_landlock(root=ROOT, mdir=None, tmpdir=None, gpu_devices=None)
+         importlib.import_module(pkg)
+     forb = training_forbidden(root)
+     wdirs = [d for d in (mdir, tmpdir) if d]
+-    gpu = landlock.gpu_device_files() if gpu_devices is None else list(gpu_devices)      # v2.1 item 16
++    gpu = [] if gpu_devices is None else list(gpu_devices)      # v2.1 item 16
+     info = landlock.restrict_training(root, [p for _, p, _ in forb], training_read_dirs(), wdirs,
+                                       write_files=("/dev/null", *gpu))
+     info["gpu_devices"] = gpu

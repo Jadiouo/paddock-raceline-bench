@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..49b7567 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -245,7 +245,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+             t = 1.0 - q * q
+             if t < 0.0:
+                 t = 0.0
+-            fyw = fy0 * math.sqrt(t)
++            fyw = fy0
+         else:
+             fxw = 0.0
+             fyw = 0.0

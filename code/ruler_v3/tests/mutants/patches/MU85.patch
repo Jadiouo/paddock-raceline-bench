@@ -1,0 +1,69 @@
+diff --git a/harness_v3/audit.py b/harness_v3/audit.py
+index 275080a..cedddc0 100644
+--- a/harness_v3/audit.py
++++ b/harness_v3/audit.py
+@@ -388,14 +388,14 @@ def read_line(f):
+ 
+ # ------------------------------------------------------------------ method hash (r7 blue2, MED-1)
+ BIND_EXCLUDE = ("README.md",)
+-def method_tree_sha256(name, base=None):
++def method_tree_sha256(name, base=None, only=None):
+     """SHA-256 over every file below the method directory (harness_v3.methods.method_files_sha256 without external
+     files; `__pycache__` excluded; relative paths) EXCEPT `README.md`: the README only holds the seed-range declaration
+     that the board reads live (V2-R16 writes it after the training), the audit never reads it.  The audit summary
+     records the hash when the audit finished; the board recomputes it: a changed, added or removed file makes the
+     audit not apply (`unaudited`)."""
+     from . import methods
+-    return methods.method_files_sha256(name, (), base, exclude=BIND_EXCLUDE)[0]
++    return methods.method_files_sha256(name, (), base, exclude=BIND_EXCLUDE, only=only)[0]
+ 
+ 
+ # ------------------------------------------------------------------ audit index (r7 blue, B2; blue2: start entries)
+diff --git a/harness_v3/leaderboard.py b/harness_v3/leaderboard.py
+index 52a723e..66fdbac 100644
+--- a/harness_v3/leaderboard.py
++++ b/harness_v3/leaderboard.py
+@@ -312,7 +312,7 @@ def latest_audit(results, method, base=None):
+                 nb = Path(rec_dir).parent if rec_dir else None
+             else:
+                 nb = Path(base)
+-            have = audit.method_tree_sha256(method, nb) if nb is not None else None
++            have = audit.method_tree_sha256(method, nb, only=best.get("method_files")) if nb is not None else None
+         except Exception:
+             have = None
+         if have != want:
+diff --git a/harness_v3/methods.py b/harness_v3/methods.py
+index efc31f4..ee91a27 100644
+--- a/harness_v3/methods.py
++++ b/harness_v3/methods.py
+@@ -115,7 +115,7 @@ def external_files(paths, sandbox=None, root=ROOT):
+     return out
+ 
+ 
+-def method_files_sha256(name, extra_files=(), base=None, exclude=()):
++def method_files_sha256(name, extra_files=(), base=None, exclude=(), only=None):
+     """sha256 over the sorted (path, file sha256) list of (i) everything under methods_v2/<name>/ (recursive,
+     `__pycache__` excluded; relative paths) and (ii) `extra_files` (absolute paths of files outside the repo scope
+     loaded by the evaluation-time controller).  `exclude`: relative paths (method-dir top level) left out; used only
+@@ -130,7 +130,7 @@ def method_files_sha256(name, extra_files=(), base=None, exclude=()):
+                 if os.path.islink(full) or not os.path.isfile(full):
+                     continue
+                 rel = os.path.relpath(full, d)
+-                if rel in exclude:
++                if rel in exclude or (only is not None and rel not in only):
+                     continue
+                 items.append((rel, _sha_file(full)))
+     own = os.path.realpath(d)
+diff --git a/harness_v3/train_audited.py b/harness_v3/train_audited.py
+index 8bd4fcb..746f53c 100644
+--- a/harness_v3/train_audited.py
++++ b/harness_v3/train_audited.py
+@@ -501,6 +501,8 @@ def main(argv=None):
+                    "landlock_net": bool(ll and ll[0].get("net")), "landlock_scope": bool(ll and ll[0].get("scope")),
+                    "launcher_ready": any(r.get("event") == "launcher_ready" for r in records),
+                    "method_sha256": mhash, "method_dir": str(mdir.resolve()),
++                   "method_files": sorted(os.path.relpath(os.path.join(dp, f), mdir) for dp, dn, fn in os.walk(mdir)
++                                          for f in fn if "__pycache__" not in dp and f != "README.md"),
+                    "descendants_killed": n_killed, "descendants_survived": sorted(survivors),
+                    "oracle_queries": st["oracle"], "protocol_violations": st["viol_n"], "audit_seq_gaps": st["gaps"],
+                    "audit_end": bool(main_pid is not None and main_pid in st["ends"]),

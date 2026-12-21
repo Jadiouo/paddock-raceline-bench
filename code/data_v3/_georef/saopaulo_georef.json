@@ -1,0 +1,18 @@
+{
+ "track": "saopaulo",
+ "zone_lon0": -45,
+ "n_osm_ways": 45,
+ "n_osm_pts": 2467,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": -0.0010490892514363188,
+ "scale": 0.997375007602213,
+ "t_utm": [
+  326675.55324444675,
+  -2622431.6390658882
+ ],
+ "resid_rms_m": 2.1208291120117524,
+ "resid_p95_m": 3.93039894009707,
+ "resid_max_m": 5.411213414887957,
+ "rms_other_hypothesis": null
+}

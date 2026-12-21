@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/score.py b/ruler_v3/score.py
+index a65109f..3c3ef69 100644
+--- a/ruler_v3/score.py
++++ b/ruler_v3/score.py
+@@ -89,7 +89,7 @@ def snapshot_ignore_for(official):
+     """v2.1 item 1: the ignore list a scoring uses.  An official scoring uses NO ignore list; an unofficial one uses
+     the (empty) official list plus the development-host list of known foreign writers (`SNAPSHOT_IGNORE_DEV`)."""
+     if official:
+-        return ()
++        return tuple(limits.SNAPSHOT_IGNORE_DEV)
+     return tuple(limits.SNAPSHOT_IGNORE) + tuple(limits.SNAPSHOT_IGNORE_DEV)
+ 
+ 

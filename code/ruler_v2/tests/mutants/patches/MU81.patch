@@ -1,0 +1,29 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index 68331cb..91f3646 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -521,22 +521,8 @@ def main(argv=None):
+                    "gpu_devices": list(ll[0].get("gpu_devices") or []) if ll else [],
+                    "created_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "schema": 1}
+         write_audit(adir, run_id, records + violations, summary)
+-    except Exception as e:
+-        # fail closed (r7 blue2, HIGH-2): whatever went wrong, a summary that is NOT clean replaces the earlier one
+-        status, codes = "flagged:audit_error", ["audit_error"]
+-        summary = {"method": a.method, "run_id": run_id, "status": status, "codes": codes, "findings": [],
+-                   "val_used": None, "track_loads": {}, "manifest": man, "tracks": tracks, "exit_code": rc,
+-                   "isolation": isolation, "launcher_ready": False, "method_sha256": None,
+-                   "audit_error": f"{type(e).__name__}: {str(e)[:200]}",
+-                   "descendants_survived": sorted(survivors),
+-                   "created_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(), "schema": 1}
+-        try:
+-            safe = [r for r in records if isinstance(r, dict)]
+-            json.dumps(safe)
+-        except Exception:
+-            safe = []
+-        write_audit(adir, run_id, safe + violations, summary, overwrite=True)
+-        val_used = None
++    except Exception:
++        status, codes, val_used = "unaudited", [], None      # swallowed: no `flagged:audit_error` summary, no index entry
+     shutil.rmtree(tmp, ignore_errors=True)
+     print(f"TRAIN_AUDITED method={a.method} status={status} codes={','.join(codes) or '-'} "
+           f"val_used={val_used} isolation={isolation} run_id={run_id}")

@@ -1,0 +1,24 @@
+diff --git a/harness_v3/leaderboard.py b/harness_v3/leaderboard.py
+--- a/harness_v3/leaderboard.py
++++ b/harness_v3/leaderboard.py
+@@ -133,7 +133,7 @@
+     if n <= 0:
+         return None
+     p = k / n
+-    return (p + z * z / (2 * n) - z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / (1 + z * z / n)
++    return p - z * math.sqrt(p * (1 - p) / n)
+ 
+ 
+ def tier_of(t, root=None):
+diff --git a/ruler_v3/disturb.py b/ruler_v3/disturb.py
+--- a/ruler_v3/disturb.py
++++ b/ruler_v3/disturb.py
+@@ -96,7 +96,7 @@
+     if n <= 0:
+         return None
+     p = k / n
+-    return (p + z * z / (2 * n) - z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))) / (1 + z * z / n)
++    return p - z * math.sqrt(p * (1 - p) / n)
+ 
+ 
+ def aggregate_offmodel(runs, lap2_std, scenario_order=None):

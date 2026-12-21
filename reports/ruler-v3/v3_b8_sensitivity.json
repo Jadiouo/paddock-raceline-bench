@@ -1,0 +1,466 @@
+{
+ "austin": {
+  "dyn_off": {
+   "valid": true,
+   "lap2": 194.16009493946828,
+   "min_margin": 3.7224740684021427,
+   "airborne": 0
+  },
+  "base": {
+   "valid": true,
+   "lap2": 194.1629663397706,
+   "min_margin": 3.7221287001526964,
+   "airborne": 0
+  },
+  "grad=0.8": {
+   "valid": true,
+   "lap2": 194.1609464047104,
+   "min_margin": 3.722216052408485,
+   "airborne": 0
+  },
+  "grad=1.2": {
+   "valid": true,
+   "lap2": 194.1629663397706,
+   "min_margin": 3.7221287001526964,
+   "airborne": 0
+  },
+  "grad=1.8": {
+   "valid": true,
+   "lap2": 194.17171798837555,
+   "min_margin": 3.722321181239098,
+   "airborne": 0
+  },
+  "zeta=0.5": {
+   "valid": true,
+   "lap2": 194.16279650661724,
+   "min_margin": 3.722123728657542,
+   "airborne": 0
+  },
+  "zeta=0.7": {
+   "valid": true,
+   "lap2": 194.1629663397706,
+   "min_margin": 3.7221287001526964,
+   "airborne": 0
+  },
+  "zeta=1.0": {
+   "valid": true,
+   "lap2": 194.16293077015507,
+   "min_margin": 3.7221303403874226,
+   "airborne": 0
+  },
+  "Ixs=230": {
+   "valid": true,
+   "lap2": 194.16271823313872,
+   "min_margin": 3.7221490838632847,
+   "airborne": 0
+  },
+  "Ixs=500": {
+   "valid": true,
+   "lap2": 194.1629663397706,
+   "min_margin": 3.7221287001526964,
+   "airborne": 0
+  },
+  "Ixs=600": {
+   "valid": true,
+   "lap2": 194.1615128620635,
+   "min_margin": 3.7221147301671174,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 194.16045705001295,
+   "min_margin": 3.7222216627105413,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 194.16134299725186,
+   "min_margin": 3.722214519382648,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 194.16045619877548,
+   "min_margin": 3.722222168832665,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 194.1610744766768,
+   "min_margin": 3.722213057493287,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 194.17182894406682,
+   "min_margin": 3.722309043774149,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 194.17250449343834,
+   "min_margin": 3.7231930290990167,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 194.17149454389002,
+   "min_margin": 3.722204466597246,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 194.17180953602625,
+   "min_margin": 3.7222019072621637,
+   "airborne": 0
+  }
+ },
+ "silverstone": {
+  "dyn_off": {
+   "valid": true,
+   "lap2": 184.44221787021087,
+   "min_margin": 4.489345108589887,
+   "airborne": 0
+  },
+  "base": {
+   "valid": true,
+   "lap2": 184.44041012729275,
+   "min_margin": 4.489381279098067,
+   "airborne": 0
+  },
+  "grad=0.8": {
+   "valid": true,
+   "lap2": 184.44143804914782,
+   "min_margin": 4.4893785746404244,
+   "airborne": 0
+  },
+  "grad=1.2": {
+   "valid": true,
+   "lap2": 184.44041012729275,
+   "min_margin": 4.489381279098067,
+   "airborne": 0
+  },
+  "grad=1.8": {
+   "valid": true,
+   "lap2": 184.439992610082,
+   "min_margin": 4.489373095971286,
+   "airborne": 0
+  },
+  "zeta=0.5": {
+   "valid": true,
+   "lap2": 184.44029125704535,
+   "min_margin": 4.489381851627218,
+   "airborne": 0
+  },
+  "zeta=0.7": {
+   "valid": true,
+   "lap2": 184.44041012729275,
+   "min_margin": 4.489381279098067,
+   "airborne": 0
+  },
+  "zeta=1.0": {
+   "valid": true,
+   "lap2": 184.44053860446633,
+   "min_margin": 4.489381173904147,
+   "airborne": 0
+  },
+  "Ixs=230": {
+   "valid": true,
+   "lap2": 184.44067727271326,
+   "min_margin": 4.48938511119481,
+   "airborne": 0
+  },
+  "Ixs=500": {
+   "valid": true,
+   "lap2": 184.44041012729275,
+   "min_margin": 4.489381279098067,
+   "airborne": 0
+  },
+  "Ixs=600": {
+   "valid": true,
+   "lap2": 184.44033506045596,
+   "min_margin": 4.489379820127444,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 184.44157600728602,
+   "min_margin": 4.489380523695139,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 184.44127459505737,
+   "min_margin": 4.489378337071258,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 184.44164415035507,
+   "min_margin": 4.489379793206403,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 184.44147406909352,
+   "min_margin": 4.489377308858916,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 184.4399978394449,
+   "min_margin": 4.48937965042164,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 184.43999130483434,
+   "min_margin": 4.489370169271993,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 184.44000019151625,
+   "min_margin": 4.489389759460556,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 184.4399936277726,
+   "min_margin": 4.489372195067426,
+   "airborne": 0
+  }
+ },
+ "zandvoort": {
+  "dyn_off": {
+   "valid": true,
+   "lap2": 144.0992516794309,
+   "min_margin": 2.0840716044985372,
+   "airborne": 0
+  },
+  "base": {
+   "valid": true,
+   "lap2": 144.09985589833497,
+   "min_margin": 2.082416179490033,
+   "airborne": 0
+  },
+  "grad=0.8": {
+   "valid": true,
+   "lap2": 144.09960322627373,
+   "min_margin": 2.082925119074333,
+   "airborne": 0
+  },
+  "grad=1.2": {
+   "valid": true,
+   "lap2": 144.09985589833497,
+   "min_margin": 2.082416179490033,
+   "airborne": 0
+  },
+  "grad=1.8": {
+   "valid": true,
+   "lap2": 144.10020580418606,
+   "min_margin": 2.081666930276877,
+   "airborne": 0
+  },
+  "zeta=0.5": {
+   "valid": true,
+   "lap2": 144.0998620214061,
+   "min_margin": 2.082415805746741,
+   "airborne": 0
+  },
+  "zeta=0.7": {
+   "valid": true,
+   "lap2": 144.09985589833497,
+   "min_margin": 2.082416179490033,
+   "airborne": 0
+  },
+  "zeta=1.0": {
+   "valid": true,
+   "lap2": 144.09985007020595,
+   "min_margin": 2.082420348585776,
+   "airborne": 0
+  },
+  "Ixs=230": {
+   "valid": true,
+   "lap2": 144.0997868593434,
+   "min_margin": 2.082555232653829,
+   "airborne": 0
+  },
+  "Ixs=500": {
+   "valid": true,
+   "lap2": 144.09985589833497,
+   "min_margin": 2.082416179490033,
+   "airborne": 0
+  },
+  "Ixs=600": {
+   "valid": true,
+   "lap2": 144.09988840607917,
+   "min_margin": 2.082359015725877,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 144.09954764688533,
+   "min_margin": 2.083026841603124,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 144.09966746138306,
+   "min_margin": 2.0829214776804057,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 144.09955147399867,
+   "min_margin": 2.083027731406971,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 144.09965841872193,
+   "min_margin": 2.0829242378545745,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 144.10021428414623,
+   "min_margin": 2.081829066214993,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 144.1002867766383,
+   "min_margin": 2.081573630637388,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 144.1002166439564,
+   "min_margin": 2.0818265785773487,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 144.1002232450192,
+   "min_margin": 2.0816222571493017,
+   "airborne": 0
+  }
+ },
+ "brandshatch": {
+  "dyn_off": {
+   "valid": true,
+   "lap2": 122.91131823233499,
+   "min_margin": 2.0919902511333803,
+   "airborne": 0
+  },
+  "base": {
+   "valid": true,
+   "lap2": 122.91370671308096,
+   "min_margin": 2.0920393815795446,
+   "airborne": 0
+  },
+  "grad=0.8": {
+   "valid": true,
+   "lap2": 122.9129389710651,
+   "min_margin": 2.092025128488778,
+   "airborne": 0
+  },
+  "grad=1.2": {
+   "valid": true,
+   "lap2": 122.91370671308096,
+   "min_margin": 2.0920393815795446,
+   "airborne": 0
+  },
+  "grad=1.8": {
+   "valid": true,
+   "lap2": 122.91699709416244,
+   "min_margin": 2.0920557644444564,
+   "airborne": 0
+  },
+  "zeta=0.5": {
+   "valid": true,
+   "lap2": 122.91369405446639,
+   "min_margin": 2.092040468593395,
+   "airborne": 0
+  },
+  "zeta=0.7": {
+   "valid": true,
+   "lap2": 122.91370671308096,
+   "min_margin": 2.0920393815795446,
+   "airborne": 0
+  },
+  "zeta=1.0": {
+   "valid": true,
+   "lap2": 122.91365980248804,
+   "min_margin": 2.092037558921323,
+   "airborne": 0
+  },
+  "Ixs=230": {
+   "valid": true,
+   "lap2": 122.91356126632574,
+   "min_margin": 2.0920530509885435,
+   "airborne": 0
+  },
+  "Ixs=500": {
+   "valid": true,
+   "lap2": 122.91370671308096,
+   "min_margin": 2.0920393815795446,
+   "airborne": 0
+  },
+  "Ixs=600": {
+   "valid": true,
+   "lap2": 122.91369274856703,
+   "min_margin": 2.0920378446118217,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 122.91277827299297,
+   "min_margin": 2.0920285793122053,
+   "airborne": 0
+  },
+  "corner g=0.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 122.91286598449504,
+   "min_margin": 2.0920249316906796,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 122.9127821373839,
+   "min_margin": 2.092027438056005,
+   "airborne": 0
+  },
+  "corner g=0.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 122.91292913762514,
+   "min_margin": 2.092023061553867,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=230": {
+   "valid": true,
+   "lap2": 122.91627429984298,
+   "min_margin": 2.092073501582786,
+   "airborne": 0
+  },
+  "corner g=1.8 z=0.5 I=600": {
+   "valid": true,
+   "lap2": 122.9171572284954,
+   "min_margin": 2.09205580903559,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=230": {
+   "valid": true,
+   "lap2": 122.9156236806606,
+   "min_margin": 2.0920695870313626,
+   "airborne": 0
+  },
+  "corner g=1.8 z=1.0 I=600": {
+   "valid": true,
+   "lap2": 122.916859344328,
+   "min_margin": 2.092049542827356,
+   "airborne": 0
+  }
+ }
+}

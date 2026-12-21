@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..0c6c39e 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -62,8 +62,6 @@ def f_eng(vx, k, P):
+         vg = vx if vx > 1.0 else 1.0
+         return P[P_PMAX] / vg                                # const_power: F_eng = P_max/max(vx,1)
+     w = omega_e(vx, k, P)
+-    if w > P[P_WMAX]:
+-        return 0.0                                           # fuel cut (physical saturation = clip)
+     return P[P_ETA] * te_interp(w, P) * P[P_GEARS + k - 1] * P[P_IF] / P[P_RW]
+ 
+ 

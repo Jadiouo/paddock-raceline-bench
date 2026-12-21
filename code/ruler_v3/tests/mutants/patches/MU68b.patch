@@ -1,0 +1,12 @@
+diff --git a/harness_v3/limits.py b/harness_v3/limits.py
+index 4efab33..34ffbd1 100644
+--- a/harness_v3/limits.py
++++ b/harness_v3/limits.py
+@@ -16,6 +16,7 @@ THR_SIG_AMP_LO = 0.95      # THR-SIG-AMP-LO     F4 sliding window: curvature amp
+ THR_SIG_AMP_HI = 1.05      # THR-SIG-AMP-HI     F4 sliding window: curvature amplitude ratio upper bound (G-CAL re-verifies)
+ THR_SIG_MAXEVAL = 400      # THR-SIG-MAXEVAL   F4: signature evaluations per file (time bound)
+ THR_SIG_MAXMIB = 256       # THR-SIG-MAXMIB    F4: file size limit, MiB (larger files are not completely scanned)
++THR_ROB_MIN_RLO = 0.90    # THR-ROB-MIN shortlist threshold (fragile methods are dropped from the shortlist)
+ THR_HORIZON = 10.0         # THR-HORIZON   s, allowed receding-horizon prediction (verifier rule, not enforced)
+ WILSON_Z = 1.959963984540054
+ 

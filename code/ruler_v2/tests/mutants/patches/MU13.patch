@@ -1,0 +1,14 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..ae7430e 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -171,7 +171,8 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+     for i in range(4):
+         Fz = out[O_FZ + i]
+         mu0 = P[P_MU0F] if i < 2 else P[P_MU0R]
+-        mu = mu0 * (1.0 + P[P_KMU] * (Fz - Fz0w) / Fz0w)
++        Fza = Fzf if i < 2 else Fzr
++        mu = mu0 * (1.0 + P[P_KMU] * (Fza - P[P_FZ0]) / P[P_FZ0])
+         if mu < 0.0:
+             mu = 0.0
+         out[O_LIM + i] = mu * Fz                                       # lim_w = mu_w(Fz_w) Fz_w

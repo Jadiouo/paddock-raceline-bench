@@ -1,0 +1,13 @@
+diff --git a/harness_v2/leaderboard.py b/harness_v2/leaderboard.py
+index fefc699..b218b63 100644
+--- a/harness_v2/leaderboard.py
++++ b/harness_v2/leaderboard.py
+@@ -161,7 +161,7 @@ def pool_robust(offs):
+     slow_w = [(o["R_slow"], o["valid"]) for o in offs if o.get("R_slow") is not None and o["valid"]]
+     slow = (sum(a * b for a, b in slow_w) / sum(b for _, b in slow_w)) if slow_w else None
+     return {"robust_n": n, "robust_valid": v, "R_valid": (v / n) if n else None,
+-            "R_lo": wilson_lower(v, n), "R_slow": slow, "robust_partial": any(o.get("partial") for o in offs)}
++            "R_lo": (sum(wilson_lower(o["valid"], o["n"]) for o in offs) / len(offs)) if offs else None, "R_slow": slow, "robust_partial": any(o.get("partial") for o in offs)}
+ 
+ 
+ def speed_key(r):

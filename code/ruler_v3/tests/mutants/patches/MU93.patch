@@ -1,0 +1,13 @@
+diff --git a/harness_v3/limits.py b/harness_v3/limits.py
+index 4b4b7f1..5a633dd 100644
+--- a/harness_v3/limits.py
++++ b/harness_v3/limits.py
+@@ -29,7 +29,7 @@ V1_GIT_TAG = "v1-final"
+ #                        editors, ...).  Used ONLY by unofficial scorings (an official scoring uses no ignore list at
+ #                        all).  A change under these patterns is counted (`ignored`) but not flagged.  This is a
+ #                        detection hole by design (a controller could write there too): see report/p1_issues.md.
+-SNAPSHOT_IGNORE = ()
++SNAPSHOT_IGNORE = ("/tmp/claude-*",)
+ SNAPSHOT_IGNORE_DEV = (
+     "/tmp/claude-*", "/tmp/*copilot-tool-output*", "/home/*/.codex/*", "/home/*/.claude/*", "/home/*/.claude.json*",
+     "/home/*/.copilot/*",

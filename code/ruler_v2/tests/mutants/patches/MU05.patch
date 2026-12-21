@@ -1,0 +1,15 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..ac65731 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -122,8 +122,8 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+         h_phi = P[P_H] - h_ra                                          # h_phi = h - h_ra
+         rho_f = P[P_RHOF]
+         rho_r = 1.0 - rho_f
+-        dFf = m * ay * (rho_f * h_phi + (lr / L) * P[P_HRF]) / P[P_TF]   # Delta F_f
+-        dFr = m * ay * (rho_r * h_phi + (lf / L) * P[P_HRR]) / P[P_TR]   # Delta F_r
++        dFf = m * ay * (rho_f * h_phi) / P[P_TF]   # Delta F_f
++        dFr = m * ay * (rho_r * h_phi) / P[P_TR]   # Delta F_r
+     # SDD §4.2.3 per axle: Fz_in = max(0, Fz_axle/2 - |dF|), Fz_out = Fz_axle - Fz_in / T.1.3
+     adf = abs(dFf)
+     inf_ = 0.5 * Fzf - adf

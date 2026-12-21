@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/score.py b/ruler_v2/score.py
+index a65109f..060f9c0 100644
+--- a/ruler_v2/score.py
++++ b/ruler_v2/score.py
+@@ -339,7 +339,7 @@ def _open_score_lock(path):
+         except FileExistsError:
+             continue
+         try:
+-            os.fchmod(fd, 0o666)
++            pass
+         except OSError:
+             pass
+         return fd

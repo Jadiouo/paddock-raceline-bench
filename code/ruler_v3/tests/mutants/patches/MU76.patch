@@ -1,0 +1,17 @@
+diff --git a/harness_v3/landlock.py b/harness_v3/landlock.py
+index 31f523f..654b680 100644
+--- a/harness_v3/landlock.py
++++ b/harness_v3/landlock.py
+@@ -123,11 +123,7 @@ def isolation():
+     """The label every JSON, audit summary and board carries: 'landlock' | 'detect-only'.  r7 blue3: 'landlock' now
+     means Landlock AND the seccomp-bpf socket / io_uring / ptrace filter (harness_v3/seccomp.py); if either is
+     unavailable the label is 'detect-only' (fail-closed)."""
+-    try:
+-        sc = seccomp_module().usable()
+-    except Exception:
+-        sc = False
+-    return "landlock" if (usable() and sc) else "detect-only"
++    return "landlock" if usable() else "detect-only"
+ 
+ 
+ def _fs_mask(abi, wanted):

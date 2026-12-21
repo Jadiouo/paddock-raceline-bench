@@ -1,0 +1,22 @@
+diff --git a/ruler_v3/sim.py b/ruler_v3/sim.py
+--- a/ruler_v3/sim.py
++++ b/ruler_v3/sim.py
+@@ -26,7 +26,7 @@
+ from . import inputs
+ from .road import road_table
+ from .params import H_STEP as H, DT_CTRL as DT, P_USE3D, P_M, P_G
+-from .vehicle import (road_at, step_core, wheel_core, N_OUT, O_FZ, O_FR, O_FENG, O_FX, O_FY, O_LIM, N_T3, T_SMU, T_CMU, T_SPHI, T_CPHI,
++from .vehicle import (omega_e, road_at, step_core, wheel_core, N_OUT, O_FZ, O_FR, O_FENG, O_FX, O_FY, O_LIM, N_T3, T_SMU, T_CMU, T_SPHI, T_CPHI,
+                       T_KN, T_OZ, T_KH, T_TH, T_N)
+ 
+ NSUB = 20
+@@ -346,6 +346,9 @@
+         delta = float(delta)
+         Fx = float(Fx)
+         S, I = self.S, self.I
++        if Fx > 0.0 and omega_e(float(S[S_VX]), int(I[I_K]), self.P) > self.P[prm.P_WMAX]:
++            self._invalid("input_fx_range")          # fuel cut treated as a violation (Simulator layer)
++            return
+         # shift state machine, command side (SDD §4.2.5)
+         ax_, ay_, k, ks, tau = inputs.apply_gear_cmd(self.aux(), gear, float(S[S_VX]), self.P)
+         if tau != int(I[I_TAU]):

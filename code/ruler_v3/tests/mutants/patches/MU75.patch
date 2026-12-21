@@ -1,0 +1,15 @@
+diff --git a/harness_v3/seccomp.py b/harness_v3/seccomp.py
+index e1f7478..0f93dc6 100644
+--- a/harness_v3/seccomp.py
++++ b/harness_v3/seccomp.py
+@@ -77,8 +77,8 @@ def program(deny=None):
+     # 4+n RET ALLOW; 5+n RET ERRNO; 6+n RET KILL
+     prog = [(_BPF_LD_W_ABS, 0, 0, 4), None, (_BPF_LD_W_ABS, 0, 0, 0), None]
+     kill_idx, errno_idx, allow_idx = 6 + n, 5 + n, 4 + n
+-    prog[1] = (_BPF_JEQ_K, 0, kill_idx - 2, AUDIT_ARCH_X86_64)         # pc after = 2 ; jf jumps to kill
+-    prog[3] = (_BPF_JGE_K, kill_idx - 4, 0, X32_BIT)
++    prog[1] = (_BPF_JEQ_K, 0, 0, AUDIT_ARCH_X86_64)         # pc after = 2 ; jf jumps to kill
++    prog[3] = (_BPF_JGE_K, 0, 0, X32_BIT)
+     for i, nr in enumerate(nrs):
+         pc_next = 4 + i + 1
+         prog.append((_BPF_JEQ_K, errno_idx - pc_next, 0, nr))

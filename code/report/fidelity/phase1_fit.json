@@ -1,0 +1,91 @@
+{
+ "tracks": [
+  "austin",
+  "brandshatch",
+  "catalunya",
+  "sakhir",
+  "saopaulo",
+  "spielberg"
+ ],
+ "real": {
+  "austin": 122.246,
+  "brandshatch": 81.716,
+  "catalunya": 103.296,
+  "sakhir": 121.661,
+  "saopaulo": 93.35,
+  "spielberg": 87.671
+ },
+ "base_resid_pp": {
+  "austin": 8.755,
+  "brandshatch": 9.746,
+  "catalunya": 9.617,
+  "sakhir": 2.081,
+  "saopaulo": 5.803,
+  "spielberg": 6.948
+ },
+ "interaction_err_pp": {
+  "austin:C1": -0.134,
+  "austin:C2": -0.03,
+  "brandshatch:C1": -0.089,
+  "brandshatch:C2": -0.022,
+  "catalunya:C1": -0.104,
+  "catalunya:C2": -0.027,
+  "sakhir:C1": -0.11,
+  "sakhir:C2": -0.032,
+  "saopaulo:C1": -0.188,
+  "saopaulo:C2": -0.059,
+  "spielberg:C2": 1.151
+ },
+ "candidates": {
+  "K0": {
+   "theta": [
+    1,
+    1,
+    1
+   ],
+   "J": 61.64627108068243,
+   "pred_resid_pp": {
+    "austin": 8.755,
+    "brandshatch": 9.746,
+    "catalunya": 9.617,
+    "sakhir": 2.081,
+    "saopaulo": 5.803,
+    "spielberg": 6.948
+   }
+  },
+  "K1": {
+   "theta": [
+    1.105,
+    1.045,
+    0.970839
+   ],
+   "J": 31.095891691295705,
+   "pred_resid_pp": {
+    "austin": 4.855,
+    "brandshatch": 5.67,
+    "catalunya": 5.545,
+    "sakhir": -1.576,
+    "saopaulo": 1.938,
+    "spielberg": 3.439
+   },
+   "pred_median_abs": 4.146750191503212
+  },
+  "K2": {
+   "theta": [
+    1.12,
+    1.0,
+    1.0
+   ],
+   "J": 37.36618305029899,
+   "pred_resid_pp": {
+    "austin": 5.352,
+    "brandshatch": 6.226,
+    "catalunya": 5.885,
+    "sakhir": -0.923,
+    "saopaulo": 2.413,
+    "spielberg": 4.233
+   },
+   "pred_median_abs": 4.792304565686493
+  }
+ }
+}

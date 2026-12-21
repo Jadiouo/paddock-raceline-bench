@@ -1,0 +1,13 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index ce8a52a..98d5958 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -478,7 +478,7 @@ def main(argv=None):
+         if survivors:
+             extra.append("descendant_survived")
+         if rc != 0:
+-            extra.append("training_failed")          # v2.1 item 15: a failed training is never `clean`
++            pass
+         if pump_alive:
+             extra.append("audit_error")
+             violation("channel_not_drained")

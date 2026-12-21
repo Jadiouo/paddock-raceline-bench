@@ -1,0 +1,15 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..a7c90b0 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -108,8 +108,8 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+     F_drag = 0.5 * P[P_RHO] * P[P_CDA] * vx * vx
+     F_down = 0.5 * P[P_RHO] * P[P_CLA] * vx * vx
+     # SDD §4.2.3 axle loads (longitudinal transfer, aero share), clamp >= 0 / T.1.3
+-    Fzf = m * g * lr / L - m * ax * P[P_H] / L + P[P_BAERO] * F_down
+-    Fzr = m * g * lf / L + m * ax * P[P_H] / L + (1.0 - P[P_BAERO]) * F_down
++    Fzf = m * g * lr / L - m * ax * P[P_H] / L
++    Fzr = m * g * lf / L + m * ax * P[P_H] / L
+     if Fzf < 0.0:
+         Fzf = 0.0
+     if Fzr < 0.0:

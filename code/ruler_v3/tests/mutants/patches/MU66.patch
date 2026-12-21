@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/score.py b/ruler_v3/score.py
+index 1e64817..3550055 100644
+--- a/ruler_v3/score.py
++++ b/ruler_v3/score.py
+@@ -563,7 +563,7 @@ def _run_offmodel(ocfg, dcfg, spec, tmplogs, off_seeds, lap2_std, workers, budge
+     def stop_check(results):
+         tot = sum((r.get("cpu_time_s", 0.0) + r.get("scorer_cpu_s", 0.0)) for r in results if r and "error" not in r)
+         cpu_total[0] = tot
+-        return tot > budget_s
++        return False
+ 
+     if workers > 1:
+         pool = WorkerPool(min(workers, MAX_WORKERS))

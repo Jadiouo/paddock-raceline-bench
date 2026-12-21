@@ -1,0 +1,209 @@
+{
+ "track": "zandvoort",
+ "tier": "A",
+ "tier_reason": "ahn at 0.5 m, T-4 passed, licence_verified=primary",
+ "sources": [
+  {
+   "name": "Copernicus DEM GLO-30 (Public)",
+   "product": "COP-DEM GLO-30 DSM, 1 arc-sec (1.5 arc-sec lon above 50N), EGM2008",
+   "url": "https://copernicus-dem-30m.s3.amazonaws.com/",
+   "resolution_m": 30.0,
+   "vertical_accuracy": "abs <4 m (90%), rel <2 m (slope<=20%) [secondary: EMD/EarthEngine summary; product manual not opened]",
+   "data_year": null,
+   "license_name": "Copernicus DEM licence (ESA/Copernicus), free for general public, notice required",
+   "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "license_text_quote": "GLO-30 and GLO-90 datasets are available worldwide with a free license. ... When communicating to the General Public or distributing the Copernicus WorldDEM-30 (GLO-30), the User shall inform the General Public of the source by using the following notice: (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Where the data have been adapted or modified, the User shall provide the following notice: \"produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\"",
+   "license_verified": "primary",
+   "redistributable": true,
+   "attribution": "produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+   "hosting_note": "AWS Open Data registry page (registry.opendata.aws/copernicus-dem) repeats: \"free basis for the general public under the terms and conditions of the Licence\"",
+   "retrieved": "2026-10-20",
+   "files": [
+    {
+     "name": "Copernicus_DSM_COG_10_N52_00_E004_00_DEM",
+     "bytes": 17037271,
+     "sha256": "edb307664fd717ca1805e77e8e16ad3267f1992f2614b2d0127193dfdf6851f1",
+     "tile_id": "Copernicus_DSM_COG_10_N52_00_E004_00_DEM",
+     "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N52_00_E004_00_DEM/Copernicus_DSM_COG_10_N52_00_E004_00_DEM.tif"
+    }
+   ]
+  },
+  {
+   "name": "AHN4 DTM 0.5 m",
+   "product": "PDOK WCS dtm_05m, reprojected to EPSG:4326",
+   "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0",
+   "resolution_m": 0.5,
+   "vertical_accuracy": "5 cm [secondary: Earth Engine catalog]",
+   "data_year": null,
+   "license_name": "CC0 1.0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "license_text_quote": "WCS GetCapabilities: <ows:AccessConstraints>otherRestrictions; Geen beperkingen; http://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "license_verified": "primary",
+   "redistributable": true,
+   "attribution": "AHN (Rijkswaterstaat / PDOK), CC0",
+   "retrieved": "2026-10-20",
+   "files": [
+    {
+     "name": "b000.tif",
+     "bytes": 906367,
+     "sha256": "a8ab84e6e0ac430c76a973f18b79d3c024f421fed5f4e3f44bdd5307721ec6bb",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.3830186614454%2C52.38571359497037%29&SUBSET=Long%284.53652554112833%2C4.540941191822095%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b001.tif",
+     "bytes": 849483,
+     "sha256": "4b5783e6cbe5ebd1f285b4785470c2f3e319c3fff3228014bc460eca97b91267",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.3830186614454%2C52.38571359497037%29&SUBSET=Long%284.540941191822095%2C4.54535684251586%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b002.tif",
+     "bytes": 714842,
+     "sha256": "b86f7a1dc599ab7f43fe2ca5d6763a545729df89d93a59183989537aa546e9ab",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.3830186614454%2C52.38571359497037%29&SUBSET=Long%284.54535684251586%2C4.549772493209625%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b003.tif",
+     "bytes": 951502,
+     "sha256": "ea33638e22ee75b87cb00b22c768b88efb3ba5418fc024631d9bbba71355509f",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.3830186614454%2C52.38571359497037%29&SUBSET=Long%284.549772493209625%2C4.55418814390339%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b004.tif",
+     "bytes": 969247,
+     "sha256": "e3960c1f497d8e7df7eb510bd78dc8490a1136977554825aa7edb2206961b995",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.3830186614454%2C52.38571359497037%29&SUBSET=Long%284.55418814390339%2C4.558603794597155%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b005.tif",
+     "bytes": 896191,
+     "sha256": "d70697f9ad06b8ba45cf55d840bab1ff3b0a44efaca8881a718961e88c4c01b8",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38571359497037%2C52.38840852849535%29&SUBSET=Long%284.53652554112833%2C4.540941191822095%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b006.tif",
+     "bytes": 847500,
+     "sha256": "6f15c4bbab36fa39e0db0ed09ce199bbc45df879586b63c4d70b6b63c076090c",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38571359497037%2C52.38840852849535%29&SUBSET=Long%284.540941191822095%2C4.54535684251586%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b007.tif",
+     "bytes": 854815,
+     "sha256": "6e762880e2adc089b3bbbcb8eccea7ce2856b890920e23d143f0fd076f246aae",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38571359497037%2C52.38840852849535%29&SUBSET=Long%284.54535684251586%2C4.549772493209625%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b008.tif",
+     "bytes": 942992,
+     "sha256": "eddff3c2eeb0a7d7b932e7ac1c72364ac0207067edeacb3513d9167042afa8ec",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38571359497037%2C52.38840852849535%29&SUBSET=Long%284.549772493209625%2C4.55418814390339%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b009.tif",
+     "bytes": 970572,
+     "sha256": "a1ce39dcfda590dec93e5924a8083fefffc880b8751b8a065598739de4c1241d",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38571359497037%2C52.38840852849535%29&SUBSET=Long%284.55418814390339%2C4.558603794597155%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b010.tif",
+     "bytes": 851433,
+     "sha256": "f552ad8dcaf38f133b4bf9f581929263ff8275c20f61ca3c6a16683c8fb1fda4",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38840852849535%2C52.39110346202032%29&SUBSET=Long%284.53652554112833%2C4.540941191822095%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b011.tif",
+     "bytes": 899383,
+     "sha256": "cf65da5f0f3ff4486f6f3a9307759426aa1c0ca8ca3a1ccc9a58f35203bd01fb",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38840852849535%2C52.39110346202032%29&SUBSET=Long%284.540941191822095%2C4.54535684251586%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b012.tif",
+     "bytes": 895194,
+     "sha256": "9c8eb559493bfc838648aeac95253f39366297f0808fb7311d55d91b6de44a4f",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38840852849535%2C52.39110346202032%29&SUBSET=Long%284.54535684251586%2C4.549772493209625%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b013.tif",
+     "bytes": 949104,
+     "sha256": "6204691b272651a5cedfd64dba599de5607f470e937d635a84706e59e06803db",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38840852849535%2C52.39110346202032%29&SUBSET=Long%284.549772493209625%2C4.55418814390339%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b014.tif",
+     "bytes": 968678,
+     "sha256": "0670bafea762e33ce11dce5f408fd011be87300ac6b9344be61dba282acb37e9",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.38840852849535%2C52.39110346202032%29&SUBSET=Long%284.55418814390339%2C4.558603794597155%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b015.tif",
+     "bytes": 911837,
+     "sha256": "fe1d01da6abe9a56de55106a793d75f42013d88e40a9ab9f34798e5b57d9dccd",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.39110346202032%2C52.39379839554529%29&SUBSET=Long%284.53652554112833%2C4.540941191822095%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b016.tif",
+     "bytes": 953497,
+     "sha256": "68f043b1dd119a98d164eb1e5f5662fba277e285f86db00b348dac8080148af5",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.39110346202032%2C52.39379839554529%29&SUBSET=Long%284.540941191822095%2C4.54535684251586%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b017.tif",
+     "bytes": 988263,
+     "sha256": "c6574f08874295859845e68acee76c15401674644a2399f4859cf0ea13e0815f",
+     "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=dtm_05m&FORMAT=image%2Ftiff&SUBSET=Lat%2852.39110346202032%2C52.39379839554529%29&SUBSET=Long%284.54535684251586%2C4.549772493209625%29&SUBSETTINGCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&OUTPUTCRS=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    }
+   ]
+  }
+ ],
+ "track_modified_year": null,
+ "vintage_mismatch": null,
+ "vintage_note": "track_modified_year not researched in P0 (D16 list pending user decision)",
+ "georef": {
+  "method": "similarity fit (rotation, translation, scale clamped to [0.995,1.005]) of TUMFTM centerline to OSM raceway geometry in UTM; mirror=False; OSM geometry not stored",
+  "crs_note": "WGS84 UTM central meridian 3 deg",
+  "params": {
+   "theta_rad": 0.0010032521140775,
+   "scale": 0.9963353508032715,
+   "t_utm": [
+    604848.8427917892,
+    5805394.706515909
+   ]
+  },
+  "residual_rms_m": 2.749799445393769,
+  "residual_p95_m": 2.320880598026429
+ },
+ "processing": {
+  "script": "scripts/v3/p0_process.py",
+  "script_sha256": "a715ddc7e9054ceb7cde1ecca0931d2812d1452aca484655e2ba984a91cbeaae",
+  "thresholds_sha256": "a26671dee3fb9ccd84ff5dedd2d5e194fb5fdf9f2e5289d59b553a60a1a3bbd0",
+  "params": {
+   "mu_glo30_window_m": 200,
+   "kv_window_m": 100,
+   "mu_hires_window_m": 100,
+   "banking": "4 m sections, 40 m mean"
+  }
+ },
+ "quality": {
+  "glo_nan_fraction": 0.0,
+  "glo_masked_fraction": 0.0,
+  "glo_closure_g1_raw": 2.219976112128528e-16,
+  "georef_quality": "hires_ok",
+  "local_resid_max_m": 19.836899567260602,
+  "local_resid_masked_fraction": 0.03033811949976841,
+  "hires_masked_fraction": 0.035896248263084796,
+  "T4": {
+   "ascent_hires_m": 22.278337255280604,
+   "ascent_glo_m": 21.905835425327,
+   "ascent_diff_m": 0.37250182995360603,
+   "ascent_tol_m": 4.3811670850654,
+   "extrema_pos_diff_m": 155.96698402511356,
+   "pass": true
+  },
+  "L3_over_L": 1.000160819521052,
+  "bank_valid_fraction": 0.9675925925925926,
+  "bank_fit_rms_median_m": 0.01068661968805856,
+  "kv_known": true,
+  "bank_known": true
+ },
+ "raw_in_git": false,
+ "raw_fetch": "see sources[].files[].url; raw files kept untracked under .scratch/raw/<source>_<track>/"
+}

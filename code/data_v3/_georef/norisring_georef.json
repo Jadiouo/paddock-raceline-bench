@@ -1,0 +1,20 @@
+{
+ "track": "norisring",
+ "zone_lon0": 9,
+ "n_osm_ways": 6616,
+ "n_osm_pts": 183638,
+ "osm_kind": "roads",
+ "ok": true,
+ "quality": "glo30_only",
+ "mirror": false,
+ "theta_rad": 1.2325298255224257,
+ "scale": 1.005,
+ "t_utm": [
+  654059.2777737742,
+  5476036.5156274885
+ ],
+ "resid_rms_m": 9.764926879116311,
+ "resid_p95_m": 22.500800985116367,
+ "resid_max_m": 40.843982860862766,
+ "rms_other_hypothesis": null
+}

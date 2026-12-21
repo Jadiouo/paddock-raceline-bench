@@ -1,0 +1,14 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..139c8be 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -82,8 +82,7 @@ def diff_split(F_r, dv, l_RL, l_RR, P):
+         l_f = l_RL
+     Fs = 0.5 * F_r + delta                                   # F_s* = F_r/2 + Delta
+     Fs = min(Fs, l_s)                                        # step 1
+-    Ff = min(F_r - Fs, l_f, Fs + 2.0 * lam)                  # step 2
+-    Fs = min(F_r - Ff, l_s, Ff + 2.0 * lam)                  # step 3
++    Ff = min(0.5 * F_r - delta, l_f)                         # r1: clipped force is lost, not redistributed
+     if dv >= 0.0:
+         return Fs, Ff
+     return Ff, Fs

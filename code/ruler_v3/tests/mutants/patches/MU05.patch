@@ -1,0 +1,14 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -179,8 +179,8 @@
+             dFf = rho_f * Mel / P[P_TF] + (lr / L) * m * ay * P[P_HRF] / P[P_TF]
+             dFr = rho_r * Mel / P[P_TR] + (lf / L) * m * ay * P[P_HRR] / P[P_TR]
+         else:
+-            dFf = m * ay * (rho_f * h_phi + (lr / L) * P[P_HRF]) / P[P_TF]   # Delta F_f
+-            dFr = m * ay * (rho_r * h_phi + (lf / L) * P[P_HRR]) / P[P_TR]   # Delta F_r
++            dFf = m * ay * (rho_f * h_phi) / P[P_TF]   # Delta F_f
++            dFr = m * ay * (rho_r * h_phi) / P[P_TR]   # Delta F_r
+     # SDD §4.2.3 per axle: Fz_in = max(0, Fz_axle/2 - |dF|), Fz_out = Fz_axle - Fz_in / T.1.3
+     adf = abs(dFf)
+     inf_ = 0.5 * Fzf - adf

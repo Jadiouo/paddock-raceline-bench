@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/sandbox_launch.py b/ruler_v2/sandbox_launch.py
+index de60b08..b35345b 100644
+--- a/ruler_v2/sandbox_launch.py
++++ b/ruler_v2/sandbox_launch.py
+@@ -57,7 +57,7 @@ def scoring_forbidden_reads(root, cmd, tmpbases=(), keep=()):
+             track = cmd[i + 1]
+     paths = [os.path.join(root, d) for d in (".git", "results_v2", "report", "data")]
+     paths.append(limits.V1_ARCHIVE)
+-    paths += [os.path.join(root, "data_v2", "tracks", t) for t in sorted(splits.TEST) if t != track]
++    paths += []
+     policy = next((a for a in cmd[1:] if str(a).endswith(".py")), None)
+     own = os.path.realpath(os.path.dirname(policy)) if policy else None
+     for container in ("studies", "methods_v2", "methods", os.path.join(".claude", "worktrees")):

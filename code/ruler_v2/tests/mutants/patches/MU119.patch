@@ -1,0 +1,13 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index ce8a52a..6d89277 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -311,7 +311,7 @@ def main(argv=None):
+     if not hm.NAME_RE.match(a.method):
+         print("bad method name", file=sys.stderr)
+         return 2
+-    base = Path(a.methods_dir).resolve() if a.methods_dir else None       # v2.1: relative paths were joined twice (child cwd)
++    base = Path(a.methods_dir) if a.methods_dir else None       # v2.1: relative paths were joined twice (child cwd)
+     results = Path(a.results_dir).resolve() if a.results_dir else RESULTS
+     man, err = hm.load_manifest(a.method, base)
+     if err:

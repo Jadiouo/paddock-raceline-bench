@@ -1,0 +1,20 @@
+{
+ "track": "nuerburgring",
+ "zone_lon0": 9,
+ "n_osm_ways": 90,
+ "n_osm_pts": 8392,
+ "osm_kind": "raceway",
+ "ok": true,
+ "quality": "hires_ok",
+ "mirror": false,
+ "theta_rad": 8.045287946253713e-05,
+ "scale": 0.9965560448512552,
+ "t_utm": [
+  353773.5502589655,
+  5577788.2196495915
+ ],
+ "resid_rms_m": 1.14248501983399,
+ "resid_p95_m": 1.9461361741151333,
+ "resid_max_m": 3.0021800741447837,
+ "rms_other_hypothesis": null
+}

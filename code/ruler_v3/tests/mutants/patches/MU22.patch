@@ -1,0 +1,11 @@
+diff --git a/ruler_v3/inputs.py b/ruler_v3/inputs.py
+index af53b1b..80cfac2 100644
+--- a/ruler_v3/inputs.py
++++ b/ruler_v3/inputs.py
+@@ -84,5 +84,5 @@ def apply_gear_cmd(aux, gear_cmd, vx, P):
+     k, ks, tau = int(k), int(ks), int(tau)
+     if tau == 0 and int(gear_cmd) != k:
+         ks = int(gear_cmd)
+-        tau = int(round(P[P_TSHIFT] / H_STEP))
++        tau = int(round(P[P_TSHIFT] / H_STEP)) + 1
+     return (ax, ay, k, ks, tau)

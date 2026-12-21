@@ -1,0 +1,70 @@
+{
+ "track": "shanghai",
+ "tier": "C",
+ "tier_reason": "GLO-30 only: no open high-resolution source identified",
+ "sources": [
+  {
+   "name": "Copernicus DEM GLO-30 (Public)",
+   "product": "COP-DEM GLO-30 DSM, 1 arc-sec (1.5 arc-sec lon above 50N), EGM2008",
+   "url": "https://copernicus-dem-30m.s3.amazonaws.com/",
+   "resolution_m": 30.0,
+   "vertical_accuracy": "abs <4 m (90%), rel <2 m (slope<=20%) [secondary: EMD/EarthEngine summary; product manual not opened]",
+   "data_year": null,
+   "license_name": "Copernicus DEM licence (ESA/Copernicus), free for general public, notice required",
+   "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "license_text_quote": "GLO-30 and GLO-90 datasets are available worldwide with a free license. ... When communicating to the General Public or distributing the Copernicus WorldDEM-30 (GLO-30), the User shall inform the General Public of the source by using the following notice: (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Where the data have been adapted or modified, the User shall provide the following notice: \"produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\"",
+   "license_verified": "primary",
+   "redistributable": true,
+   "attribution": "produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+   "hosting_note": "AWS Open Data registry page (registry.opendata.aws/copernicus-dem) repeats: \"free basis for the general public under the terms and conditions of the Licence\"",
+   "retrieved": "2026-10-20",
+   "files": [
+    {
+     "name": "Copernicus_DSM_COG_10_N31_00_E121_00_DEM",
+     "bytes": 40911271,
+     "sha256": "c8b1ab03039848d4a6e8d219a96eff25ea1de9eca92b56d563a60b2da815ac9c",
+     "tile_id": "Copernicus_DSM_COG_10_N31_00_E121_00_DEM",
+     "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E121_00_DEM/Copernicus_DSM_COG_10_N31_00_E121_00_DEM.tif"
+    }
+   ]
+  }
+ ],
+ "track_modified_year": null,
+ "vintage_mismatch": null,
+ "vintage_note": "track_modified_year not researched in P0 (D16 list pending user decision)",
+ "georef": {
+  "method": "similarity fit (rotation, translation, scale clamped to [0.995,1.005]) of TUMFTM centerline to OSM raceway geometry in UTM; mirror=False; OSM geometry not stored",
+  "crs_note": "WGS84 UTM central meridian 123 deg",
+  "params": {
+   "theta_rad": 0.0006044038621812981,
+   "scale": 1.002456822884154,
+   "t_utm": [
+    330901.5498043516,
+    3468393.826356033
+   ]
+  },
+  "residual_rms_m": 1.5190697576566152,
+  "residual_p95_m": 2.735924146650343
+ },
+ "processing": {
+  "script": "scripts/v3/p0_process.py",
+  "script_sha256": "e04b1054f113f9d8e76e83db0f85f51500cf4de2329f5187359611c1b7506f9c",
+  "thresholds_sha256": "a26671dee3fb9ccd84ff5dedd2d5e194fb5fdf9f2e5289d59b553a60a1a3bbd0",
+  "params": {
+   "mu_glo30_window_m": 200,
+   "kv_window_m": 100,
+   "mu_hires_window_m": 100,
+   "banking": "4 m sections, 40 m mean"
+  }
+ },
+ "quality": {
+  "glo_nan_fraction": 0.0,
+  "glo_masked_fraction": 0.0005507618872774289,
+  "glo_closure_g1_raw": -7.104635743051313e-15,
+  "georef_quality": "hires_ok",
+  "kv_known": false,
+  "bank_known": false
+ },
+ "raw_in_git": false,
+ "raw_fetch": "see sources[].files[].url; raw files kept untracked under .scratch/raw/<source>_<track>/"
+}

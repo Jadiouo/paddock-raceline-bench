@@ -1,0 +1,12 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -171,7 +171,7 @@
+     if P[P_LATON] == 1.0:
+         h_ra = (lr * P[P_HRF] + lf * P[P_HRR]) / L                     # h_ra
+         h_phi = P[P_H] - h_ra                                          # h_phi = h - h_ra
+-        rho_f = P[P_RHOF]
++        rho_f = 1.0 - P[P_RHOF]
+         rho_r = 1.0 - rho_f
+         if P[P_DYNBODY] != 0.0:
+             # SDD v3 s3.5: elastic roll moment from the body STATE;  geometric part still from the previous step's a_y (A7)

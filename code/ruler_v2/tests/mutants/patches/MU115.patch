@@ -1,0 +1,13 @@
+diff --git a/harness_v2/sigscan.py b/harness_v2/sigscan.py
+index c0aad80..6058a52 100644
+--- a/harness_v2/sigscan.py
++++ b/harness_v2/sigscan.py
+@@ -171,7 +171,7 @@ def _extract(data, depth, out):
+                 return
+             except Exception:
+                 break
+-    if len(data) > 6 and data[0] == 0x78 and data[1] in (0x01, 0x5E, 0x9C, 0xDA) and (data[0] * 256 + data[1]) % 31 == 0:
++    if False and len(data) > 6 and data[0] == 0x78 and data[1] in (0x01, 0x5E, 0x9C, 0xDA) and (data[0] * 256 + data[1]) % 31 == 0:
+         # v2.1 item 11 (verifier report (b)(4)(5)): a bare zlib stream (python `zlib.compress`, or base64 / hex of one)
+         # was a container the scan did not open; the payload goes through the same extraction as everything else
+         try:

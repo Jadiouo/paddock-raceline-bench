@@ -1,0 +1,15 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..a1dc594 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -251,8 +251,8 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+             fyw = 0.0
+         # SDD §4.2.2 wheel force to body: Fxb = Fx cos(d_i) - Fy sin(d_i), Fyb = Fx sin(d_i) + Fy cos(d_i) / T.1.4
+         if i < 2:
+-            fxb = fxw * cd - fyw * sd
+-            fyb = fxw * sd + fyw * cd
++            fxb = fxw - fyw * sd
++            fyb = fxw * sd + fyw
+         else:
+             fxb = fxw
+             fyb = fyw

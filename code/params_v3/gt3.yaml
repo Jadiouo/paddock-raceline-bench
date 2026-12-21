@@ -1,0 +1,85 @@
+# paddock (raceline-bench v2) representative GT3 race car (typical post-BoP), NOT a specific model.
+# Flat keys, SI units (SDD_v2 s5). Each key -> exactly one row in params_v3/SOURCES.md.
+# Group A/B values are bit-identical to v1 params/gt3.yaml (v1 key `mu0` is split into mu0_f / mu0_r, both 1.50, SDD_v2 5.2).
+# Group C (new in v2) is sourced / derived / estimated in SOURCES.md. Researched 2026-10-06.
+
+# ---- A / B : inherited from v1 -------------------------------------------------
+m: 1430.0
+Iz: 1980.0
+lf: 1.484
+lr: 1.166
+h: 0.42
+width: 2.05
+CdA: 1.20            # B: re-confirmed against v2 drivetrain (SOURCES.md)
+ClA: 2.80
+b_aero: 0.42
+P_max: 370000.0      # only used by engine_model=const_power (D0)
+Fd_max: 14000.0      # B: command ceiling, re-confirmed (F_eng(gear 1) > Fd_max at launch)
+Fb_max: 35000.0
+beta_brake: 0.62
+mu0_f: 1.50          # B: = v1 mu0
+mu0_r: 1.50          # B: = v1 mu0
+k_mu: -0.15
+Fz0: 7012.0          # per-axle reference load (SDD_v2 T.1.1: per-wheel = Fz0/2)
+B_f: 12.5
+C_f: 1.4
+E_f: -0.5
+B_r: 13.5
+C_r: 1.4
+E_r: -0.5
+delta_max: 0.30
+delta_dot_max: 0.80
+Fx_dot_max: 150000.0
+rho: 1.225
+g: 9.80665
+F_roll: 210.0
+v0: 20.0
+
+# ---- C : new in v2 -------------------------------------------------------------
+t_f: 1.726           # m, front track
+t_r: 1.710           # m, rear track
+h_rf: 0.05           # m, front roll-centre height  (ESTIMATE)
+h_rr: 0.10           # m, rear roll-centre height   (ESTIMATE)
+roll_dist_f: 0.55    # -, rho_f, front share of elastic roll moment (ESTIMATE)
+lat_transfer: "on"     # DESIGN
+engine_model: torque_curve   # DESIGN
+# crank torque after BoP (x0.93), pairs [omega rad/s, T N*m]; strictly increasing; covers [omega_idle, omega_max]
+torque_curve:
+  - [314.16, 483.6]
+  - [418.88, 595.2]
+  - [471.24, 641.7]
+  - [523.60, 660.3]
+  - [575.96, 660.3]
+  - [628.32, 641.7]
+  - [680.68, 604.5]
+  - [733.04, 560.8]
+  - [759.22, 547.6]
+  - [785.40, 528.2]
+  - [837.76, 483.6]
+  - [890.12, 437.1]
+omega_idle: 418.879  # rad/s (4000 rpm launch/slip floor)
+omega_max: 837.758   # rad/s (8000 rpm)
+gears: [3.154, 2.294, 1.850, 1.522, 1.273, 1.097]   # gearbox ratios only (no final drive)
+i_f: 3.17            # final drive (crown wheel/pinion + drop gears combined)
+R_w: 0.341           # m, effective rolling radius, rear (driven) tyre
+eta: 0.90
+t_shift: 0.050       # s (integer multiple of 1 ms, >= 40 ms)
+gear0: 2
+F_pre: 300.0         # N
+k_pwr: 0.155         # - (derived: total lock 0.37 at F_r = 10 kN with F_pre = 300 N)
+v_eps: 0.5           # m/s
+
+# ---- v3 additions (SDD v3 s3.5-s3.7; S0 interface appendix s7).  One row each in params_v3/SOURCES.md. -----------
+flat: off              # DESIGN: on => z=0, phi=0, dyn_body=off, width_source=tumftm; must reproduce ruler_v2 bit for bit (V3-D2)
+force_3d: off          # TEST FLAG: run the full 3D code path with mu=phi=kappa_n=0 (V3-D1)
+gravity: on            # DESIGN: gravity components and cos(mu)cos(phi) in N_s
+normal_curv: on        # DESIGN: v^2 kappa_n term in N_s
+bank: on               # DESIGN: banking phi
+dyn_body: on           # DESIGN (user decision D4 2026-10-20): body roll dynamics in the main version (implemented in P4; ignored until then)
+gravity_roll: on       # DESIGN: h_phi N_s phi_b term (P4)
+roll_gradient_deg_per_g: 1.2   # ESTIMATE (range 0.8-1.8), textbook order of magnitude [RCVD], not GT3-specific (P4)
+roll_damping_ratio: 0.7        # ESTIMATE (range 0.5-1.0) (P4)
+roll_gyration_radius_m: 0.5913 # ESTIMATE (range 0.40-0.65): I_xs = m r^2 = 500 kg m^2 for m = 1430 (P4)
+aero_pitch_sens: 0.0           # DESIGN: interface placeholder, off
+width_source: tumftm           # DESIGN: tumftm | override (P3)
+elev_variant: own           # DESIGN: own | common.  common = every track uses only its GLO-30 smoothed grade `mu_common` (no kappa_v, no banking): the D3 auxiliary report on the 4 shared-feature test tracks

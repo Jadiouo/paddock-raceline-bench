@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+**/.numba_cache/
+*_tmp*/
+# written by the failure replay
+studies/failure_traces/*.npz
+studies/failure_traces/*.png
+studies/failure_traces/*.svg
+studies/failure_traces/comparison.json

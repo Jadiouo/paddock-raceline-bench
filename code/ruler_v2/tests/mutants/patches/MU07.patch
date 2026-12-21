@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..456d486 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -280,7 +280,7 @@ def wheel_core(vx, vy, r, delta, Fx_cmd, ax, ay, k, tau, P, out):
+     out[O_FDRAG] = F_drag
+     out[O_FDOWN] = F_down
+     out[O_AX] = sumFx / m
+-    out[O_AY] = sumFyb / m
++    out[O_AY] = sumFx / m
+     out[O_MZ] = Mz
+     out[O_FZF] = Fzf
+     out[O_FZR] = Fzr

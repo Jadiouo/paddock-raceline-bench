@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/vehicle.py b/ruler_v2/vehicle.py
+index 483714d..4651a69 100644
+--- a/ruler_v2/vehicle.py
++++ b/ruler_v2/vehicle.py
+@@ -339,7 +339,7 @@ def step_core(X, Y, psi, vx, vy, r, delta, Fx_cmd, ax, ay, k, ks, tau, P, h, out
+     if tau > 0:
+         taun = tau - 1
+         if taun == 0:
+-            kn = ks
++            kn = k
+     return Xn, Yn, psin, vxn, vyn, rn, axn, ayn, kn, kns, taun
+ 
+ 

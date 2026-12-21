@@ -1,0 +1,13 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+index 483714d..f30655a 100644
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -327,7 +327,7 @@ def step_core(X, Y, psi, vx, vy, r, delta, Fx_cmd, ax, ay, k, ks, tau, P, h, out
+     vyn = vy + c * (a1[4] + 2.0 * a2[4] + 2.0 * a3[4] + a4[4])
+     rn = r + c * (a1[5] + 2.0 * a2[5] + 2.0 * a3[5] + a4[5])
+     # SDD §4.4 / T.1.9: a_x, a_y := RK4-weighted mean of the four stage values
+-    axn = (a1[6] + 2.0 * a2[6] + 2.0 * a3[6] + a4[6]) / 6.0
++    axn = a4[6]
+     ayn = (a1[7] + 2.0 * a2[7] + 2.0 * a3[7] + a4[7]) / 6.0
+     # SDD §4.2.8 / T.1.6 (A11): vx < 0 -> 0 after every step (no rolling backwards)
+     if vxn < 0.0:

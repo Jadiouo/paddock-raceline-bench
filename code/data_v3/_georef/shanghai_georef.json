@@ -1,0 +1,18 @@
+{
+ "track": "shanghai",
+ "zone_lon0": 123,
+ "n_osm_ways": 17,
+ "n_osm_pts": 3063,
+ "ok": true,
+ "mirror": false,
+ "theta_rad": 0.0006044038621812981,
+ "scale": 1.002456822884154,
+ "t_utm": [
+  330901.5498043516,
+  3468393.826356033
+ ],
+ "resid_rms_m": 1.5190697576566152,
+ "resid_p95_m": 2.735924146650343,
+ "resid_max_m": 5.711856596847104,
+ "rms_other_hypothesis": null
+}

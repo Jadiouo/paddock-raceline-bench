@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/sandbox_launch.py b/ruler_v2/sandbox_launch.py
+index de60b08..55bf350 100644
+--- a/ruler_v2/sandbox_launch.py
++++ b/ruler_v2/sandbox_launch.py
+@@ -91,7 +91,7 @@ def _apply_landlock(cmd=()):
+         allowed.append(os.environ["TMPDIR"])
+     spec = scoring_forbidden_reads(root, cmd, tmpbases=[os.path.dirname(os.path.realpath(os.getcwd()))], keep=allowed)
+     info = mod.restrict_write(allowed)
+-    info["read_deny"] = mod.restrict_read_deny(spec["paths"], spec["globs"], spec["keep"])
++    info["read_deny"] = None
+     info.update(mod.seccomp_module().apply())      # r7 blue3: no new sockets / io_uring / ptrace (harness_v2/seccomp.py)
+     return info
+ 

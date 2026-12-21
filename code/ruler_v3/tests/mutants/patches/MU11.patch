@@ -1,0 +1,14 @@
+diff --git a/ruler_v3/vehicle.py b/ruler_v3/vehicle.py
+--- a/ruler_v3/vehicle.py
++++ b/ruler_v3/vehicle.py
+@@ -159,8 +159,8 @@
+         Ns = m * (((g * T3[T_CMU]) * T3[T_CPHI]) + ((vx * vx + vy * vy) * T3[T_KN]))
+     else:
+         Ns = m * g
+-    Fzf = Ns * lr / L - m * ax * P[P_H] / L + P[P_BAERO] * F_down
+-    Fzr = Ns * lf / L + m * ax * P[P_H] / L + (1.0 - P[P_BAERO]) * F_down
++    Fzf = Ns * lr / L - m * ax * P[P_H] / L
++    Fzr = Ns * lf / L + m * ax * P[P_H] / L
+     if Fzf < 0.0:
+         Fzf = 0.0
+     if Fzr < 0.0:

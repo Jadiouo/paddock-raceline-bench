@@ -1,0 +1,13 @@
+diff --git a/ruler_v2/disturb.py b/ruler_v2/disturb.py
+index 9b1f2b1..885386f 100644
+--- a/ruler_v2/disturb.py
++++ b/ruler_v2/disturb.py
+@@ -76,6 +76,8 @@ def sample_offmodel(seed, scenario, cfg=None, dcfg=None):
+     v = dcfg["v0_delta"]
+     mag = float(rng.uniform(v["magnitude_low"], v["magnitude_high"]))
+     sign = 1.0 if int(rng.integers(0, 2)) == 1 else -1.0
++    if "mu0_f_scale" in factors and "mu0_r_scale" in factors:
++        factors["mu0_r_scale"] = factors["mu0_f_scale"]
+     disturb = {}
+     tied = sc.get("tied", {})
+     for k, val in factors.items():

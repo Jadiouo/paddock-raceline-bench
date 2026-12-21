@@ -1,0 +1,13 @@
+diff --git a/harness_v3/landlock.py b/harness_v3/landlock.py
+index 31f523f..c1bfb73 100644
+--- a/harness_v3/landlock.py
++++ b/harness_v3/landlock.py
+@@ -278,7 +278,7 @@ def restrict_training(repo, repo_forbidden, read_dirs, write_dirs, write_files=(
+     nothing is enforced then."""
+     repo = os.path.realpath(repo)
+     forb = sorted({os.path.realpath(p) for p in repo_forbidden if os.path.lexists(p) and _is_below(os.path.realpath(p), repo)})
+-    rs = Ruleset(_READ_CLASS | _WRITE_CLASS)
++    rs = Ruleset(_READ_CLASS)
+     ancestors = set()
+     for f in forb:
+         d = os.path.dirname(f)

@@ -1,0 +1,191 @@
+{
+ "track": "silverstone",
+ "tier": "A",
+ "tier_reason": "ea at 1.0 m, T-4 passed, licence_verified=primary",
+ "sources": [
+  {
+   "name": "Copernicus DEM GLO-30 (Public)",
+   "product": "COP-DEM GLO-30 DSM, 1 arc-sec (1.5 arc-sec lon above 50N), EGM2008",
+   "url": "https://copernicus-dem-30m.s3.amazonaws.com/",
+   "resolution_m": 30.0,
+   "vertical_accuracy": "abs <4 m (90%), rel <2 m (slope<=20%) [secondary: EMD/EarthEngine summary; product manual not opened]",
+   "data_year": null,
+   "license_name": "Copernicus DEM licence (ESA/Copernicus), free for general public, notice required",
+   "license_url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+   "license_text_quote": "GLO-30 and GLO-90 datasets are available worldwide with a free license. ... When communicating to the General Public or distributing the Copernicus WorldDEM-30 (GLO-30), the User shall inform the General Public of the source by using the following notice: (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Where the data have been adapted or modified, the User shall provide the following notice: \"produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved\"",
+   "license_verified": "primary",
+   "redistributable": true,
+   "attribution": "produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+   "hosting_note": "AWS Open Data registry page (registry.opendata.aws/copernicus-dem) repeats: \"free basis for the general public under the terms and conditions of the Licence\"",
+   "retrieved": "2026-10-20",
+   "files": [
+    {
+     "name": "Copernicus_DSM_COG_10_N52_00_W002_00_DEM",
+     "bytes": 31589367,
+     "sha256": "421f11080a0398d1cbe93b6eb8b9bd476409040e12c8e24a24fcffd6f874de55",
+     "tile_id": "Copernicus_DSM_COG_10_N52_00_W002_00_DEM",
+     "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N52_00_W002_00_DEM/Copernicus_DSM_COG_10_N52_00_W002_00_DEM.tif"
+    }
+   ]
+  },
+  {
+   "name": "Environment Agency LIDAR Composite DTM 1 m (2022)",
+   "product": "WCS Lidar_Composite_Elevation_DTM_1m, native EPSG:27700, reprojected server-side to EPSG:4326",
+   "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs",
+   "resolution_m": 1.0,
+   "vertical_accuracy": "RMSE up to +-15 cm [secondary: spec sec.2.3]",
+   "data_year": null,
+   "license_name": "Open Government Licence v3.0",
+   "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+   "license_text_quote": "data.gov.uk National LiDAR Programme record: \"Open Government Licence\"; \"There are no public access constraints to this data. Use of this data is subject to the licence identified.\" WCS capabilities: Fees NONE, AccessConstraints NONE. OGL v3: \"acknowledge the source of the Information ... by including or linking to any attribution statement specified by the Information Provider(s)\". NOTE: the composite-1m product page itself did not state its licence separately (footer only).",
+   "license_verified": "primary",
+   "redistributable": true,
+   "attribution": "Contains Environment Agency information (c) Environment Agency and/or database right; Open Government Licence v3.0",
+   "retrieved": "2026-10-20",
+   "files": [
+    {
+     "name": "b000.tif",
+     "bytes": 861603,
+     "sha256": "6706b93fff7b43858ad228d92adc8ff067d5080fd2e8544c74e2d4f61303c673",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.062163180988975%2C52.066205581276435%29&subset=Long%28-1.0265052217984754%2C-1.0199286841942319%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b001.tif",
+     "bytes": 861603,
+     "sha256": "e5f8134e3b7adf8cc419510389916aaf70a114ef24f60ec228bfa26521989b9b",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.062163180988975%2C52.066205581276435%29&subset=Long%28-1.0199286841942319%2C-1.0133521465899882%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b002.tif",
+     "bytes": 861603,
+     "sha256": "389c491f5521787879259f405c650c7999a7857e3373a3b8dfad0930181e6b1c",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.062163180988975%2C52.066205581276435%29&subset=Long%28-1.0133521465899882%2C-1.0067756089857447%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b003.tif",
+     "bytes": 861603,
+     "sha256": "60eaa10bc0bad35b3555140216c18a77954f447b0a3d181b02a26c656c9e2967",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.066205581276435%2C52.070247981563895%29&subset=Long%28-1.0265052217984754%2C-1.0199286841942319%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b004.tif",
+     "bytes": 861603,
+     "sha256": "823795799ddd1b08a75f87650e40ffca422182974286748b4b1fd63503688b18",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.066205581276435%2C52.070247981563895%29&subset=Long%28-1.0199286841942319%2C-1.0133521465899882%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b005.tif",
+     "bytes": 861603,
+     "sha256": "2c8ae4d31eec0f53ea7662d836da8f3bb1380f835a84bba8447b116e5dd9c89d",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.066205581276435%2C52.070247981563895%29&subset=Long%28-1.0133521465899882%2C-1.0067756089857447%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b006.tif",
+     "bytes": 1663411,
+     "sha256": "754b84ab99d1561ab2d07e2791f569888f431e436e4100ed2a57da96bd0c87fc",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.070247981563895%2C52.074290381851355%29&subset=Long%28-1.0265052217984754%2C-1.0199286841942319%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b007.tif",
+     "bytes": 1663411,
+     "sha256": "ddafa14bcb406682a372bcaa96dd6decfa2465e24adca0aa9f64e19ac81c4407",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.070247981563895%2C52.074290381851355%29&subset=Long%28-1.0199286841942319%2C-1.0133521465899882%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b008.tif",
+     "bytes": 1663411,
+     "sha256": "81ca178e52ddc713bba9f7d3fb096c845bf7312ceb5288d527550e5f3b296ff4",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.070247981563895%2C52.074290381851355%29&subset=Long%28-1.0133521465899882%2C-1.0067756089857447%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b009.tif",
+     "bytes": 861603,
+     "sha256": "b77eecbb102033926b6fb304ed32096e1b76f6a3bb50a65ee37cc51d06aac2d5",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.074290381851355%2C52.078332782138816%29&subset=Long%28-1.0265052217984754%2C-1.0199286841942319%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b010.tif",
+     "bytes": 861603,
+     "sha256": "4c245786336669fec42b4f15809665fcdff04241bfd860e01abf9e13cac6c898",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.074290381851355%2C52.078332782138816%29&subset=Long%28-1.0199286841942319%2C-1.0133521465899882%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b011.tif",
+     "bytes": 861603,
+     "sha256": "a135f55f192ed9d53fb1b34fecc69d426bc7b9d7dd04c2e8cfb1d75b5907e6d2",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.074290381851355%2C52.078332782138816%29&subset=Long%28-1.0133521465899882%2C-1.0067756089857447%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b012.tif",
+     "bytes": 1663411,
+     "sha256": "97161db45702e3a264ae58c68c9b2ffa78aaa0c66216baa5023f6f4b40639a73",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.078332782138816%2C52.082375182426276%29&subset=Long%28-1.0265052217984754%2C-1.0199286841942319%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b013.tif",
+     "bytes": 861603,
+     "sha256": "dc9e43601bc74879e12c78eda8c70eaf552688051c7bf2ecb746545942dd3876",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.078332782138816%2C52.082375182426276%29&subset=Long%28-1.0199286841942319%2C-1.0133521465899882%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    },
+    {
+     "name": "b014.tif",
+     "bytes": 861603,
+     "sha256": "bebd873b469927b3775f2f8b91db34fb69b4c2927d6f4fb61cb6937fcf920647",
+     "url": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m-2022/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m&format=image%2Ftiff&subset=Lat%2852.078332782138816%2C52.082375182426276%29&subset=Long%28-1.0133521465899882%2C-1.0067756089857447%29&subsettingCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326&outputCrs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F4326"
+    }
+   ]
+  }
+ ],
+ "track_modified_year": null,
+ "vintage_mismatch": null,
+ "vintage_note": "track_modified_year not researched in P0 (D16 list pending user decision)",
+ "georef": {
+  "method": "similarity fit (rotation, translation, scale clamped to [0.995,1.005]) of TUMFTM centerline to OSM raceway geometry in UTM; mirror=False; OSM geometry not stored",
+  "crs_note": "WGS84 UTM central meridian -3 deg",
+  "params": {
+   "theta_rad": 0.0007910746566188435,
+   "scale": 0.999645293272499,
+   "t_utm": [
+    635480.7460060846,
+    5770487.430662865
+   ]
+  },
+  "residual_rms_m": 1.6031473767204536,
+  "residual_p95_m": 2.8252292809769703
+ },
+ "processing": {
+  "script": "scripts/v3/p0_process.py",
+  "script_sha256": "a715ddc7e9054ceb7cde1ecca0931d2812d1452aca484655e2ba984a91cbeaae",
+  "thresholds_sha256": "a26671dee3fb9ccd84ff5dedd2d5e194fb5fdf9f2e5289d59b553a60a1a3bbd0",
+  "params": {
+   "mu_glo30_window_m": 200,
+   "kv_window_m": 100,
+   "mu_hires_window_m": 100,
+   "banking": "4 m sections, 40 m mean"
+  }
+ },
+ "quality": {
+  "glo_nan_fraction": 0.0,
+  "glo_masked_fraction": 0.0,
+  "glo_closure_g1_raw": -4.2272762155356773e-13,
+  "georef_quality": "hires_ok",
+  "local_resid_max_m": 7.18084180878467,
+  "local_resid_masked_fraction": 0.03702445652173913,
+  "hires_masked_fraction": 0.037024456521739135,
+  "T4": {
+   "ascent_hires_m": 19.917525423187925,
+   "ascent_glo_m": 21.46340646475295,
+   "ascent_diff_m": 1.5458810415650248,
+   "ascent_tol_m": 4.29268129295059,
+   "extrema_pos_diff_m": 30.996677902386637,
+   "pass": true
+  },
+  "L3_over_L": 1.0000418883383162,
+  "bank_valid_fraction": 0.9639945652173914,
+  "bank_fit_rms_median_m": 0.007536209644800775,
+  "kv_known": true,
+  "bank_known": true
+ },
+ "raw_in_git": false,
+ "raw_fetch": "see sources[].files[].url; raw files kept untracked under .scratch/raw/<source>_<track>/"
+}

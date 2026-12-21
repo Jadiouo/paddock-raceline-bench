@@ -1,0 +1,23 @@
+diff --git a/harness_v3/guard.py b/harness_v3/guard.py
+index 7cd7e1a..a7fb54d 100644
+--- a/harness_v3/guard.py
++++ b/harness_v3/guard.py
+@@ -89,13 +89,16 @@ def install_hash_only(prot, oracle):
+     matches a protected track (a single bit comes back, never the NCC)."""
+     global _PROT, _ORACLE
+     with _LOCK:
+-        _PROT = {"raw": dict(prot.get("raw", {})), "files": dict(prot.get("files", {})), "sig": {}, "len": {}}
++        import numpy as np
++        _PROT = {"raw": dict(prot.get("raw", {})), "files": dict(prot.get("files", {})),
++                 "sig": {t: np.asarray(v) for t, v in prot.get("sig", {}).items()}, "len": dict(prot.get("len", {}))}
+         _ORACLE = oracle
+ 
+ 
+ def hash_only_view(prot):
+     """The hash-only subset of protected() that may be handed to a method process."""
+-    return {"raw": dict(prot["raw"]), "files": dict(prot["files"])}
++    return {"raw": dict(prot["raw"]), "files": dict(prot["files"]),
++            "sig": {t: s.tolist() for t, s in prot["sig"].items()}, "len": dict(prot["len"])}
+ 
+ 
+ def signature_verdict(x, y):

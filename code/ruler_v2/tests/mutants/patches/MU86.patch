@@ -1,0 +1,14 @@
+diff --git a/harness_v2/train_audited.py b/harness_v2/train_audited.py
+index 19182de..32dc06f 100644
+--- a/harness_v2/train_audited.py
++++ b/harness_v2/train_audited.py
+@@ -377,9 +377,6 @@ def main(argv=None):
+             bad = audit.validate_sig_query(rec)
+             if bad:
+                 violation(bad)
+-            elif st["oracle"] > audit.ORACLE_MAX_QUERIES:
+-                if st["oracle"] == audit.ORACLE_MAX_QUERIES + 1:
+-                    violation("oracle_queries_exceeded")
+             else:
+                 x = np.frombuffer(base64.b64decode(rec["x"]), dtype=np.float64)
+                 y = np.frombuffer(base64.b64decode(rec["y"]), dtype=np.float64)
